@@ -159,6 +159,10 @@ Breve explicación del tema y su relación con el programa de la UNET.
 - **[[Legislación, Valores y Proyecto de País]]**
   - Ley de Ejercicio de la Ingeniería, LOTTT, Delitos Informáticos, Firma Electrónica, Registro Mercantil y ensayos.
 
+### Semestre IX
+- **[[Ingeniería de Software]]**
+  - Carpeta compartida (Prof. Mary Carlota Bernal): [Ingeniería de Software (Drive)](https://drive.google.com/drive/folders/16bMin_8Ko6K897Zwu3N_ycO2AwcuJZG2) — 19 archivos PDF (fundamentos, procesos, roles, ingeniería de requisitos, IEEE 830, historias de usuario, SCRUM, PMBOK, PERT/CPM, puntos de función, COCOMO, riesgos y EVM). Grafo conectado integrado en [[IS Drive 00 - MOC Grafo Drive]] y [[IS Drive 01 - Planificación y Tareas Acotadas]].
+
 ### Electivas y Actividades Institucionales
 - **[[Administración de Base de Datos]]** (`0423805T`): Serie completa de 7 prácticas e informes sobre **Oracle 18c XE** + `Guia_Didáctica_ABD 2026-1`. Nota integrada en [[Administración de Base de Datos - Prácticas Oracle 18c XE (DBCA, Arranque, Redo Logs y Seguridad)]].
 - **[[Introducción a las Telecomunicaciones]]**: Parciales 1 y 2, [Red GPON](https://docs.google.com/document/d/1Am8W1_dhQIcK8Da2hRhQADH_0wS_3ECBtU48p706UT8/edit?usp=drivesdk), [Red 5G](https://docs.google.com/document/d/11RaOMwsqrCJ7_2HyrJlfIc1T-38j1PANzId5gjCUFIo/edit?usp=drivesdk), [Radio Enlace](https://docs.google.com/document/d/1GBvj6xf2WfWFoWDM-Vy4Rr6DU-xm6aNyupGX-ue8U3E/edit?usp=drivesdk), [Comparación Medios Físicos](https://docs.google.com/document/d/1p9SXKsOEbd4nTSpU0fY69i7NBiklty91hWSv0GS51Jo/edit?usp=drivesdk). Nota integrada en [[Introducción a las Telecomunicaciones - Medios, Radioenlaces, GPON y 5G]].

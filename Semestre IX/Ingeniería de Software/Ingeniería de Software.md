@@ -97,6 +97,9 @@ Suele evaluarse con parciales teóricos más un proyecto de desarrollo en equipo
 - [[IS 01 - Ciclo de vida y modelos de proceso]]
 - [[IS 04 - Modelado con UML]]
 - [[IS 08 - Pruebas de software]]
+- [[IS Drive 00 - MOC Grafo Drive]] — Mapa de conocimiento del material de Google Drive (19 PDFs, bloques A–D y nodos puente X1–X2).
+- [[IS Drive 01 - Planificación y Tareas Acotadas]] — Plan operativo en 6 fases y 12 tareas acotadas.
 
 ### Material
-No hay carpeta Material/ en esta materia.
+- **Google Drive (UNET — Prof. Mary Carlota Bernal):** [Carpeta Ingeniería de Software](https://drive.google.com/drive/folders/16bMin_8Ko6K897Zwu3N_ycO2AwcuJZG2) · Ver índice conectado en [[IS Drive 00 - MOC Grafo Drive]] y [[Recursos Drive UNET]].
+- No hay carpeta local `Material/` en esta materia.
