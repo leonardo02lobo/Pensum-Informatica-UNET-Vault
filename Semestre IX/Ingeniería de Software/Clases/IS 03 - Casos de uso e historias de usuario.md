@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "IS 03 - Casos de uso e historias de usuario"
+tags:
+  - clase
+  - semestre-ix
 materia: Ingeniería de Software
 fuente: "conocimiento general"
 ---

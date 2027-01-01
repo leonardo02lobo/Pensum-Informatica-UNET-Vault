@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-II]
+title: "POO en C++ - constructores, herencia y punteros"
+tags:
+  - tema
+  - semestre-ii
 ---
 # POO en C++ - constructores, herencia y punteros
 

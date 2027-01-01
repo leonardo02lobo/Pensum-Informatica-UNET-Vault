@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "RNLD 02 - Perceptrón multicapa y retropropagación"
+tags:
+  - clase
+  - electiva
 materia: Redes Neuronales y Lógica Difusa
 fuente: "conocimiento general"
 ---

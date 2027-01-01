@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "GP 03 - Cronograma y ruta crítica CPM"
+tags:
+  - clase
+  - electiva
 materia: Gerencia de Proyectos
 fuente: "conocimiento general"
 ---
@@ -7,7 +10,7 @@ fuente: "conocimiento general"
 
 Materia: [[Gerencia de Proyectos]]
 Anterior: [[GP 02 - Alcance y WBS]]
-Siguiente: [[GP 04 - PERT y diagrama de Gantt]]
+Siguiente: GP 04 - PERT y diagrama de Gantt
 
 ## Contexto y objetivo
 Una vez definido el alcance, se planifica el tiempo: actividades, dependencias, duraciones y la **ruta crítica** que determina la duración mínima del proyecto. El objetivo es construir una red de actividades, calcular tiempos tempranos y tardíos, holguras y ruta crítica con el método CPM (Critical Path Method), y comprimir el cronograma. El fundamento de grafos y redes está en [[Investigación de Operaciones I]].
@@ -44,7 +47,7 @@ con $LF$ igual a la duración del proyecto para las actividades finales.
 - **Fast tracking**: superponer actividades que iban en secuencia (más riesgo y retrabajo).
 
 ### Nivelación y asignación de recursos
-Si los recursos son limitados, se reprograman actividades dentro de su holgura (**nivelación**) y la ruta crítica puede cambiar (cadena crítica). Se tratará más en [[GP 04 - PERT y diagrama de Gantt]].
+Si los recursos son limitados, se reprograman actividades dentro de su holgura (**nivelación**) y la ruta crítica puede cambiar (cadena crítica). Se tratará más en GP 04 - PERT y diagrama de Gantt.
 
 ## Ejemplo resuelto 1: CPM con seis actividades
 | Actividad | Descripción | Duración (días) | Predecesoras |

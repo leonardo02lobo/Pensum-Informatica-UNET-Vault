@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ORG 01 - Teorías de la organización"
+tags:
+  - clase
+  - electiva
 materia: Organización
 fuente: "conocimiento general"
 ---

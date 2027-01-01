@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Ecología y Contaminación Ambiental - Ecosistemas, Flujo de Energía y Ciclos Biogeoquímicos"
+tags:
+  - clase
+  - semestre-viii
 materia: Ecología y Contaminación Ambiental
 ---
 # Ecología y Contaminación Ambiental - Ecosistemas, Flujo de Energía y Ciclos Biogeoquímicos

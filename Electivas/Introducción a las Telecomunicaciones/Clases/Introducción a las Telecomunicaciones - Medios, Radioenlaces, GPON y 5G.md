@@ -1,5 +1,11 @@
 ---
-tags: [clase, electiva, telecomunicaciones, gpon, 5g]
+title: "Introducción a las Telecomunicaciones - Medios, Radioenlaces, GPON y 5G"
+tags:
+  - clase
+  - electiva
+  - telecomunicaciones
+  - gpon
+  - 5g
 materia: Introducción a las Telecomunicaciones
 ---
 # Introducción a las Telecomunicaciones - Medios, Radioenlaces, GPON y 5G

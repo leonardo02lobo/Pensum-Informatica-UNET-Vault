@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-1]
+title: "Matemática I - Conjuntos numéricos, plano cartesiano y recta"
+tags:
+  - clase
+  - semestre-1
 materia: Matemática I
 fuente: Material/GUIAS/_Material I parcial - Línea recta- Semana 1.pdf_
 ---

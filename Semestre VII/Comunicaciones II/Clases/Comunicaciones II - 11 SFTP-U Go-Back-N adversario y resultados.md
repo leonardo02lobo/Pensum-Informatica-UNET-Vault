@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Comunicaciones II - 11 SFTP-U Go-Back-N adversario y resultados"
+tags:
+  - clase
+  - semestre-vii
 materia: Comunicaciones II
 fuente: ~/Documentos/UNET/Comunicaciones 2/parcial 3 (README.md, server/gbn.py, server_v2.py)
 ---

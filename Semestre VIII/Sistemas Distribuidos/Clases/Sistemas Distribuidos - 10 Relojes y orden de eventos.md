@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Sistemas Distribuidos - 10 Relojes y orden de eventos"
+tags:
+  - clase
+  - semestre-viii
 materia: Sistemas Distribuidos
 fuente: ~/Documentos/UNET/Sistema Distribuidos/P1/Clase 4/Sincronizacion.pdf
 ---
@@ -7,7 +10,7 @@ fuente: ~/Documentos/UNET/Sistema Distribuidos/P1/Clase 4/Sincronizacion.pdf
 
 Materia: [[Sistemas Distribuidos]]
 Anterior: [[Sistemas Distribuidos - 09 RPC y RMI]]
-Siguiente: [[Sistemas Distribuidos - 11 Exclusión mutua y elección de líder]]
+Siguiente: Sistemas Distribuidos - 11 Exclusión mutua y elección de líder
 
 ## Contexto y objetivo
 Primera parte de la Clase 4 ("Sincronización de procesos", Parte 6 de las diapositivas). Sin memoria ni reloj común, ¿cómo se ordenan los eventos? Se estudian la **causalidad potencial**, los **relojes lógicos de Lamport** y los **relojes físicos** (Cristian, Berkeley). Resumen previo en [[Sincronización y Tolerancia a Fallos en SD]].
@@ -66,7 +69,7 @@ No hay servidor con hora exacta; se calcula un **promedio**. El demonio de tiemp
 3. Berkeley con diferencias $+10,-20,+4$ (demonio 0): ¿promedio? *R: $(0+10-20+4)/4=-1{,}5$.*
 
 ## Conexiones
-[[Sistemas Distribuidos - 11 Exclusión mutua y elección de líder]], [[Sistemas Distribuidos - 12 Tolerancia a fallos, transacciones y consenso]] (marcas de tiempo en transacciones), [[Comunicaciones II]].
+Sistemas Distribuidos - 11 Exclusión mutua y elección de líder, Sistemas Distribuidos - 12 Tolerancia a fallos, transacciones y consenso (marcas de tiempo en transacciones), [[Comunicaciones II]].
 
 ## Fuente
 Sincronizacion.pdf (2438 palabras): causalidad potencial, Lamport, Cristian, Berkeley; relojes vectoriales y NTP añadidos como complemento.

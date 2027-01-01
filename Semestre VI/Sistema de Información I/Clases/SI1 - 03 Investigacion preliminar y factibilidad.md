@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "SI1 - 03 Investigación preliminar y estudio de factibilidad"
+tags:
+  - clase
+  - semestre-vi
 materia: Sistema de Información I
 fuente: conocimiento general
 ---

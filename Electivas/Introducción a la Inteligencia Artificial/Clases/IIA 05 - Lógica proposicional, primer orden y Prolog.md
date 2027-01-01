@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "IIA 05 - Lógica proposicional, primer orden y Prolog"
+tags:
+  - clase
+  - electiva
 materia: Introducción a la Inteligencia Artificial
 fuente: "conocimiento general"
 ---

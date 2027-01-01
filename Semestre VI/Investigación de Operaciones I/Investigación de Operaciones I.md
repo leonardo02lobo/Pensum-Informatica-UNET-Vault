@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VI]
+title: "Investigación de Operaciones I"
+tags:
+  - materia
+  - semestre-vi
 semestre: VI
 ---
 # Investigación de Operaciones I

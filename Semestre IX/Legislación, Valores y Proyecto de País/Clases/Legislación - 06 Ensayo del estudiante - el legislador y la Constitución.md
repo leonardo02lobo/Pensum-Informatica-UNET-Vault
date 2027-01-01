@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "Legislación - 06 Ensayo del estudiante - el legislador y la Constitución"
+tags:
+  - clase
+  - semestre-ix
 materia: Legislación, Valores y Proyecto de País
 fuente: Semestre IX/Legislación, Valores y Proyecto de País/Material/Tema 1/ensayo de legislacion-leonardo lobo.docx
 ---
@@ -25,7 +28,7 @@ Trabajo escrito del Tema 1 (San Cristóbal, 25 de octubre de 2024) con el títul
 - El ensayo mezcla "enmienda y reforma" sin definirlas; el material las distingue (ver [[Legislación - 03 La Constitución, supremacía y control de constitucionalidad]]).
 
 ## Cómo escribir bien un ensayo jurídico
-Tesis clara; definiciones con fuente; artículos citados; ejemplo aplicado; conclusión que responda a la pregunta. Para un ingeniero informático, un buen ejemplo es relacionar seguridad jurídica con la validez de contratos electrónicos ([[Legislación - 20 Documento electrónico y firma electrónica]]).
+Tesis clara; definiciones con fuente; artículos citados; ejemplo aplicado; conclusión que responda a la pregunta. Para un ingeniero informático, un buen ejemplo es relacionar seguridad jurídica con la validez de contratos electrónicos (Legislación - 20 Documento electrónico y firma electrónica).
 
 ## Ideas clave
 Legislador = Asamblea Nacional; funciones normativas, de control y representación; principios: soberanía popular, derechos humanos, justicia social, bien común, seguridad jurídica, paz social.

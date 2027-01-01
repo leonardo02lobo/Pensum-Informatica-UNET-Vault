@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Seminario Servicio Comunitario - Ética, Comunicación Efectiva y Resolución de Conflictos"
+tags:
+  - clase
+  - semestre-v
 materia: Seminario Servicio Comunitario
 ---
 # Seminario Servicio Comunitario - Ética, Comunicación Efectiva y Resolución de Conflictos

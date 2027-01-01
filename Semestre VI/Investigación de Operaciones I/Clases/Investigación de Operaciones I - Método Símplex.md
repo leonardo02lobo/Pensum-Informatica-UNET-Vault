@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Investigación de Operaciones I - Método Símplex"
+tags:
+  - clase
+  - semestre-vi
 materia: Investigación de Operaciones I
 ---
 # Investigación de Operaciones I - Método Símplex

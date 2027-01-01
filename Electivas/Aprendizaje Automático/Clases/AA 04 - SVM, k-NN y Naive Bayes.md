@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "AA 04 - SVM, k-NN y Naive Bayes"
+tags:
+  - clase
+  - electiva
 materia: Aprendizaje Automático
 fuente: "conocimiento general"
 ---

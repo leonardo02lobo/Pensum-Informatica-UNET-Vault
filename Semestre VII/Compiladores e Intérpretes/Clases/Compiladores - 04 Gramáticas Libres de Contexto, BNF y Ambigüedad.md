@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Compiladores - 04 Gramáticas Libres de Contexto, BNF y Ambigüedad"
+tags:
+  - clase
+  - semestre-vii
 materia: Compiladores e Intérpretes
 fuente: conocimiento general + gramática de ~/Documentos/UNET/Compiladores/Compilador/src/main/cup/sintactico.cup
 ---

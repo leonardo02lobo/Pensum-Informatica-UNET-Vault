@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Sistema de Información II - Ciclo de Vida y Tipos de Sistemas Empresariales"
+tags:
+  - clase
+  - semestre-viii
 materia: Sistema de Información II
 ---
 # Sistema de Información II - Ciclo de Vida y Tipos de Sistemas Empresariales

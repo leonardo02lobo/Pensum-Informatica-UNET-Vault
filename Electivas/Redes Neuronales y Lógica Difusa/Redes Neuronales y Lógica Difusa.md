@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Redes Neuronales y Lógica Difusa"
+tags:
+  - electiva
 ---
 # Redes Neuronales y Lógica Difusa
 

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "MI 03 - Planteamiento del problema y objetivos"
+tags:
+  - clase
+  - semestre-ix
 materia: Metodología de la Investigación
 fuente: "conocimiento general"
 ---

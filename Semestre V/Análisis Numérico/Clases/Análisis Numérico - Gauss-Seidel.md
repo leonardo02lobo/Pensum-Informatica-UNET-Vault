@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Análisis Numérico - Gauss-Seidel"
+tags:
+  - clase
+  - semestre-v
 materia: Análisis Numérico
 fuente: Material/TEMA 4-Sistemas de Ecuaciones Lineales y No Lineales/Gauss-Seidel.pdf; Script-Tema4/GaussSeidel.m
 ---
@@ -7,10 +10,10 @@ fuente: Material/TEMA 4-Sistemas de Ecuaciones Lineales y No Lineales/Gauss-Seid
 
 Materia: [[Análisis Numérico]]
 Anterior: [[Análisis Numérico - Gauss con pivoteo y factorización LU]]
-Siguiente: [[Análisis Numérico - SOR y Jacobi]]
+Siguiente: Análisis Numérico - SOR y Jacobi
 
 ## Contexto y objetivo
-Presentación "Método iterativo de Gauss-Seidel" (Prof. Jenny Pérez, UNET). Se resuelve $Ax=b$, $A$ de orden $n\times n$, generando una sucesión $x^{(k)}$ a partir de una aproximación inicial $x^{(0)}$ y una tolerancia $\xi$. Los métodos iterativos son preferibles a los directos en sistemas grandes y **ralos** (por ejemplo, 46 de 64 entradas nulas en la armadura de [[Análisis Numérico - Asignación 2 Sistemas lineales]]).
+Presentación "Método iterativo de Gauss-Seidel" (Prof. Jenny Pérez, UNET). Se resuelve $Ax=b$, $A$ de orden $n\times n$, generando una sucesión $x^{(k)}$ a partir de una aproximación inicial $x^{(0)}$ y una tolerancia $\xi$. Los métodos iterativos son preferibles a los directos en sistemas grandes y **ralos** (por ejemplo, 46 de 64 entradas nulas en la armadura de Análisis Numérico - Asignación 2 Sistemas lineales).
 
 ## Teoría
 Descomponiendo $A=D-L-U$ ($D$ diagonal, $-L$ y $-U$ las partes estrictamente inferior y superior), Gauss-Seidel usa los valores ya actualizados en el mismo barrido:
@@ -26,7 +29,7 @@ $\begin{cases}10x_1-x_2=9\\-x_1+10x_2-2x_3=7\\-2x_2+10x_3=6\end{cases}$, $x^{(0)
 - $k=2$: $x_1=(9+0.79)/10=0.979$; $x_2=(7+0.979+2\cdot0.758)/10=0.9495$; $x_3=(6+2\cdot0.9495)/10=0.7899$. Error $0.1595$.
 - $k=3$: $(0.99495,\;0.957475,\;0.791495)$, error $0.01595$.
 - $k=4$: $(0.995748,\;0.957874,\;0.791575)$, error $0.000798<0.001$. **Parada.** Coincide con el material ($0.0008<0.001$).
-Solución exacta: $x=(0.995789,\,0.957895,\,0.791579)^T$ (verificada). Con Jacobi el mismo sistema necesita 6 iteraciones (ver [[Análisis Numérico - SOR y Jacobi]]).
+Solución exacta: $x=(0.995789,\,0.957895,\,0.791579)^T$ (verificada). Con Jacobi el mismo sistema necesita 6 iteraciones (ver Análisis Numérico - SOR y Jacobi).
 
 ## Script GaussSeidel.m del material
 Lee interactivamente $A$, $b$, $x^{(0)}$, tolerancia y máximo de iteraciones (`input(...,'s')` + `str2num`), y aplica el algoritmo con `norm(y-x,inf)<tol`:
@@ -45,7 +48,7 @@ end
 Detalle técnico: usa dos vectores (`y` nuevo, `x` anterior), por lo que `sum1` toma valores ya actualizados de `y` y `sum2` valores viejos de `x`: es Gauss-Seidel genuino. Con el sistema anterior debería imprimir el vector solución y `Total iteraciones realizadas: 4`. (En la versión del PDF, la rama `else` usa `fprint` en lugar de `fprintf`: error tipográfico del PDF; el script del zip está correcto.)
 
 ## Errores comunes
-- No comprobar diagonal dominancia y esperar convergencia (ver los tres conjuntos de la [[Análisis Numérico - Práctica 4 Sistemas lineales]]).
+- No comprobar diagonal dominancia y esperar convergencia (ver los tres conjuntos de la Análisis Numérico - Práctica 4 Sistemas lineales).
 - Mezclar valores nuevos y viejos en Jacobi (ahí se usan todos los viejos).
 - Orden de ecuaciones inadecuado: permutar filas para hacer dominante la diagonal.
 - Parar por el residuo y no por la diferencia (o viceversa) sin informarlo.
@@ -55,7 +58,7 @@ Detalle técnico: usa dos vectores (`y` nuevo, `x` anterior), por lo que `sum1` 
 2. ¿Converge $x+2y=3$, $3x+y=4$? (Resp.: no con ese orden; permute las filas.)
 
 ## Conexiones
-Caso particular $\omega=1$ de [[Análisis Numérico - SOR y Jacobi]]; normas en [[Análisis Numérico - Práctica 4 Sistemas lineales]].
+Caso particular $\omega=1$ de Análisis Numérico - SOR y Jacobi; normas en Análisis Numérico - Práctica 4 Sistemas lineales.
 
 ## Fuente
 `Gauss-Seidel.pdf` y `Script-Tema4/GaussSeidel.m`.

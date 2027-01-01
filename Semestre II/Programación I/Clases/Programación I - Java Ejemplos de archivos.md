@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java - Proyecto EjemplosArchivos (código de la lección de archivos)"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Practicas/Ejercicios/EjemplosArchivos/src (proyecto NetBeans)
 ---

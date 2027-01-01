@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Teoría General de Sistemas - Origen, evolución y enfoques de la TGS"
+tags:
+  - clase
+  - semestre-iii
 materia: Teoría General de Sistemas
 ---
 # Teoría General de Sistemas - Origen, evolución y enfoques de la TGS
@@ -64,7 +67,7 @@ Aunque la materia física es distinta, la estructura matemática y los algoritmo
 
 ## Conexiones
 
-- La teoría de grafos y relaciones conecta directamente con [[Estructura de Datos]] y [[Estructuras Discretas]].
+- La teoría de grafos y relaciones conecta directamente con [[Estructura de Datos]] y Estructuras Discretas.
 - La teoría de colas y la teoría de juegos se profundizan en [[Investigación de Operaciones I]].
 - La cibernética se aplica en [[Automatización]].
 - Anterior: [[Teoría General de Sistemas - Clasificación de sistemas y jerarquía de Boulding]].

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Sistema de Información II - Implantación, Gestión del Cambio y Gobierno de TI"
+tags:
+  - clase
+  - semestre-viii
 materia: Sistema de Información II
 ---
 # Sistema de Información II - Implantación, Gestión del Cambio y Gobierno de TI

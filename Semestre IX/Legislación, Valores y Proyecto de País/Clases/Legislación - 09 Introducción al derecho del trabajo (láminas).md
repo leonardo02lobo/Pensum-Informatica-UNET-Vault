@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "Legislación - 09 Introducción al derecho del trabajo (láminas)"
+tags:
+  - clase
+  - semestre-ix
 materia: Legislación, Valores y Proyecto de País
 fuente: Semestre IX/Legislación, Valores y Proyecto de País/Material/Tema 3/INTRODUCCIÓN AL DERECHO DEL TRABAJO-LAMINAS.pdf
 ---
@@ -38,7 +41,7 @@ Principios: coinciden (los arts. 3, 18, 19 y 22 de la LOTTT recogen principios, 
 3. ¿Se puede renunciar a las vacaciones? *No; la renuncia no es válida.*
 
 ## Conexiones
-[[Legislación - 10 Derecho laboral venezolano - concepto, fuentes y principios]]; [[Legislación - 13 LOTTT 2012 - estructura y artículos clave]].
+[[Legislación - 10 Derecho laboral venezolano - concepto, fuentes y principios]]; Legislación - 13 LOTTT 2012 - estructura y artículos clave.
 
 ## Fuente
 `Material/Tema 3/INTRODUCCIÓN AL DERECHO DEL TRABAJO-LAMINAS.pdf`.

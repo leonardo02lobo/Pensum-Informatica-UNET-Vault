@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Matemática Discreta - Árboles, árboles binarios y recorridos"
+tags:
+  - clase
+  - semestre-i
 materia: Matemática Discreta
 ---
 # Matemática Discreta - Árboles, árboles binarios y recorridos

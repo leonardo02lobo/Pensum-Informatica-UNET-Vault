@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Computación I - Arreglos unidimensionales y cadenas de caracteres"
+tags:
+  - clase
+  - semestre-i
 materia: Computación I
 ---
 # Computación I - Arreglos unidimensionales y cadenas de caracteres

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-1]
+title: "Matemática I - Optimización y trazado de gráficas"
+tags:
+  - clase
+  - semestre-1
 materia: Matemática I
 fuente: Material/GUIAS/Guía de APLICACIONES DE DERIVADAS.pdf (secciones VIII y X)
 ---

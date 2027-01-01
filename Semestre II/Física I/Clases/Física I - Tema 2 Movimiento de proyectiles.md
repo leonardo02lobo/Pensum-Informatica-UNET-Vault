@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Física I - Tema 2 Movimiento de proyectiles"
+tags:
+  - clase
+  - semestre-ii
 materia: Física I
 fuente: Material/Parcial 1/CT12-1_imprimir.pdf (y CT12-1.pps)
 ---
@@ -73,4 +76,4 @@ Rapidez: $v=\sqrt{v_x^2+v_y^2}$; ángulo de la velocidad: $\tan\theta=v_y/v_x$ (
 Aplica [[Física I - Tema 1 Movimiento en una dimensión]] a dos ejes y los vectores de [[Física I - Vectores]]. Prepara el análisis de aceleración centrípeta en [[Física I - Tema 3 Movimiento circular]].
 
 ## Fuente
-Material/Parcial 1/CT12-1_imprimir.pdf y CT12-1.pps; fórmulas según el [[Física I - Formulario I parcial]].
+Material/Parcial 1/CT12-1_imprimir.pdf y CT12-1.pps; fórmulas según el Física I - Formulario I parcial.

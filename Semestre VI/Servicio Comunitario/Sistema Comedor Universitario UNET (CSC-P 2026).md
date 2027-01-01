@@ -1,5 +1,11 @@
 ---
-tags: [proyecto, semestre-VI, servicio-comunitario, fastapi, react]
+title: "Sistema Comedor Universitario UNET (CSC-P 2026)"
+tags:
+  - proyecto
+  - semestre-vi
+  - servicio-comunitario
+  - fastapi
+  - react
 materia: Servicio Comunitario
 ---
 # Sistema Comedor Universitario UNET (CSC-P 2026)

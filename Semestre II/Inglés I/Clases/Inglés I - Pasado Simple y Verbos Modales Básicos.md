@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Inglés I - Pasado Simple y Verbos Modales Básicos"
+tags:
+  - clase
+  - semestre-ii
 materia: Inglés I
 ---
 # Inglés I - Pasado Simple y Verbos Modales Básicos

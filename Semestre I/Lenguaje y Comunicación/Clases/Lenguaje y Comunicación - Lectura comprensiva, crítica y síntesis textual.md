@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Lenguaje y Comunicación - Lectura comprensiva, crítica y síntesis textual"
+tags:
+  - clase
+  - semestre-i
 materia: Lenguaje y Comunicación
 ---
 # Lenguaje y Comunicación - Lectura comprensiva, crítica y síntesis textual

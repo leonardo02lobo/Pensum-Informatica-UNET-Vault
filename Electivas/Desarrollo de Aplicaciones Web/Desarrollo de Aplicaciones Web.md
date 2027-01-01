@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Desarrollo de Aplicaciones Web"
+tags:
+  - electiva
 ---
 # Desarrollo de Aplicaciones Web
 

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Estructura de Datos - Métodos de Búsqueda y Tablas Hash"
+tags:
+  - clase
+  - semestre-iii
 materia: Estructura de Datos
 ---
 # Estructura de Datos - Métodos de Búsqueda y Tablas Hash

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java C09 - Gestión de errores: excepciones"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/TemaIII-C09 GestionErrores.pdf (y Material/Java/Teoria/UII-C01 GestionErrores .pdf)
 ---
@@ -192,7 +195,7 @@ Traza con entrada `abc`, `12`: primera iteración lanza `NumberFormatException` 
 4. Dibuje la jerarquía de `FileNotFoundException`. *(Throwable > Exception > IOException > FileNotFoundException.)*
 
 ## Conexiones
-Anterior: [[Programación I - Java C08 Interfaces]]. Siguiente: [[Programación I - Java C10 Archivos en Java]]. Las excepciones se aplican en prácticas como [[Programación I - Java Ejemplos de archivos]] y [[Programación I - Java Proyecto Banco]]. En C++ el mecanismo análogo es `try/catch/throw` (fuera de este material).
+Anterior: [[Programación I - Java C08 Interfaces]]. Siguiente: [[Programación I - Java C10 Archivos en Java]]. Las excepciones se aplican en prácticas como [[Programación I - Java Ejemplos de archivos]] y Programación I - Java Proyecto Banco. En C++ el mecanismo análogo es `try/catch/throw` (fuera de este material).
 
 ## Fuente
 `Material/Java/Teoria/TemaIII-C09 GestionErrores.pdf` y la versión `Material/Java/Teoria/UII-C01 GestionErrores .pdf` (contenido equivalente, renumerado como unidad II).

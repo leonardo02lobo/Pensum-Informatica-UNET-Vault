@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Sistemas Distribuidos - 07 Gerencia de procesos y asignación de procesadores"
+tags:
+  - clase
+  - semestre-viii
 materia: Sistemas Distribuidos
 fuente: ~/Documentos/UNET/Sistema Distribuidos/P1/Clase 3/GerenciaProcesos.pdf
 ---
@@ -56,7 +59,7 @@ El modelo híbrido apoya en **hilos**: unidades de ejecución dentro de un proce
 3. ¿Cuál es el objetivo para procesos cooperantes? *R: minimizar tiempo de ejecución de la aplicación.*
 
 ## Conexiones
-[[Sistemas Operativos]] (planificación, hilos), [[Sistemas Distribuidos - 11 Exclusión mutua y elección de líder]].
+[[Sistemas Operativos]] (planificación, hilos), Sistemas Distribuidos - 11 Exclusión mutua y elección de líder.
 
 ## Fuente
 GerenciaProcesos.pdf (1404 palabras). Las políticas de transferencia/selección/ubicación aparecen en el índice del documento; su desarrollo aquí es conocimiento general.

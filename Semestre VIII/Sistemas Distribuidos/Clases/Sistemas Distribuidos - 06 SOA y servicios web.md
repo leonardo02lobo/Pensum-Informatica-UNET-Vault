@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Sistemas Distribuidos - 06 SOA y servicios web"
+tags:
+  - clase
+  - semestre-viii
 materia: Sistemas Distribuidos
 fuente: ~/Documentos/UNET/Sistema Distribuidos/P1/Clase 2/Soa_WS.pdf
 ---

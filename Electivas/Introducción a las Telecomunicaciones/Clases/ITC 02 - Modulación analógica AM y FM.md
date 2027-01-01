@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ITC 02 - Modulación analógica AM y FM"
+tags:
+  - clase
+  - electiva
 materia: Introducción a las Telecomunicaciones
 fuente: "conocimiento general"
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Investigación de Operaciones II - Teoría de Colas y Modelos MM1 y MMc"
+tags:
+  - clase
+  - semestre-vii
 materia: Investigación de Operaciones II
 ---
 # Investigación de Operaciones II - Teoría de Colas y Modelos MM1 y MMc
@@ -75,7 +78,7 @@ donde $C_s$ es el costo por servidor y $C_w$ el costo de espera por cliente.
 
 - Anterior: [[Investigación de Operaciones II - Procesos de Decisión Markovianos]]
 - Siguiente: [[Investigación de Operaciones II - Teoría de Inventarios EOQ y Modelos Probabilísticos]]
-- Notas relacionadas: Teoría de Colas e Inventarios Fórmulas IO2, [[MVP Colas]]
+- Notas relacionadas: Teoría de Colas e Inventarios Fórmulas IO2, [[Investigación de Operaciones II - MVP Colas]]
 - Materia: [[Investigación de Operaciones II]]
 - Materias relacionadas: [[Estadística II]], [[Simulación de Sistemas]]
 

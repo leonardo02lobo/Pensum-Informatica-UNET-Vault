@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "FE 01 - El emprendedor y el proceso emprendedor"
+tags:
+  - clase
+  - electiva
 materia: Formación de Emprendedores
 fuente: "conocimiento general"
 ---

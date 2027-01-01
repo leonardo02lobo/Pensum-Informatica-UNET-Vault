@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-III]
+title: "Inglés II"
+tags:
+  - materia
+  - semestre-iii
 semestre: III
 ---
 # Inglés II

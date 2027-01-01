@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Análisis Numérico - Newton-Raphson y Secante"
+tags:
+  - clase
+  - semestre-v
 materia: Análisis Numérico
 fuente: Material/TEMA 2-SOLUCION DE ECUACIONES DE UNA VARIABLE/Teoria/MétNewton Raphson y Secante.pdf
 ---
@@ -45,7 +48,7 @@ function [r,iter] = newtonra(f,df,x0,tol,itmax)
   r = x0;
 end
 ```
-Ver el uso de derivada por diferencia finita en [[Análisis Numérico - Asignación 1 NACA y ajuste de datos]].
+Ver el uso de derivada por diferencia finita en Análisis Numérico - Asignación 1 NACA y ajuste de datos.
 
 ## Comparación
 | | Bisección | Newton | Secante |
@@ -62,7 +65,7 @@ Dividir por $f'(x_i)\approx0$; usar la secante con $f(x_i)=f(x_{i-1})$; confundi
 2. Secante para $x^2-2$ con $x_0=1$, $x_1=2$: $x_2=1.3333$, $x_3=1.4$, $x_4=1.41463$.
 
 ## Conexiones
-Aplicados en [[Análisis Numérico - Práctica 2 Ecuaciones no lineales]]; la extensión a varias variables está en [[Análisis Numérico - Sistemas no lineales y Práctica 5]]; Newton también resuelve el disparo no lineal ([[Análisis Numérico - Práctica 7 EDO y problemas de frontera]]).
+Aplicados en [[Análisis Numérico - Práctica 2 Ecuaciones no lineales]]; la extensión a varias variables está en Análisis Numérico - Sistemas no lineales y Práctica 5; Newton también resuelve el disparo no lineal (Análisis Numérico - Práctica 7 EDO y problemas de frontera).
 
 ## Fuente
 `Material/TEMA 2-.../Teoria/MétNewton Raphson y Secante.pdf` y `Scripts Tema 2/Scripts Tema 2/metodo_secante.m`.

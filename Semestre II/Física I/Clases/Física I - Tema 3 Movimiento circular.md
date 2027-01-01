@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Física I - Tema 3 Movimiento circular"
+tags:
+  - clase
+  - semestre-ii
 materia: Física I
 fuente: Material/Parcial 1/CT13-1, imprimir.pdf (y CT13-1.pps)
 ---
@@ -67,7 +70,7 @@ Si $\omega(t)$ es una poligonal se construyen $\theta$ y $\omega$ por tramos, ig
 4. ¿Cuántas vueltas da un CD que acelera de 0 a 50 rad/s en 4 s? *Resp.: $\Delta\theta=100$ rad, 15,9 vueltas.*
 
 ## Conexiones
-La dinámica del movimiento circular ($F_c=ma_c$) aparece en [[Física I - Tema 4 Leyes de Newton]]; la rotación del cuerpo rígido reutiliza estas ecuaciones en [[Física I - Tema 9 Cuerpo rígido y momento de inercia]].
+La dinámica del movimiento circular ($F_c=ma_c$) aparece en [[Física I - Tema 4 Leyes de Newton]]; la rotación del cuerpo rígido reutiliza estas ecuaciones en Física I - Tema 9 Cuerpo rígido y momento de inercia.
 
 ## Fuente
-Material/Parcial 1/CT13-1, imprimir.pdf y CT13-1.pps; fórmulas del [[Física I - Formulario I parcial]].
+Material/Parcial 1/CT13-1, imprimir.pdf y CT13-1.pps; fórmulas del Física I - Formulario I parcial.

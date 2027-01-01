@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java C07 - Polimorfismo y clases abstractas"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/TemaII-C07 Polimorfismo y Clases Abstractas.pdf
 ---
@@ -8,7 +11,7 @@ fuente: Material/Java/Teoria/TemaII-C07 Polimorfismo y Clases Abstractas.pdf
 Materia: [[Programación I]]
 
 ## Contexto y objetivo
-El **polimorfismo** ("muchas formas") es uno de los pilares de la POO junto con encapsulamiento y herencia. Esta lección define el polimorfismo, distingue sus dos modalidades (basado en herencia y en sobrecarga), estudia *upcasting*, *downcasting*, invalidación de métodos, enlace dinámico, argumentos polimórficos y `instanceof`, y termina con **clases y métodos abstractos**. Cierra con un ejercicio práctico bancario que muestra cómo herencia + polimorfismo + abstracción producen un diseño flexible ([[Programación I - Java Proyecto Banco]]).
+El **polimorfismo** ("muchas formas") es uno de los pilares de la POO junto con encapsulamiento y herencia. Esta lección define el polimorfismo, distingue sus dos modalidades (basado en herencia y en sobrecarga), estudia *upcasting*, *downcasting*, invalidación de métodos, enlace dinámico, argumentos polimórficos y `instanceof`, y termina con **clases y métodos abstractos**. Cierra con un ejercicio práctico bancario que muestra cómo herencia + polimorfismo + abstracción producen un diseño flexible (Programación I - Java Proyecto Banco).
 
 ## 1. Definición
 Polimorfismo: *mecanismo que permite definir e invocar funciones idénticas en nombre e interfaz pero con implementación diferente*. Se pueden definir varias clases con funcionalidad distinta, pero con métodos denominados igual, que el código cliente usa de manera intercambiable **en tiempo de ejecución**.
@@ -158,7 +161,7 @@ Enunciado: un banco controla cuentas de clientes (corriente o de ahorros) con la
 2. **Nuevo requisito**: cada cuenta lleva el registro de transacciones; en la corriente solo se permiten Depósito y Cobro de cheque, en la de ahorros Depósito y Retiro. Se añade un atributo `tipo:int` en `Cuenta` y `Transaccion(tipo, monto)`.
 3. **Fallas**: `realizarTransaccion` necesita condicionales por tipo de cuenta; `getMonto` necesita condicionales (retiro/cheque negativo, depósito positivo); agregar nuevos tipos obliga a modificar mucho código.
 4. **Solución con herencia y polimorfismo**: `Transaccion` abstracta (método `getMonto()` y `mostrar()` abstractos) con hijas `Deposito` y `Retiro` (y `Cheque`); `Cuenta` abstracta con `addTransaccion(t)` y `mostrarEstadoCuenta()` abstractos, e hijas concretas `CuentaCorriente` y `CuentaAhorros` que aplican **solo las restricciones de su tipo**. Cada clase concreta implementa el método abstracto heredado. En UML, los nombres de clase y de método en **cursiva** indican abstracto.
-Resultado: el modelo es abierto a modificaciones. Esta es exactamente la estructura del código `ProyectoBanco` documentado en [[Programación I - Java Proyecto Banco]].
+Resultado: el modelo es abierto a modificaciones. Esta es exactamente la estructura del código `ProyectoBanco` documentado en Programación I - Java Proyecto Banco.
 
 ## Ejemplo resuelto: figuras polimórficas
 ```java
@@ -185,7 +188,7 @@ El `for` no sabe qué hay en cada posición; el enlace dinámico selecciona `are
 4. Extienda el sistema bancario con `CuentaNomina` sin modificar `Banco`.
 
 ## Conexiones
-Anterior: [[Programación I - Java C06 Herencia]]. Siguiente: [[Programación I - Java C08 Interfaces]]. En C++ el polimorfismo requiere `virtual`: [[Programación I - C++ C05 Polimorfismo]]. Ver también [[Programación I - Java C04 Clases, objetos y métodos]].
+Anterior: [[Programación I - Java C06 Herencia]]. Siguiente: [[Programación I - Java C08 Interfaces]]. En C++ el polimorfismo requiere `virtual`: Programación I - C++ C05 Polimorfismo. Ver también [[Programación I - Java C04 Clases, objetos y métodos]].
 
 ## Fuente
 `Material/Java/Teoria/TemaII-C07 Polimorfismo y Clases Abstractas.pdf`.

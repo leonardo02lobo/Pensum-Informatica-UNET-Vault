@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "Legislación - 07 Ley de Ejercicio de la Ingeniería (Decreto 444)"
+tags:
+  - clase
+  - semestre-ix
 materia: Legislación, Valores y Proyecto de País
 fuente: Semestre IX/Legislación, Valores y Proyecto de País/Material/Tema 2/LEY EJERCICIO DE LA INGENIERIA, ARQUITECTURA Y PROFESIONES AFINES.pdf
 ---

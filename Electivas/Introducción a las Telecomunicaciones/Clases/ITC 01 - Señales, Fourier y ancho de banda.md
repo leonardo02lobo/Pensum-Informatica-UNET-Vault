@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ITC 01 - Señales, Fourier y ancho de banda"
+tags:
+  - clase
+  - electiva
 materia: Introducción a las Telecomunicaciones
 fuente: "conocimiento general"
 ---

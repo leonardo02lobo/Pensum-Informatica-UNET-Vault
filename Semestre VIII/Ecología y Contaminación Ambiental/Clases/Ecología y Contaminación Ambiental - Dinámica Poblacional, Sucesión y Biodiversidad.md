@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Ecología y Contaminación Ambiental - Dinámica Poblacional, Sucesión y Biodiversidad"
+tags:
+  - clase
+  - semestre-viii
 materia: Ecología y Contaminación Ambiental
 ---
 # Ecología y Contaminación Ambiental - Dinámica Poblacional, Sucesión y Biodiversidad

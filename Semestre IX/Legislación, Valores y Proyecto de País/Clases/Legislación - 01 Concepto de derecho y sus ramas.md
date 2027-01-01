@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "Legislación - 01 Concepto de derecho y sus ramas"
+tags:
+  - clase
+  - semestre-ix
 materia: Legislación, Valores y Proyecto de País
 fuente: Semestre IX/Legislación, Valores y Proyecto de País/Material/Tema 1/MATERIAL DE APOYO-UNIDAD I.pdf
 ---
@@ -64,7 +67,7 @@ Matices importantes: ambas ramas no son compartimientos estancos. El hurto (lesi
 
 ## Ramas del derecho privado
 - **Civil:** tronco común del derecho privado (personas, familia, bienes o patrimonio, sucesiones, obligaciones y contratos).
-- **Comercial o mercantil:** actos de comercio, estatuto de los comerciantes (individuales, auxiliares y sociales), empresa y establecimiento, contratos mercantiles, títulos de crédito (cheques, letras) y quiebra. Se retoma en [[Legislación - 15 El Registro Mercantil]].
+- **Comercial o mercantil:** actos de comercio, estatuto de los comerciantes (individuales, auxiliares y sociales), empresa y establecimiento, contratos mercantiles, títulos de crédito (cheques, letras) y quiebra. Se retoma en Legislación - 15 El Registro Mercantil.
 - **Internacional privado:** conflictos de leyes en el espacio, nacionalidad, conflictos de jurisdicción, situación de los extranjeros. Se cita el Código de Bustamante (1928), de poca aplicación.
 - **Laboral:** regula en forma tuitiva (protectora) el trabajo humano por cuenta ajena. Con matiz público por la intervención del Estado. Es el eje del Tema 3 (ver [[Legislación - 10 Derecho laboral venezolano - concepto, fuentes y principios]]).
 - **Procesal civil, comercial y laboral; legislación rural.**

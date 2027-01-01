@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "IIA 04 - Juegos, minimax y poda alfa-beta"
+tags:
+  - clase
+  - electiva
 materia: Introducción a la Inteligencia Artificial
 fuente: "conocimiento general"
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADR 05 - Servicios web, correo, proxy y directorio"
+tags:
+  - clase
+  - electiva
 materia: Administración de Redes
 fuente: "conocimiento general"
 ---

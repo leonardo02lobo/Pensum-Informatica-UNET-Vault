@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Análisis Numérico - Bisección"
+tags:
+  - clase
+  - semestre-v
 materia: Análisis Numérico
 fuente: Material/TEMA 2-SOLUCION DE ECUACIONES DE UNA VARIABLE/Teoria/MET NUM ECUACIONES NO LINEALES.pdf
 ---
@@ -77,7 +80,7 @@ Resultado esperado: $x\approx0.6417$ (raíz de $\sqrt x=\cos x$). Pasos necesari
 3. Aproxime $\sqrt[3]{25}$ con $x^3-25=0$ en $[2,3]$. (Resp.: 2.9240.)
 
 ## Conexiones
-Se usa en [[Análisis Numérico - Asignación 1 NACA y ajuste de datos]] y como pregunta teórica de [[Análisis Numérico - Parcial 1 cuestionario resuelto]]. Compare velocidad con [[Análisis Numérico - Newton-Raphson y Secante]].
+Se usa en Análisis Numérico - Asignación 1 NACA y ajuste de datos y como pregunta teórica de Análisis Numérico - Parcial 1 cuestionario resuelto. Compare velocidad con [[Análisis Numérico - Newton-Raphson y Secante]].
 
 ## Fuente
 `Material/TEMA 2-SOLUCION DE ECUACIONES DE UNA VARIABLE/Teoria/MET NUM ECUACIONES NO LINEALES.pdf` y `Scripts Tema 2/Scripts Tema 2/metodo_biseccion.m`.

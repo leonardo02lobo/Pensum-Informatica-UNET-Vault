@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VIII]
+title: "Electiva VIII"
+tags:
+  - materia
+  - semestre-viii
 semestre: VIII
 prelacion_uc: "90 UC"
 ---

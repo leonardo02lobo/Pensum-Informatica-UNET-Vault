@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Física I - Tema 3 Problemas de movimiento circular"
+tags:
+  - clase
+  - semestre-ii
 materia: Física I
 fuente: Material/Parcial 1/PR13-1_imprimir.pdf; PR13-1.pps; PP13-0.pdf
 ---

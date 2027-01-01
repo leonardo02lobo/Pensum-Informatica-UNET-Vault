@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "AA 05 - Aprendizaje no supervisado"
+tags:
+  - clase
+  - electiva
 materia: Aprendizaje Automático
 fuente: "conocimiento general"
 ---
@@ -87,7 +90,7 @@ Z = PCA(2).fit_transform(Xi)                              # proyección 2D
 - Autovalores, autovectores y SVD: [[Matemática III]] y [[Matemática IV]].
 - Covarianza y varianza: [[Estadística I]].
 - Mapas autoorganizados como agrupamiento neuronal: [[RNLD 04 - Redes RBF, Kohonen y Hopfield]].
-- Exploración previa al modelado: [[APD 03 - Análisis exploratorio y estadística descriptiva]].
+- Exploración previa al modelado: APD 03 - Análisis exploratorio y estadística descriptiva.
 
 ## Fuente
 Conocimiento general (Hastie et al., *ESL* cap. 14; Géron; Ester et al. 1996 para DBSCAN). Verificar el temario con el programa oficial.

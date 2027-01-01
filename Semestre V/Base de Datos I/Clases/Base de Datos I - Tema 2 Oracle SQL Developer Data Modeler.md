@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 2 - Guía de Oracle SQL Developer Data Modeler"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaII/materialDeApoyo/oracle-sql-developer-data-modeler-users-guide.pdf
 ---
@@ -33,7 +36,7 @@ Objetos específicos de un SGBD (para Oracle: tablespaces, secuencias, sinónimo
 
 ## 3. Enfoques de modelado
 - **Top-down**: diseñar una base nueva. Pasos: información de negocio -> modelo de procesos (DFD) -> **modelo lógico** (crear entidades con atributos y UID; crear relaciones M:N, 1:N, 1:N identificante, 1:1; aplicar *Design Rules*; ingeniería directa a relacional) -> (opcional multidimensional) -> relacional (dividir/unir tablas) -> físico -> generar DDL.
-- **Bottom-up**: partir de una base existente: importar el diccionario de datos o un archivo DDL (ingeniería inversa) y obtener los modelos. Es el procedimiento del Tema 5, donde se obtiene el diseño físico por ingeniería inversa de las tablas ya cargadas en Oracle XE ([[Base de Datos I - Tema 5 Caso Práctico Gestión de Ventas]]).
+- **Bottom-up**: partir de una base existente: importar el diccionario de datos o un archivo DDL (ingeniería inversa) y obtener los modelos. Es el procedimiento del Tema 5, donde se obtiene el diseño físico por ingeniería inversa de las tablas ya cargadas en Oracle XE (Base de Datos I - Tema 5 Caso Práctico Gestión de Ventas).
 - **Targeted**: adaptar una base existente a nuevos requisitos (comparar modelos y fusionar cambios).
 
 ## 4. Tutorial del manual: base de datos de una biblioteca

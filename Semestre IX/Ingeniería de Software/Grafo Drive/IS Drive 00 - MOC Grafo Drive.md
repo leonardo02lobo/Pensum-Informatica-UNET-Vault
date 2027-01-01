@@ -1,7 +1,13 @@
 ---
+title: "MOC — Grafo Ingeniería de Software (Drive UNET)"
 titulo: "MOC — Grafo Ingeniería de Software (Drive UNET)"
 tipo: mapa-de-contenido
-tags: [ingenieria-de-software, moc, drive-unet, planificacion, grafo]
+tags:
+  - ingenieria-de-software
+  - moc
+  - drive-unet
+  - planificacion
+  - grafo
 fecha: 2026-12-10
 fuente: "https://drive.google.com/drive/folders/16bMin_8Ko6K897Zwu3N_ycO2AwcuJZG2"
 ---

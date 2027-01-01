@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Estructura de Datos - Tipos Abstractos de Datos y Plantillas en C++"
+tags:
+  - clase
+  - semestre-iii
 materia: Estructura de Datos
 ---
 # Estructura de Datos - Tipos Abstractos de Datos y Plantillas en C++

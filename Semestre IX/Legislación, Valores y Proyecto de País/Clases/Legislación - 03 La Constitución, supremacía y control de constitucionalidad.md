@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "Legislación - 03 La Constitución, supremacía y control de constitucionalidad"
+tags:
+  - clase
+  - semestre-ix
 materia: Legislación, Valores y Proyecto de País
 fuente: Semestre IX/Legislación, Valores y Proyecto de País/Material/Tema 1/MATERIAL DE APOYO-UNIDAD I.pdf
 ---
@@ -60,7 +63,7 @@ Art. 202 CRBV (citado en el material): "La ley es el acto sancionado por la Asam
 
 ## Conexiones
 - Sigue [[Legislación - 04 El Estado, el pueblo, la persona y la nacionalidad]].
-- La Constitución garantiza derechos relevantes para el profesional: trabajo (arts. 87 y 89, ver [[Legislación - 10 Derecho laboral venezolano - concepto, fuentes y principios]]) y ciencia y tecnología (art. 110, ver [[Legislación - 19 Delitos informáticos]]).
+- La Constitución garantiza derechos relevantes para el profesional: trabajo (arts. 87 y 89, ver [[Legislación - 10 Derecho laboral venezolano - concepto, fuentes y principios]]) y ciencia y tecnología (art. 110, ver Legislación - 19 Delitos informáticos).
 
 ## Fuente
 `Material/Tema 1/MATERIAL DE APOYO-UNIDAD I.pdf` (secciones "La Constitución", "Partes", "Carácter normativo y superior", "Supraconstitucionalidad", "Inconstitucionalidad" y "La ley"). La relación con ejemplos es reconstrucción.

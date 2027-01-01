@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Ecología y Contaminación Ambiental - Residuos Sólidos, Suelos y RAEE"
+tags:
+  - clase
+  - semestre-viii
 materia: Ecología y Contaminación Ambiental
 ---
 # Ecología y Contaminación Ambiental - Residuos Sólidos, Suelos y RAEE
@@ -54,7 +57,7 @@ Frente al modelo lineal (*extraer $\to$ fabricar $\to$ usar $\to$ desechar*), la
    - *Respuesta*: las geomembranas evitan la infiltración de lixiviados hacia el suelo y aguas subterráneas; las chimeneas capturan el biogás ($\text{CH}_4$) para quemarlo o aprovecharlo energéticamente, evitando explosiones y reduciendo emisiones de GEI.
 
 ## Conexiones
-- Arquitectura física del hardware y componentes electrónicos en [[Arquitectura del Computador]] y [[Sistemas Digitales]].
+- Arquitectura física del hardware y componentes electrónicos en Arquitectura del Computador y Sistemas Digitales.
 - Marco regulatorio y estándares de gestión en [[Ecología y Contaminación Ambiental - Gestión Ambiental, ISO 14001 e Informática Verde]].
 
 ## Fuente

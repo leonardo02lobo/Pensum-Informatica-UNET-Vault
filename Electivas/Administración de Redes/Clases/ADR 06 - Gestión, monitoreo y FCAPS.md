@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADR 06 - Gestión, monitoreo y FCAPS"
+tags:
+  - clase
+  - electiva
 materia: Administración de Redes
 fuente: "conocimiento general"
 ---

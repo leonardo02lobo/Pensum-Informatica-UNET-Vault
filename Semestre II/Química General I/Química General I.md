@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-II]
+title: "Química General I"
+tags:
+  - materia
+  - semestre-ii
 semestre: II
 ---
 # Química General I

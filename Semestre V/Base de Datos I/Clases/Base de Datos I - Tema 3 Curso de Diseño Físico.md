@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 3 - Diseño físico relacional: mapeo, supertipos, arcos y normalización"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaIII/materialApoyo/Curso de Diseño Fisico.pdf
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Economía - Problema Económico, Necesidades y Bienes"
+tags:
+  - clase
+  - semestre-vi
 materia: Economía
 ---
 # Economía - Problema Económico, Necesidades y Bienes

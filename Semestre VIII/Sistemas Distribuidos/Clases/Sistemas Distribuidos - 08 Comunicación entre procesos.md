@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Sistemas Distribuidos - 08 Comunicación entre procesos"
+tags:
+  - clase
+  - semestre-viii
 materia: Sistemas Distribuidos
 fuente: ~/Documentos/UNET/Sistema Distribuidos/P1/Clase 3/ComunicacionProcesos.pdf y Clase 1 Complemento.pdf (§1.6)
 ---

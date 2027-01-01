@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Comunicaciones II - 09 OSINT reconocimiento pasivo y Google Hacking"
+tags:
+  - clase
+  - semestre-vii
 materia: Comunicaciones II
 fuente: ~/Documentos/UNET/Comunicaciones 2/parcial 2/Informe_OSINT_UNET.md
 ---

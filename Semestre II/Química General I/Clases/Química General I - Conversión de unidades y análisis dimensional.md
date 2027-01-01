@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Química General I - Conversión de unidades y análisis dimensional"
+tags:
+  - clase
+  - semestre-ii
 materia: Química General I
 fuente: Material/DOC-20230614-WA0042.pdf
 ---

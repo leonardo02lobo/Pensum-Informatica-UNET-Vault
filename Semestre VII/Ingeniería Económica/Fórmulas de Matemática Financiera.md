@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-VII]
+title: "Fórmulas de Matemática Financiera"
+tags:
+  - tema
+  - semestre-vii
 semestre: VII
 ---
 # Fórmulas de Matemática Financiera

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Compiladores - 05 Análisis Sintáctico Descendente LL(1)"
+tags:
+  - clase
+  - semestre-vii
 materia: Compiladores e Intérpretes
 fuente: conocimiento general (Aho et al., Louden)
 ---

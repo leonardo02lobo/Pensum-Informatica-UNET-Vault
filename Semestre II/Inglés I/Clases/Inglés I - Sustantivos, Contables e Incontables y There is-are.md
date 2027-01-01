@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Inglés I - Sustantivos, Contables e Incontables y There is-are"
+tags:
+  - clase
+  - semestre-ii
 materia: Inglés I
 ---
 # Inglés I - Sustantivos, Contables e Incontables y There is-are

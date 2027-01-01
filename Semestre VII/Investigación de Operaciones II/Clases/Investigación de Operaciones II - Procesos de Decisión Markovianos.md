@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Investigación de Operaciones II - Procesos de Decisión Markovianos"
+tags:
+  - clase
+  - semestre-vii
 materia: Investigación de Operaciones II
 ---
 # Investigación de Operaciones II - Procesos de Decisión Markovianos

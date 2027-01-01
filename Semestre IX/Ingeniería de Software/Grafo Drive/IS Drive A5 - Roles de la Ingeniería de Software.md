@@ -1,8 +1,14 @@
 ---
+title: "A5 — Roles de la Ingeniería de Software"
 titulo: "A5 — Roles de la Ingeniería de Software"
 tipo: nota-pdf
 bloque: A
-tags: [ingenieria-de-software, bloque-a, roles, equipos, gestion-humana]
+tags:
+  - ingenieria-de-software
+  - bloque-a
+  - roles
+  - equipos
+  - gestion-humana
 pdf_origen: "Material Complementario/Tema 2. Roles de la Ingeniería de Software.pdf"
 paginas: 20
 fecha: 2026-12-10

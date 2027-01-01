@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "GT 03 - Vigilancia tecnológica y prospectiva"
+tags:
+  - clase
+  - electiva
 materia: Gestión Tecnológica
 fuente: "conocimiento general"
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Análisis Numérico - Práctica 2 Ecuaciones no lineales"
+tags:
+  - clase
+  - semestre-v
 materia: Análisis Numérico
 fuente: Material/TEMA 2-SOLUCION DE ECUACIONES DE UNA VARIABLE/Teoria/practica_2.pdf
 ---
@@ -44,7 +47,7 @@ Intervalo con raíz de multiplicidad par; derivada mal escrita; olvidar el punto
 2. ¿Qué ocurre con Newton en $f(x)=x^{1/3}$, $x_0=1$? (Resp.: $x_{n+1}=-2x_n$: diverge; $f'$ infinita en la raíz.)
 
 ## Conexiones
-Los mismos métodos con datos reales en [[Análisis Numérico - Asignación 1 NACA y ajuste de datos]].
+Los mismos métodos con datos reales en Análisis Numérico - Asignación 1 NACA y ajuste de datos.
 
 ## Fuente
 `Material/TEMA 2-.../Teoria/practica_2.pdf`. Los valores numéricos de las raíces fueron calculados para esta nota.

@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-I]
+title: "Matemática Discreta"
+tags:
+  - materia
+  - semestre-i
 semestre: I
 ---
 # Matemática Discreta

@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Electivas"
+tags:
+  - electiva
 ---
 # Electivas
 

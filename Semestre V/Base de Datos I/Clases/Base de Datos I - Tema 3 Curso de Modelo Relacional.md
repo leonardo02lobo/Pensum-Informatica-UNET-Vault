@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 3 - El modelo relacional y el álgebra relacional"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaIII/materialApoyo/Curso de Modelo Relacional.pdf
 ---
@@ -91,7 +94,7 @@ Con las tres relaciones anteriores:
 ## Conexiones
 - Diseño físico y normalización: [[Base de Datos I - Tema 3 Curso de Diseño Físico]].
 - Ejemplo guiado completo: [[Base de Datos I - Tema 3 Caso Práctico Ejemplo Servicios Informáticos]].
-- SQL: [[Base de Datos I - Tema 4 Curso de SQL Básico]], [[Base de Datos I - Tema 5 Consultas avanzadas SQL]].
+- SQL: [[Base de Datos I - Tema 4 Curso de SQL Básico]], Base de Datos I - Tema 5 Consultas avanzadas SQL.
 - Teoría de [[Estructura de Datos]]: conjuntos y relaciones.
 
 ## Fuente

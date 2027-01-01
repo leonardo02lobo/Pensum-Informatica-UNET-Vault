@@ -1,5 +1,10 @@
 ---
-tags: [moc, drive, recursos, guia]
+title: "Recursos Drive UNET · Índice y Guía de Contribución"
+tags:
+  - moc
+  - drive
+  - recursos
+  - guia
 ---
 # Recursos Drive UNET · Índice y Guía de Contribución
 

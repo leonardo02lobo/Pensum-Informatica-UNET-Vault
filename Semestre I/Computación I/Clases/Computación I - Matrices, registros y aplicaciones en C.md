@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Computación I - Matrices, registros y aplicaciones en C"
+tags:
+  - clase
+  - semestre-i
 materia: Computación I
 ---
 # Computación I - Matrices, registros y aplicaciones en C

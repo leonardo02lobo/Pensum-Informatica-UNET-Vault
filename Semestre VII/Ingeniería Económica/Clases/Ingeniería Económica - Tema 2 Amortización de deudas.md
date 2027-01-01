@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Ingeniería Económica - Tema 2: Amortización de deudas"
+tags:
+  - clase
+  - semestre-vii
 materia: Ingeniería Económica
 fuente: Material/Tema 2- Factores y Amortización/Presentación IE-2.pdf (parte de amortización)
 ---

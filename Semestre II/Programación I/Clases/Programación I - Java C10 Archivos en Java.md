@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java C10 - Archivos en Java"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/TemaII-C10 Archivos en Java.pdf
 ---
@@ -112,7 +115,7 @@ static ArrayList<Cuenta> cargar(String f) throws IOException, ClassNotFoundExcep
     }
 }
 ```
-Se serializa la colección completa de una vez; es el patrón usado en el proyecto final y en el banco para "persistir" datos (ver [[Programación I - Java Proyecto final 2024]]).
+Se serializa la colección completa de una vez; es el patrón usado en el proyecto final y en el banco para "persistir" datos (ver Programación I - Java Proyecto final 2024).
 
 ## Errores comunes
 - No cerrar el flujo (datos perdidos o archivo bloqueado).

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Análisis Numérico - Práctica 1 Errores de redondeo"
+tags:
+  - clase
+  - semestre-v
 materia: Análisis Numérico
 fuente: Material/Tema 1-APROXIMACIONES Y ERRORES/Practica 1 Errores.pdf
 ---
@@ -48,7 +51,7 @@ Para $f(x,y)$: $\Delta f\approx|\partial_xf|\Delta x+|\partial_yf|\Delta y$. Sum
 2. ¿Cuál es el épsilon de máquina en doble precisión? (Resp.: $2^{-52}\approx2.22\times10^{-16}$.)
 
 ## Conexiones
-Los errores de truncamiento reaparecen en [[Análisis Numérico - Bisección]] (criterios de parada), en el número de condición ([[Análisis Numérico - Práctica 4 Sistemas lineales]]) y en el análisis de error de [[Análisis Numérico - Integración numérica Newton-Cotes]]. Requisito previo: [[Matemática IV]].
+Los errores de truncamiento reaparecen en [[Análisis Numérico - Bisección]] (criterios de parada), en el número de condición (Análisis Numérico - Práctica 4 Sistemas lineales) y en el análisis de error de Análisis Numérico - Integración numérica Newton-Cotes. Requisito previo: [[Matemática IV]].
 
 ## Fuente
 `Material/Tema 1-APROXIMACIONES Y ERRORES/Practica 1 Errores.pdf` (escaneado; leídas las 2 páginas como imagen). Los datos numéricos exactos de los incisos a), c) y d) deben contrastarse con el PDF original, porque la resolución de la imagen es baja.

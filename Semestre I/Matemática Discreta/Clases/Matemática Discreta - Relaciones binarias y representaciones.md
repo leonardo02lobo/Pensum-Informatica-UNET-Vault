@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Matemática Discreta - Relaciones binarias y representaciones"
+tags:
+  - clase
+  - semestre-i
 materia: Matemática Discreta
 ---
 # Matemática Discreta - Relaciones binarias y representaciones

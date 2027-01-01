@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Organización"
+tags:
+  - electiva
 ---
 # Organización
 

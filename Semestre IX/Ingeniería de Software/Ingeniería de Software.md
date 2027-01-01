@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-IX]
+title: "Ingeniería de Software"
+tags:
+  - materia
+  - semestre-ix
 semestre: IX
 ---
 # Ingeniería de Software

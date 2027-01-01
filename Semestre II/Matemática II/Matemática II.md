@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-II]
+title: "Matemática II"
+tags:
+  - materia
+  - semestre-ii
 semestre: II
 ---
 # Matemática II

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java C02 - Entrada/salida, conversiones y estructuras de control"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/TemaI-C02 POO y Sintaxys Básica_.pdf
 ---
@@ -173,7 +176,7 @@ El `do-while` garantiza al menos una lectura; el `for` acumula; el promedio se c
 
 ## Conexiones
 - Anterior: [[Programación I - Java C01 Introducción a Java y sintaxis]]. Siguiente: [[Programación I - Java C04 Clases, objetos y métodos]].
-- Estas mismas estructuras de control existen en C (ver [[Computación I - Elementos del lenguaje C, tipos y operadores]]) y se usan en los ejercicios de [[Programación I - Java Ejercicios C01 C02 C03 y su resolución]].
+- Estas mismas estructuras de control existen en C (ver [[Computación I - Elementos del lenguaje C, tipos y operadores]]) y se usan en los ejercicios de Programación I - Java Ejercicios C01 C02 C03 y su resolución.
 
 ## Fuente
 `Material/Java/Teoria/TemaI-C02 POO y Sintaxys Básica_.pdf`.

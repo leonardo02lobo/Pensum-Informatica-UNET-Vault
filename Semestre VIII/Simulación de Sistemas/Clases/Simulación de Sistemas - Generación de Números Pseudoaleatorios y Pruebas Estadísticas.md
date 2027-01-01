@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Simulación de Sistemas - Generación de Números Pseudoaleatorios y Pruebas Estadísticas"
+tags:
+  - clase
+  - semestre-viii
 materia: Simulación de Sistemas
 ---
 # Simulación de Sistemas - Generación de Números Pseudoaleatorios y Pruebas Estadísticas
@@ -70,7 +73,7 @@ Para simulaciones modernas se usan generadores de período inmenso como **Mersen
 
 ## Conexiones
 - Pruebas de bondad de ajuste e hipótesis en [[Estadística II]].
-- Aritmética modular en [[Estructuras Discretas]].
+- Aritmética modular en Estructuras Discretas.
 - Uso de $U(0,1)$ para generar distribuciones en [[Simulación de Sistemas - Generación de Variables Aleatorias]].
 
 ## Fuente

@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-VII]
+title: "Tiny++ Compilador e IDE"
+tags:
+  - tema
+  - semestre-vii
 semestre: VII
 ---
 # Tiny++ Compilador e IDE

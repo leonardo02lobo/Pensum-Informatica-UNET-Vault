@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VIII]
+title: "Simulación de Sistemas"
+tags:
+  - materia
+  - semestre-viii
 semestre: VIII
 ---
 # Simulación de Sistemas

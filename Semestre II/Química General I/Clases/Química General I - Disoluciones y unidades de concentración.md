@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Química General I - Disoluciones y unidades de concentración"
+tags:
+  - clase
+  - semestre-ii
 materia: Química General I
 fuente: conocimiento general
 ---

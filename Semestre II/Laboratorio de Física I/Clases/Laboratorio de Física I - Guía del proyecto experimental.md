@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Laboratorio de Física I - Guía del proyecto experimental"
+tags:
+  - clase
+  - semestre-ii
 materia: Laboratorio de Física I
 fuente: Material/DOC-20230412-WA0012..pdf
 ---

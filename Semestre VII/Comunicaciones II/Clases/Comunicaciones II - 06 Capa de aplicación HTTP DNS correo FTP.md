@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Comunicaciones II - 06 Capa de aplicación HTTP DNS correo FTP"
+tags:
+  - clase
+  - semestre-vii
 materia: Comunicaciones II
 fuente: conocimiento general; parcial 1 (API REST del blog)
 ---

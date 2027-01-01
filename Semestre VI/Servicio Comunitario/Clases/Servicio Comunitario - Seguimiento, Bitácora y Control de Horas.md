@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Servicio Comunitario - Seguimiento, Bitácora y Control de Horas"
+tags:
+  - clase
+  - semestre-vi
 materia: Servicio Comunitario
 ---
 # Servicio Comunitario - Seguimiento, Bitácora y Control de Horas

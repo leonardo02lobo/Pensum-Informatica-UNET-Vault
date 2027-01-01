@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 3 - Caso de estudio: diseño físico y álgebra relacional"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaIII/casoEstudio/ (Caso de Estudio Tema 3 2025-1.pdf, Equipo 9 - Tema 3 - 2025-1 - Caso Estudio.pdf/.docx, Planilla Descripción Casos de Prueba.docx)
 ---
@@ -60,7 +63,7 @@ Consultas (patrón join -> selección -> proyección):
 Observación: en la consulta 4, al ser un join interno, solo salen ítems con promoción; los sin promoción (PromoID nulo) quedan fuera.
 
 ## 4. Planilla de casos de prueba
-El Material incluye la "Planilla Descripción de Caso de Prueba de Base de Datos" (formato CPBDnn): tabla(s), descripción de la transacción, **escenarios normales** (sentencias INSERT/UPDATE/DELETE que cumplen las restricciones y deben ejecutarse) y **escenarios de restricciones** (sentencias que violan alguna restricción y deben fallar, indicando la restricción). Se usa a partir del Tema 4 ([[Base de Datos I - Tema 4 Caso de Estudio Diseño e Implementación]]).
+El Material incluye la "Planilla Descripción de Caso de Prueba de Base de Datos" (formato CPBDnn): tabla(s), descripción de la transacción, **escenarios normales** (sentencias INSERT/UPDATE/DELETE que cumplen las restricciones y deben ejecutarse) y **escenarios de restricciones** (sentencias que violan alguna restricción y deben fallar, indicando la restricción). Se usa a partir del Tema 4 (Base de Datos I - Tema 4 Caso de Estudio Diseño e Implementación).
 
 ## Errores comunes
 - Generar el físico por ingeniería directa del lógico cuando se exige crearlo manualmente en un archivo nuevo.

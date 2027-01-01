@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADBD 04 - Segmentos Undo, Temp y constraints"
+tags:
+  - clase
+  - electiva
 materia: Administración de Base de Datos
 fuente: "~/Documentos/UNET/administracion DB/parcial 2 informe 2 (Clase 7. Segmentos especiales y Constrints..pdf, README.md) y conocimiento general"
 ---

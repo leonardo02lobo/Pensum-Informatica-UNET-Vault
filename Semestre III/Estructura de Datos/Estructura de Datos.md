@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-III]
+title: "Estructura de Datos"
+tags:
+  - materia
+  - semestre-iii
 semestre: III
 ---
 # Estructura de Datos

@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-X]
+title: "TAP Pasantía"
+tags:
+  - materia
+  - semestre-x
 semestre: X
 prelacion_uc: "100% de la carrera"
 ---

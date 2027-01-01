@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-1]
+title: "Matemática I - Razón de cambio y razones relacionadas"
+tags:
+  - clase
+  - semestre-1
 materia: Matemática I
 fuente: Material/GUIAS/Guía de APLICACIONES DE DERIVADAS.pdf (sección V, ejercicios 68-87)
 ---

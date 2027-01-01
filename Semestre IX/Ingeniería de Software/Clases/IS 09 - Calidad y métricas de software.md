@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "IS 09 - Calidad y métricas de software"
+tags:
+  - clase
+  - semestre-ix
 materia: Ingeniería de Software
 fuente: "conocimiento general"
 ---

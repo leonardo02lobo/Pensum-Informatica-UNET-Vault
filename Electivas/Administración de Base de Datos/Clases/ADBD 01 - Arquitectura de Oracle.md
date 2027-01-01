@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADBD 01 - Arquitectura de Oracle"
+tags:
+  - clase
+  - electiva
 materia: Administración de Base de Datos
 fuente: "~/Documentos/UNET/administracion DB (COMANDOS_DBA_REFERENCIA.md, CONFIGURACION_INICIAL_DBA_COMEDOR.md) y conocimiento general"
 ---

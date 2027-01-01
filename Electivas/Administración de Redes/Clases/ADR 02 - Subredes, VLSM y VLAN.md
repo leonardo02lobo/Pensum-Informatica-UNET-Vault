@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADR 02 - Subredes, VLSM y VLAN"
+tags:
+  - clase
+  - electiva
 materia: Administración de Redes
 fuente: "conocimiento general"
 ---

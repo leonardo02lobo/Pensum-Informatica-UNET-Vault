@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Química General I - Gases ideales y reales"
+tags:
+  - clase
+  - semestre-ii
 materia: Química General I
 fuente: conocimiento general
 ---

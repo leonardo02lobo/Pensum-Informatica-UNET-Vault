@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "AA 06 - Métricas y validación de modelos"
+tags:
+  - clase
+  - electiva
 materia: Aprendizaje Automático
 fuente: "conocimiento general"
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 1 - Marco DAMA-DMBOK y metodología de desarrollo de base de datos"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaI/materialApoyo/Metodologia de Base de Datos.pdf
 ---

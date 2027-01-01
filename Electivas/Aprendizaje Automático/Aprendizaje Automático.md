@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Aprendizaje Automático"
+tags:
+  - electiva
 ---
 # Aprendizaje Automático
 

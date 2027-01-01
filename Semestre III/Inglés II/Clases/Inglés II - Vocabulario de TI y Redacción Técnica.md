@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Inglés II - Vocabulario de TI y Redacción Técnica"
+tags:
+  - clase
+  - semestre-iii
 materia: Inglés II
 ---
 # Inglés II - Vocabulario de TI y Redacción Técnica

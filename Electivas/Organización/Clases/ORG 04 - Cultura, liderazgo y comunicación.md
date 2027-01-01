@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ORG 04 - Cultura, liderazgo y comunicación"
+tags:
+  - clase
+  - electiva
 materia: Organización
 fuente: "conocimiento general"
 ---

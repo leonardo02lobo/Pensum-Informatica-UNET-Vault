@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "IIA 07 - Aprendizaje, PLN, visión y ética"
+tags:
+  - clase
+  - electiva
 materia: Introducción a la Inteligencia Artificial
 fuente: "conocimiento general"
 ---

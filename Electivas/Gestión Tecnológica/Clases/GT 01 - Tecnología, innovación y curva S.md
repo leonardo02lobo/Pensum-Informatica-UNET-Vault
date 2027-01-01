@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "GT 01 - Tecnología, innovación y curva S"
+tags:
+  - clase
+  - electiva
 materia: Gestión Tecnológica
 fuente: "conocimiento general"
 ---

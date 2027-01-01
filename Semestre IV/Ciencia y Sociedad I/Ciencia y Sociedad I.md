@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-IV]
+title: "Ciencia y Sociedad I"
+tags:
+  - materia
+  - semestre-iv
 semestre: IV
 ---
 # Ciencia y Sociedad I

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Investigación de Operaciones II - Cadenas de Markov y Matriz de Transición"
+tags:
+  - clase
+  - semestre-vii
 materia: Investigación de Operaciones II
 ---
 # Investigación de Operaciones II - Cadenas de Markov y Matriz de Transición

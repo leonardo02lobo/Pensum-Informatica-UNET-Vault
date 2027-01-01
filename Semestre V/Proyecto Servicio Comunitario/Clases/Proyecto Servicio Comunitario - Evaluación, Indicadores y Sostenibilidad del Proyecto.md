@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Proyecto Servicio Comunitario - Evaluación, Indicadores y Sostenibilidad del Proyecto"
+tags:
+  - clase
+  - semestre-v
 materia: Proyecto Servicio Comunitario
 ---
 # Proyecto Servicio Comunitario - Evaluación, Indicadores y Sostenibilidad del Proyecto

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Matemática Discreta - Teoría de conjuntos y operaciones básicas"
+tags:
+  - clase
+  - semestre-i
 materia: Matemática Discreta
 ---
 # Matemática Discreta - Teoría de conjuntos y operaciones básicas

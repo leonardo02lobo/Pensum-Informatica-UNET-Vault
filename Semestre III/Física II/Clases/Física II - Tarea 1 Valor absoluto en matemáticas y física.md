@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Física II - Tarea 1 Valor absoluto en matemáticas y física"
+tags:
+  - clase
+  - semestre-iii
 materia: Física II
 fuente: Material/Tarea 1.docx
 ---
@@ -7,7 +10,7 @@ fuente: Material/Tarea 1.docx
 
 Materia: [[Física II]]
 Anterior: [[Física II - Libro Sears-Zemansky y mapa del curso]]
-Siguiente: [[Física II - Carga eléctrica y ley de Coulomb]]
+Siguiente: Física II - Carga eléctrica y ley de Coulomb
 
 ## Contexto y objetivo
 `Tarea 1.docx` es una tarea de Física 2 (Departamento de Matemática y Física, noviembre de 2024) sobre el **valor absoluto**: qué es, propiedades, interpretación geométrica y aplicaciones en física. Las fórmulas del docx no se conservaron en la conversión a texto; aquí se reconstruyen con las definiciones estándar. El valor absoluto es clave en Física II: la ley de Coulomb usa $|q_1q_2|$ para obtener la magnitud de la fuerza, y el signo se maneja aparte.
@@ -36,7 +39,7 @@ Demostración de la desigualdad triangular: como $-|x|\le x\le|x|$ y $-|y|\le y\
 - **Rapidez**: $|v|$ (magnitud del vector velocidad).
 - **Magnitud de vectores**: fuerza, desplazamiento, aceleración: $|\vec F|=\sqrt{F_x^2+F_y^2+F_z^2}$.
 - **Energía**: la cinética $\tfrac12 mv^2$ es siempre positiva (depende de $|v|^2$); para la potencial se usa |ΔU| cuando solo interesa la cantidad.
-- **Electricidad (este curso)**: $F=k\dfrac{|q_1q_2|}{r^2}$ y $E=k\dfrac{|q|}{r^2}$ dan magnitudes; atracción o repulsión se decide por los signos ([[Física II - Carga eléctrica y ley de Coulomb]]).
+- **Electricidad (este curso)**: $F=k\dfrac{|q_1q_2|}{r^2}$ y $E=k\dfrac{|q|}{r^2}$ dan magnitudes; atracción o repulsión se decide por los signos (Física II - Carga eléctrica y ley de Coulomb).
 
 ## 5. Ejemplo práctico: movimiento rectilíneo
 Un móvil va de $x=2$ m a $x=10$ m y luego regresa a $x=6$ m.
@@ -64,7 +67,7 @@ Un móvil va de $x=2$ m a $x=10$ m y luego regresa a $x=6$ m.
 5. Demuestra $|xy|=|x||y|$ usando $|x|=\sqrt{x^2}$. ($\sqrt{x^2y^2}=\sqrt{x^2}\sqrt{y^2}$)
 
 ## Conexiones
-Ver vectores en [[Física I]] y el cálculo en [[Matemática I]]. Continúa con [[Física II - Carga eléctrica y ley de Coulomb]].
+Ver vectores en [[Física I]] y el cálculo en [[Matemática I]]. Continúa con Física II - Carga eléctrica y ley de Coulomb.
 
 ## Fuente
 `Material/Tarea 1.docx`. Texto leído por LibreOffice; las expresiones matemáticas no se extrajeron y se reconstruyeron con las definiciones estándar. La tarea es una investigación teórica, no tiene problemas numéricos propios; los ejemplos de las secciones 5 y 6 son adicionales.

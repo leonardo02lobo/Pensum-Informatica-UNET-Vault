@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-X]
+title: "Estructura del informe de trabajo de grado"
+tags:
+  - tema
+  - semestre-x
 ---
 # Estructura del informe de trabajo de grado
 

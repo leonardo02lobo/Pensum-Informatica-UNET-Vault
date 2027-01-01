@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "Interfaces Digitales Biomédicas - Microcontroladores y Protocolos de Comunicación"
+tags:
+  - clase
+  - electiva
 materia: Interfaces Digitales Biomédicas
 ---
 # Interfaces Digitales Biomédicas - Microcontroladores y Protocolos de Comunicación

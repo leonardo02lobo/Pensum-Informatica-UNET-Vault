@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Análisis Numérico - Mínimos cuadrados e interpolación"
+tags:
+  - clase
+  - semestre-v
 materia: Análisis Numérico
 fuente: Material/TEMA 3-INTERPOLACION Y APROXIMACION POLINOMIAL/MINIMOS CUADRADOS.pdf; Scripts Tema 3/ (polinomio_lagrange.m, otro.m, minimos_cuadrados.m); Scripts Tema 2 (metodo_Newthon.m)
 ---
@@ -10,7 +13,7 @@ Anterior: [[Análisis Numérico - Práctica 2 Ecuaciones no lineales]]
 Siguiente: [[Análisis Numérico - Gauss con pivoteo y factorización LU]]
 
 ## Contexto y objetivo
-El Tema 3 trata dos formas de construir una función a partir de datos $(x_i,y_i)$: **interpolar** (pasar exactamente por los puntos: Lagrange, diferencias divididas de Newton) y **aproximar** (pasar "cerca": mínimos cuadrados). El único PDF del tema es la presentación "Aproximación de mínimos cuadrados" (Prof. Jenny Pérez); los scripts `polinomio_lagrange.m`, `otro.m`, `metodo_Newthon.m` y `minimos_cuadrados.m` ilustran la interpolación y la regresión. Se añade teoría general de interpolación porque es parte del temario y se evalúa en [[Análisis Numérico - Parcial 1 cuestionario resuelto]].
+El Tema 3 trata dos formas de construir una función a partir de datos $(x_i,y_i)$: **interpolar** (pasar exactamente por los puntos: Lagrange, diferencias divididas de Newton) y **aproximar** (pasar "cerca": mínimos cuadrados). El único PDF del tema es la presentación "Aproximación de mínimos cuadrados" (Prof. Jenny Pérez); los scripts `polinomio_lagrange.m`, `otro.m`, `metodo_Newthon.m` y `minimos_cuadrados.m` ilustran la interpolación y la regresión. Se añade teoría general de interpolación porque es parte del temario y se evalúa en Análisis Numérico - Parcial 1 cuestionario resuelto.
 
 ## A. Mínimos cuadrados (regresión lineal)
 **Planteamiento.** Un experimento produce $(x_1,y_1),\dots,(x_n,y_n)$ con abscisas distintas. Se busca $f(x)=ax+b$ (la presentación usa $y=b+mx$). Cada dato cumple $y_i=f(x_i)+e_i$, donde $e_i$ es el error de medición. Las normas posibles de los residuos $r_i=y_i-f(x_i)$ son $\ell_1$, $\ell_2$ y $\ell_\infty$; mínimos cuadrados usa $\ell_2$ al cuadrado (diferenciable y con solución en forma cerrada).
@@ -29,7 +32,7 @@ B = A\C;  yp = B(1) + B(2)*x;
 plot(x,y,'*'); hold on; plot(x,yp);
 ```
 
-**Linealización de modelos no lineales.** Si el modelo no es lineal en los parámetros se transforma: $y=ae^{bx}\Rightarrow\ln y=\ln a+bx$; $y=ax^b\Rightarrow\ln y=\ln a+b\ln x$; $k=\dfrac{k_{max}c^2}{c_s+c^2}\Rightarrow\dfrac1k=\dfrac1{k_{max}}+\dfrac{c_s}{k_{max}}\dfrac1{c^2}$ (caso de [[Análisis Numérico - Asignación 1 NACA y ajuste de datos]]). Caso del parcial: $y=K\sin(t+\varphi)=a\cos t+b\sin t$ con $a=K\sin\varphi$, $b=K\cos\varphi$ es **lineal en $(a,b)$**: se resuelve $A^TA\,c=A^Ty$ (ver [[Análisis Numérico - Parcial 1 cuestionario resuelto]]). Para ajuste polinomial de grado $m$: matriz de Vandermonde $V$ y ecuaciones normales $V^TVc=V^Ty$.
+**Linealización de modelos no lineales.** Si el modelo no es lineal en los parámetros se transforma: $y=ae^{bx}\Rightarrow\ln y=\ln a+bx$; $y=ax^b\Rightarrow\ln y=\ln a+b\ln x$; $k=\dfrac{k_{max}c^2}{c_s+c^2}\Rightarrow\dfrac1k=\dfrac1{k_{max}}+\dfrac{c_s}{k_{max}}\dfrac1{c^2}$ (caso de Análisis Numérico - Asignación 1 NACA y ajuste de datos). Caso del parcial: $y=K\sin(t+\varphi)=a\cos t+b\sin t$ con $a=K\sin\varphi$, $b=K\cos\varphi$ es **lineal en $(a,b)$**: se resuelve $A^TA\,c=A^Ty$ (ver Análisis Numérico - Parcial 1 cuestionario resuelto). Para ajuste polinomial de grado $m$: matriz de Vandermonde $V$ y ecuaciones normales $V^TVc=V^Ty$.
 
 ## B. Interpolación de Lagrange
 Dados $n+1$ nodos distintos, existe un único polinomio de grado $\le n$ con $p(x_i)=y_i$:
@@ -55,7 +58,7 @@ Usar la tabla de diferencias con nodos repetidos; confundir "pasa por los puntos
 3. Cota del error de interpolar $\cos$ con los nodos $0,\pi/2,\pi$ en $x=\pi/4$. (Resp.: $\le\frac16\cdot\frac{\pi}{4}\cdot\frac{\pi}{4}\cdot\frac{3\pi}{4}\approx0.242$, pues $|\cos'''|\le1$.)
 
 ## Conexiones
-Mismo sistema lineal de [[Análisis Numérico - Gauss con pivoteo y factorización LU]] (ecuaciones normales). La integración de Newton-Cotes ([[Análisis Numérico - Integración numérica Newton-Cotes]]) integra el polinomio interpolante.
+Mismo sistema lineal de [[Análisis Numérico - Gauss con pivoteo y factorización LU]] (ecuaciones normales). La integración de Newton-Cotes (Análisis Numérico - Integración numérica Newton-Cotes) integra el polinomio interpolante.
 
 ## Fuente
 `MINIMOS CUADRADOS.pdf` (presentación; las fórmulas estaban en imágenes y se reconstruyeron), y los scripts indicados en `Material/TEMA 3.../Scripts Tema 3/`.

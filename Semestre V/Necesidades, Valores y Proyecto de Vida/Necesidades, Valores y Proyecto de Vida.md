@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-V]
+title: "Necesidades, Valores y Proyecto de Vida"
+tags:
+  - materia
+  - semestre-v
 semestre: V
 ---
 # Necesidades, Valores y Proyecto de Vida

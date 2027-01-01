@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-V]
+title: "Análisis Numérico"
+tags:
+  - materia
+  - semestre-v
 semestre: V
 ---
 # Análisis Numérico

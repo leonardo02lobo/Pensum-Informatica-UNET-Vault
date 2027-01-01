@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Computación I - Estructuras de control selectivas"
+tags:
+  - clase
+  - semestre-i
 materia: Computación I
 ---
 # Computación I - Estructuras de control selectivas

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Estructura de Datos - Árboles Binarios de Búsqueda y AVL"
+tags:
+  - clase
+  - semestre-iii
 materia: Estructura de Datos
 ---
 # Estructura de Datos - Árboles Binarios de Búsqueda y AVL

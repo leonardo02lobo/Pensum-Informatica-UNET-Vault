@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Introducción a la Inteligencia Artificial"
+tags:
+  - electiva
 ---
 # Introducción a la Inteligencia Artificial
 

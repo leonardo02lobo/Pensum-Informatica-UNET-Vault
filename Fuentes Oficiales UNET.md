@@ -1,5 +1,11 @@
 ---
-tags: [moc, unet, oficial, normativa, pensum, riunet]
+title: "Fuentes Oficiales UNET · Pensum, Normativas y RIUNET"
+tags:
+  - moc
+  - unet
+  - oficial
+  - normativa
+  - pensum
 ---
 # Fuentes Oficiales UNET · Pensum, Normativas y RIUNET
 

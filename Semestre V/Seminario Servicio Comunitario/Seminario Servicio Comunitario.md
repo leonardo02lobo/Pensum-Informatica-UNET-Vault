@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-V]
+title: "Seminario Servicio Comunitario"
+tags:
+  - materia
+  - semestre-v
 semestre: V
 prelacion_uc: "78 UC"
 ---

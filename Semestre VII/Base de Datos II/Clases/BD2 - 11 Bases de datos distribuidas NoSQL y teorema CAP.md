@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "BD2 - 11 Bases de datos distribuidas, NoSQL y teorema CAP"
+tags:
+  - clase
+  - semestre-vii
 materia: Base de Datos II
 fuente: conocimiento general
 ---

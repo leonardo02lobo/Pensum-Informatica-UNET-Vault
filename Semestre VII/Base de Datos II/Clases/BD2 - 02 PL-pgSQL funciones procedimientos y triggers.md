@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "BD2 - 02 PL/pgSQL: funciones, procedimientos y triggers"
+tags:
+  - clase
+  - semestre-vii
 materia: Base de Datos II
 fuente: conocimiento general + sql/02_funciones_scd2.sql de ~/Documentos/UNET/Base de datos 2
 ---

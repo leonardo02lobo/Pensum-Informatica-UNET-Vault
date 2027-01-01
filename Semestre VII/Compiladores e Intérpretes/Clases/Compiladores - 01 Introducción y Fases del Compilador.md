@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Compiladores - 01 Introducción y Fases del Compilador"
+tags:
+  - clase
+  - semestre-vii
 materia: Compiladores e Intérpretes
 fuente: conocimiento general + ~/Documentos/UNET/Compiladores/Compilador/README.md
 ---
@@ -41,8 +44,8 @@ Un programa escrito en un lenguaje de alto nivel no lo entiende el procesador; n
 2. **Análisis sintáctico (parser)**: verifica que la secuencia de tokens cumpla la gramática y construye el árbol. Ver notas 04, 05 y 06.
 3. **Análisis semántico**: comprueba lo que la gramática libre de contexto no puede (declaración antes de uso, tipos). Ver [[Compiladores - 08 Análisis Semántico y Tabla de Símbolos]].
 4. **Código intermedio**: representación independiente de la máquina (AST, código de tres direcciones).
-5. **Optimización**: mejora tiempo/espacio sin cambiar el significado ([[Compiladores - 11 Optimización y Manejo de Errores]]).
-6. **Generación de código**: produce el código objeto ([[Compiladores - 10 Generación de Código Tiny++ y Marcos de Activación]]).
+5. **Optimización**: mejora tiempo/espacio sin cambiar el significado (Compiladores - 11 Optimización y Manejo de Errores).
+6. **Generación de código**: produce el código objeto (Compiladores - 10 Generación de Código Tiny++ y Marcos de Activación).
 
 ### Frontend y backend
 El **frontend** (léxico, sintáctico, semántico, intermedio) depende del lenguaje fuente; el **backend** (optimización final y generación) depende de la máquina destino. Con esta separación, $n$ lenguajes y $m$ máquinas requieren $n + m$ módulos en vez de $n \cdot m$ compiladores completos.
@@ -77,7 +80,7 @@ Una **pasada** es un recorrido completo del programa o su representación. Tiny+
 4. Defina BNF y dé un ejemplo. *Resp.: ver arriba.*
 
 ## Conexiones
-Parte de la cadena de [[Organización del Computador]] (ISA), [[Estructura de Datos]] (árboles, hash para la tabla de símbolos), [[Matemática Discreta]] (lenguajes y autómatas). Proyecto aplicado: [[Tiny++ Compilador e IDE]] y [[Compiladores - 12 Proyecto Tiny++ Arquitectura, Contrato con el IDE y Defensa]].
+Parte de la cadena de [[Organización del Computador]] (ISA), [[Estructura de Datos]] (árboles, hash para la tabla de símbolos), [[Matemática Discreta]] (lenguajes y autómatas). Proyecto aplicado: [[Tiny++ Compilador e IDE]] y Compiladores - 12 Proyecto Tiny++ Arquitectura, Contrato con el IDE y Defensa.
 
 ## Fuente
 Conocimiento general (Aho et al.; Louden) y arquitectura documentada en `~/Documentos/UNET/Compiladores/Compilador/README.md`.

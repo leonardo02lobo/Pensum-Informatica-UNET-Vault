@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADR 07 - Seguridad de red, firewalls y VPN"
+tags:
+  - clase
+  - electiva
 materia: Administración de Redes
 fuente: "conocimiento general"
 ---

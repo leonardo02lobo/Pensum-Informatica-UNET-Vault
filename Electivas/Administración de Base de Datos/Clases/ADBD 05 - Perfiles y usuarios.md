@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADBD 05 - Perfiles y usuarios"
+tags:
+  - clase
+  - electiva
 materia: Administración de Base de Datos
 fuente: "~/Documentos/UNET/administracion DB (CONFIGURACION_INICIAL_DBA_COMEDOR.md, parcial 3/README.md) y conocimiento general"
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Comunicaciones II - 05 Capa de red IP y enrutamiento"
+tags:
+  - clase
+  - semestre-vii
 materia: Comunicaciones II
 fuente: conocimiento general
 ---
@@ -61,7 +64,7 @@ Dentro de un AS: IGP (RIP, OSPF, EIGRP). Entre AS: EGP (BGP-4). Jerarquía de In
 3. Con tabla 192.168.0.0/16 -> X y 192.168.4.0/22 -> Y, ¿destino 192.168.5.1? *Resp.: Y (/22 cubre 4.0-7.255).*
 
 ## Conexiones
-Capas inferiores: [[Comunicaciones I - 11 Modelos de capas y redes LAN]]. Seguridad (firewalls, ACL): [[Comunicaciones II - 08 Seguridad en redes criptografía y TLS]]. El informe OSINT ([[Comunicaciones II - 09 OSINT reconocimiento pasivo y Google Hacking]]) discute paneles de routers expuestos.
+Capas inferiores: Comunicaciones I - 11 Modelos de capas y redes LAN. Seguridad (firewalls, ACL): [[Comunicaciones II - 08 Seguridad en redes criptografía y TLS]]. El informe OSINT ([[Comunicaciones II - 09 OSINT reconocimiento pasivo y Google Hacking]]) discute paneles de routers expuestos.
 
 ## Fuente
 Conocimiento general (Kurose-Ross cap. 4-5; RFC 791, 1918, 2328, 4271).

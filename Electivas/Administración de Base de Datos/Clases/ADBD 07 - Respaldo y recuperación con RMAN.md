@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADBD 07 - Respaldo y recuperación con RMAN"
+tags:
+  - clase
+  - electiva
 materia: Administración de Base de Datos
 fuente: "conocimiento general; comandos básicos de ~/Documentos/UNET/administracion DB/COMANDOS_DBA_REFERENCIA.md"
 ---

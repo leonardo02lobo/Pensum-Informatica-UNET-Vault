@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "BD2 - 01 SQL avanzado: subconsultas, CTE y funciones de ventana"
+tags:
+  - clase
+  - semestre-vii
 materia: Base de Datos II
 fuente: conocimiento general + sql/03_queries_preguntas.sql de ~/Documentos/UNET/Base de datos 2
 ---

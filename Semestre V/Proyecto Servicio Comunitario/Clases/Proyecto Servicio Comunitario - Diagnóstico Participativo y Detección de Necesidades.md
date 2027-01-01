@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Proyecto Servicio Comunitario - Diagnóstico Participativo y Detección de Necesidades"
+tags:
+  - clase
+  - semestre-v
 materia: Proyecto Servicio Comunitario
 ---
 # Proyecto Servicio Comunitario - Diagnóstico Participativo y Detección de Necesidades

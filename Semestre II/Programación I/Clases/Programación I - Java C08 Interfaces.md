@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java C08 - Interfaces"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/TemaII-C08 Interfaces.pdf
 ---
@@ -151,7 +154,7 @@ static void ordenar(Comparable2[] v) {          // burbuja genérica
 4. Explique por qué el diseño de patos con herencia pura es defectuoso.
 
 ## Conexiones
-Anterior: [[Programación I - Java C07 Polimorfismo y clases abstractas]]. Siguiente: [[Programación I - Java C09 Gestión de errores y excepciones]]. Las interfaces son la base de los **oyentes de eventos** en [[Programación I - Java GUI C02 Manejo de eventos]] (`ActionListener`, etc.). Equivalente en C++: clases abstractas puras ([[Programación I - C++ C05 Polimorfismo]]).
+Anterior: [[Programación I - Java C07 Polimorfismo y clases abstractas]]. Siguiente: [[Programación I - Java C09 Gestión de errores y excepciones]]. Las interfaces son la base de los **oyentes de eventos** en [[Programación I - Java GUI C02 Manejo de eventos]] (`ActionListener`, etc.). Equivalente en C++: clases abstractas puras (Programación I - C++ C05 Polimorfismo).
 
 ## Fuente
 `Material/Java/Teoria/TemaII-C08 Interfaces.pdf`.

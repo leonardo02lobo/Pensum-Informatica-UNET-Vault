@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Lenguaje y Comunicación - Redacción, coherencia, cohesión y vicios del lenguaje"
+tags:
+  - clase
+  - semestre-i
 materia: Lenguaje y Comunicación
 ---
 # Lenguaje y Comunicación - Redacción, coherencia, cohesión y vicios del lenguaje

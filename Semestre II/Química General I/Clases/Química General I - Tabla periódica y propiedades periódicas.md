@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Química General I - Tabla periódica y propiedades periódicas"
+tags:
+  - clase
+  - semestre-ii
 materia: Química General I
 fuente: conocimiento general
 ---

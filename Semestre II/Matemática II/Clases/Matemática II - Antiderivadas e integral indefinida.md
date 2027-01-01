@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-2]
+title: "Matemática II - Antiderivadas e integral indefinida"
+tags:
+  - clase
+  - semestre-2
 materia: Matemática II
 fuente: conocimiento general
 ---

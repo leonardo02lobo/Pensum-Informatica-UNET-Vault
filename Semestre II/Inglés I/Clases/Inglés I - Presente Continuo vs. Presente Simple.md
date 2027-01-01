@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Inglés I - Presente Continuo vs. Presente Simple"
+tags:
+  - clase
+  - semestre-ii
 materia: Inglés I
 ---
 # Inglés I - Presente Continuo vs. Presente Simple

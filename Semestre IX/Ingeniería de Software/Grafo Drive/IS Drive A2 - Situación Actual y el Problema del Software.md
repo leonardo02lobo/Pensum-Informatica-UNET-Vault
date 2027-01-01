@@ -1,8 +1,14 @@
 ---
+title: "A2 — Situación Actual y el Problema del Software"
 titulo: "A2 — Situación Actual y el Problema del Software"
 tipo: nota-pdf
 bloque: A
-tags: [ingenieria-de-software, bloque-a, crisis-del-software, profesion, acm]
+tags:
+  - ingenieria-de-software
+  - bloque-a
+  - crisis-del-software
+  - profesion
+  - acm
 pdf_origen: "Material Complementario/Situación Actual. El Problema de Hacer Software.pdf"
 paginas: 23
 fecha: 2026-12-10

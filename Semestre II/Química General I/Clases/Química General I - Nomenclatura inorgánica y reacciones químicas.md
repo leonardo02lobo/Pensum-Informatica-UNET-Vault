@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Química General I - Nomenclatura inorgánica y reacciones químicas"
+tags:
+  - clase
+  - semestre-ii
 materia: Química General I
 fuente: conocimiento general
 ---

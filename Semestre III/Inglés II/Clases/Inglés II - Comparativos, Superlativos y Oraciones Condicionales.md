@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Inglés II - Comparativos, Superlativos y Oraciones Condicionales"
+tags:
+  - clase
+  - semestre-iii
 materia: Inglés II
 ---
 # Inglés II - Comparativos, Superlativos y Oraciones Condicionales

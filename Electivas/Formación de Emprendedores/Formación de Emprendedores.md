@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Formación de Emprendedores"
+tags:
+  - electiva
 ---
 # Formación de Emprendedores
 

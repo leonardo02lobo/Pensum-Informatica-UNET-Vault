@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Sistema de Información II - Diseño Detallado con UML y Procesos BPMN"
+tags:
+  - clase
+  - semestre-viii
 materia: Sistema de Información II
 ---
 # Sistema de Información II - Diseño Detallado con UML y Procesos BPMN

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Laboratorio de Física I - El Molino de Agua y las leyes de Newton"
+tags:
+  - clase
+  - semestre-ii
 materia: Laboratorio de Física I
 fuente: Material/El Molino de Agua y las Leyes de Newton.docx
 ---

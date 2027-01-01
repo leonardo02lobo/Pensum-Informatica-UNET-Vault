@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "RNLD 06 - Inferencia difusa y control"
+tags:
+  - clase
+  - electiva
 materia: Redes Neuronales y Lógica Difusa
 fuente: "conocimiento general"
 ---

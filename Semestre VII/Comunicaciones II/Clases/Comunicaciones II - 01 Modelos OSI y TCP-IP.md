@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Comunicaciones II - 01 Modelos OSI y TCP-IP"
+tags:
+  - clase
+  - semestre-vii
 materia: Comunicaciones II
 fuente: conocimiento general
 ---
@@ -77,7 +80,7 @@ Se envía un bloque de 1000 bytes por TCP sobre IPv4 y Ethernet, sin opciones:
 3. Clasifique: DNS sobre UDP, ARP, ICMP, TLS. *Resp.: aplicación (sobre transporte), enlace/red, red, entre transporte y aplicación.*
 
 ## Conexiones
-- Base física y de enlace: [[Comunicaciones I - 11 Modelos de capas y redes LAN]].
+- Base física y de enlace: Comunicaciones I - 11 Modelos de capas y redes LAN.
 - Siguiente tema: [[Comunicaciones II - 02 Capa de transporte y UDP]].
 - Aplicaciones prácticas en [[Administración de Redes]] e [[Introducción a las Telecomunicaciones]].
 

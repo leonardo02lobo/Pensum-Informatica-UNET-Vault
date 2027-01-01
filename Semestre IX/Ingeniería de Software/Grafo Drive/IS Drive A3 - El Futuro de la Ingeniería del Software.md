@@ -1,8 +1,14 @@
 ---
+title: "A3 — El Futuro de la Ingeniería del Software"
 titulo: "A3 — El Futuro de la Ingeniería del Software"
 tipo: nota-pdf
 bloque: A
-tags: [ingenieria-de-software, bloque-a, lectura, mda, uml, abstraccion]
+tags:
+  - ingenieria-de-software
+  - bloque-a
+  - lectura
+  - mda
+  - uml
 pdf_origen: "Material Complementario/LECTURAS/EL FUTURO DE LA INGENIERIA DEL SOFTWARE.pdf"
 paginas: 4
 fecha: 2026-12-10

@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ORG 02 - Estructura organizacional"
+tags:
+  - clase
+  - electiva
 materia: Organización
 fuente: "conocimiento general"
 ---

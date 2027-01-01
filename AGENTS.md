@@ -1,3 +1,9 @@
+---
+title: "AGENTS.md — Reglas para Agentes"
+tags:
+  - ingenieria-informatica-unet
+---
+
 # AGENTS.md — Reglas para Agentes
 
 Este repositorio contiene el Vault de Obsidian para **Ingeniería en Informática UNET**. Todo agente que trabaje en este repositorio debe cumplir estrictamente estas reglas.

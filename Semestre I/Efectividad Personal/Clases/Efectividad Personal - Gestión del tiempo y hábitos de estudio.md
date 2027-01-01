@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Efectividad Personal - Gestión del tiempo y hábitos de estudio"
+tags:
+  - clase
+  - semestre-i
 materia: Efectividad Personal
 ---
 # Efectividad Personal - Gestión del tiempo y hábitos de estudio

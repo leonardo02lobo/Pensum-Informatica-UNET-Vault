@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "BD2 - 10 Consultas analíticas, vistas, control de calidad y Power BI"
+tags:
+  - clase
+  - semestre-vii
 materia: Base de Datos II
 fuente: ~/Documentos/UNET/Base de datos 2 (sql/03, sql/04, sql/05, docs/powerbi.md)
 ---

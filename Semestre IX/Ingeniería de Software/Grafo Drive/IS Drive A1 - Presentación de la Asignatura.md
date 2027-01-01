@@ -1,8 +1,13 @@
 ---
+title: "A1 — Presentación de la Asignatura"
 titulo: "A1 — Presentación de la Asignatura"
 tipo: nota-pdf
 bloque: A
-tags: [ingenieria-de-software, bloque-a, programa, unet]
+tags:
+  - ingenieria-de-software
+  - bloque-a
+  - programa
+  - unet
 pdf_origen: "Material Complementario/Ingeniería de Software. Presentación.pdf"
 paginas: 7
 fecha: 2026-12-10

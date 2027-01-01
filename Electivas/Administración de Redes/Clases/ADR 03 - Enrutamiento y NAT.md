@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADR 03 - Enrutamiento y NAT"
+tags:
+  - clase
+  - electiva
 materia: Administración de Redes
 fuente: "conocimiento general"
 ---

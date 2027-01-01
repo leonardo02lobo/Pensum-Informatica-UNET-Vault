@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VI]
+title: "Sistemas Operativos"
+tags:
+  - materia
+  - semestre-vi
 semestre: VI
 ---
 # Sistemas Operativos

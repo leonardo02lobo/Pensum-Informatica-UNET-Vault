@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Física I - Tema 4 Problemas de Leyes de Newton"
+tags:
+  - clase
+  - semestre-ii
 materia: Física I
 fuente: Material/Parcial 1/PR14-1_imprimir.pdf; PR14-1.pps; PP14-0.pdf
 ---
@@ -7,7 +10,7 @@ fuente: Material/Parcial 1/PR14-1_imprimir.pdf; PR14-1.pps; PP14-0.pdf
 
 Materia: [[Física I]]
 Anterior: [[Física I - Tema 4 Leyes de Newton]]
-Siguiente: [[Física I - Formulario I parcial]]
+Siguiente: Física I - Formulario I parcial
 
 ## Contexto y objetivo
 Problema resuelto PR14-1 (Neyra Tellez, abril 2009, 4 páginas) y guía PP14-0 (10 páginas). El problema resuelto es un clásico de roce entre dos cuerpos apilados: un muchacho sentado en un trineo.
@@ -51,7 +54,7 @@ Remolcador de fuerza $F=18000$ N hala dos barcazas A y C en serie con $m_A=4500$
 3. Ascensor que baja con $a=1$ m/s²: normal sobre persona de 60 kg. *Resp.: 528 N.*
 
 ## Conexiones
-[[Física I - Tema 4 Leyes de Newton]]; revisión de la lista de fórmulas en [[Física I - Formulario I parcial]]; el [[Física I - Examen diferido I parcial]] contiene un problema de roce y poleas.
+[[Física I - Tema 4 Leyes de Newton]]; revisión de la lista de fórmulas en Física I - Formulario I parcial; el Física I - Examen diferido I parcial contiene un problema de roce y poleas.
 
 ## Fuente
 Material/Parcial 1/PR14-1_imprimir.pdf, PR14-1.pps y PP14-0.pdf.

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Comunicaciones II - 02 Capa de transporte y UDP"
+tags:
+  - clase
+  - semestre-vii
 materia: Comunicaciones II
 fuente: conocimiento general; ejemplos de ~/Documentos/UNET/Comunicaciones 2/parcial 3
 ---

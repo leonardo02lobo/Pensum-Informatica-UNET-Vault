@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 2 - Modelamiento de datos y Diagrama Entidad-Relación (DER)"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaII/materialDeApoyo/Curso de Modelamiento de Datos DER.pdf
 ---

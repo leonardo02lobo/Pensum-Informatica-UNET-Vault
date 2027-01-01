@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VIII]
+title: "Sistemas Distribuidos"
+tags:
+  - materia
+  - semestre-viii
 semestre: VIII
 ---
 # Sistemas Distribuidos

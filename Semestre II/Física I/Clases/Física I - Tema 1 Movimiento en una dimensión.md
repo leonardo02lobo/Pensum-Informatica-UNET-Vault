@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Física I - Tema 1 Movimiento en una dimensión"
+tags:
+  - clase
+  - semestre-ii
 materia: Física I
 fuente: Material/Parcial 1/CT11-1_imprimir.pdf (y CT11-1.pps)
 ---
@@ -73,4 +76,4 @@ Cuando la gráfica $v(t)$ es una poligonal, el movimiento se divide en intervalo
 Base de [[Física I - Tema 2 Movimiento de proyectiles]] (dos MRUV/MRU independientes) y de [[Física I - Tema 3 Movimiento circular]] (analogía angular). Las derivadas e integrales provienen de [[Matemática I]] y [[Matemática II]]. Se verifica en [[Laboratorio de Física I]].
 
 ## Fuente
-Material/Parcial 1/CT11-1_imprimir.pdf y CT11-1.pps (diapositivas "Tema 1: Movimiento en una dimensión"); fórmulas contrastadas con el [[Física I - Formulario I parcial]].
+Material/Parcial 1/CT11-1_imprimir.pdf y CT11-1.pps (diapositivas "Tema 1: Movimiento en una dimensión"); fórmulas contrastadas con el Física I - Formulario I parcial.

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Seminario Servicio Comunitario - Responsabilidad Social Universitaria y Marco Normativo"
+tags:
+  - clase
+  - semestre-v
 materia: Seminario Servicio Comunitario
 ---
 # Seminario Servicio Comunitario - Responsabilidad Social Universitaria y Marco Normativo

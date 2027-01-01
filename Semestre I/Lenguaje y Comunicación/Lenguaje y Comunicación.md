@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-I]
+title: "Lenguaje y Comunicación"
+tags:
+  - materia
+  - semestre-i
 semestre: I
 ---
 # Lenguaje y Comunicación

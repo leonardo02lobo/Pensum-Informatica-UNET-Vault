@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "SI1 - 04 Determinación de requisitos"
+tags:
+  - clase
+  - semestre-vi
 materia: Sistema de Información I
 fuente: conocimiento general
 ---
@@ -7,7 +10,7 @@ fuente: conocimiento general
 
 Materia: [[Sistema de Información I]]
 Anterior: [[SI1 - 03 Investigacion preliminar y factibilidad]]
-Siguiente: [[SI1 - 05 Diagramas de flujo de datos y diccionario de datos]]
+Siguiente: SI1 - 05 Diagramas de flujo de datos y diccionario de datos
 
 ## Contexto y objetivo
 Los errores de requisitos son los más caros del desarrollo. **Determinar requisitos** es descubrir, documentar y validar qué necesitan los usuarios del sistema. Objetivo: dominar las técnicas de levantamiento, redactar requisitos de calidad y gestionarlos.
@@ -69,7 +72,7 @@ Requisito mal redactado: "El sistema debe ser rápido". Reescritura verificable:
 3. ¿Qué técnica usaría para 500 estudiantes? *Resp.: cuestionario.*
 
 ## Conexiones
-[[SI1 - 05 Diagramas de flujo de datos y diccionario de datos]], [[SI1 - 06 UML casos de uso y diagramas de actividad]], [[Ingeniería de Software]].
+SI1 - 05 Diagramas de flujo de datos y diccionario de datos, SI1 - 06 UML casos de uso y diagramas de actividad, [[Ingeniería de Software]].
 
 ## Fuente
 Conocimiento general (Kendall y Kendall; Sommerville; IEEE 830).

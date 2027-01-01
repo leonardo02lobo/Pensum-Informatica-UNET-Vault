@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Seminario Servicio Comunitario - Sistematización de Experiencias y Elaboración de Informes"
+tags:
+  - clase
+  - semestre-v
 materia: Seminario Servicio Comunitario
 ---
 # Seminario Servicio Comunitario - Sistematización de Experiencias y Elaboración de Informes

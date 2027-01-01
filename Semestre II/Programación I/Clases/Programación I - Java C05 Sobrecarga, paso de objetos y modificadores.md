@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java C05 - Sobrecarga, paso de objetos, varargs y static"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/TemaI-C05 Sobrecarga de metodos, Paso de objetos y modificadores.pdf
 ---
@@ -157,7 +160,7 @@ Orden de resolución: primero coincidencia exacta, luego ampliación de tipos, y
 4. Añada a `Cuenta` un contador estático del número total de cuentas abiertas.
 
 ## Conexiones
-Anterior: [[Programación I - Java C04 Clases, objetos y métodos]]. Siguiente: [[Programación I - Java C06 Herencia]]. En C++ el equivalente a la sobrecarga también incluye operadores (ver [[Programación I - C++ C03 POO en C++]]).
+Anterior: [[Programación I - Java C04 Clases, objetos y métodos]]. Siguiente: [[Programación I - Java C06 Herencia]]. En C++ el equivalente a la sobrecarga también incluye operadores (ver Programación I - C++ C03 POO en C++).
 
 ## Fuente
 `Material/Java/Teoria/TemaI-C05 Sobrecarga de metodos, Paso de objetos y modificadores.pdf`.

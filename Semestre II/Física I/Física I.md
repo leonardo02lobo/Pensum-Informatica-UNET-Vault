@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-II]
+title: "Física I"
+tags:
+  - materia
+  - semestre-ii
 semestre: II
 ---
 # Física I

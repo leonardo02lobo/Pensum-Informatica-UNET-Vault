@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Efectividad Personal - Comunicación asertiva y trabajo en equipo"
+tags:
+  - clase
+  - semestre-i
 materia: Efectividad Personal
 ---
 # Efectividad Personal - Comunicación asertiva y trabajo en equipo

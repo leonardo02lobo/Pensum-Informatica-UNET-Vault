@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Física I - Tema 4 Leyes de Newton"
+tags:
+  - clase
+  - semestre-ii
 materia: Física I
 fuente: Material/Parcial 1/CT14-1_imprimir.pdf (y CT14-1.pps)
 ---
@@ -70,7 +73,7 @@ La fuerza neta hacia el centro es la **fuerza centrípeta**: $\sum F_c=ma_c=\dfr
 4. Un cuerpo de 2 kg sobre un plano con $\mu_e=0{,}5$: ángulo crítico. *Resp.: 26,6°.*
 
 ## Conexiones
-Fundamento de la dinámica rotacional ([[Física I - Tema 10 Dinámica rotacional]]) y de energía y momento lineal. Conecta con [[Física I - Tema 3 Movimiento circular]] por la fuerza centrípeta.
+Fundamento de la dinámica rotacional (Física I - Tema 10 Dinámica rotacional) y de energía y momento lineal. Conecta con [[Física I - Tema 3 Movimiento circular]] por la fuerza centrípeta.
 
 ## Fuente
-Material/Parcial 1/CT14-1_imprimir.pdf y CT14-1.pps; ecuaciones según el [[Física I - Formulario I parcial]].
+Material/Parcial 1/CT14-1_imprimir.pdf y CT14-1.pps; ecuaciones según el Física I - Formulario I parcial.

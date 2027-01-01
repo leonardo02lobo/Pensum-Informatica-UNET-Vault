@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "MI 08 - Estadística aplicada a la investigación"
+tags:
+  - clase
+  - semestre-ix
 materia: Metodología de la Investigación
 fuente: "conocimiento general"
 ---

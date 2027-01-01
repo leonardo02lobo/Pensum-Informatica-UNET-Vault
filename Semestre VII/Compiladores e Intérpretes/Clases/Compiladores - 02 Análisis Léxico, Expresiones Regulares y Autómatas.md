@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Compiladores - 02 Análisis Léxico, Expresiones Regulares y Autómatas"
+tags:
+  - clase
+  - semestre-vii
 materia: Compiladores e Intérpretes
 fuente: conocimiento general + ~/Documentos/UNET/Compiladores/Parcial 1/31489733.txt + ~/Documentos/UNET/Compiladores/DFA/src/App.java
 ---

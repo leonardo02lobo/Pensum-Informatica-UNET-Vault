@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-IX]
+title: "Estructura del anteproyecto de investigación"
+tags:
+  - tema
+  - semestre-ix
 ---
 # Estructura del anteproyecto de investigación
 

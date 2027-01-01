@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "Interfaces Digitales Biomédicas - Bioseñales y Características Eléctricas"
+tags:
+  - clase
+  - electiva
 materia: Interfaces Digitales Biomédicas
 ---
 # Interfaces Digitales Biomédicas - Bioseñales y Características Eléctricas

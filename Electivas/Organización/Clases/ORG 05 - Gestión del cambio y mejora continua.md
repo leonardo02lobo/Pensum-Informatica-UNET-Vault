@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ORG 05 - Gestión del cambio y mejora continua"
+tags:
+  - clase
+  - electiva
 materia: Organización
 fuente: "conocimiento general"
 ---

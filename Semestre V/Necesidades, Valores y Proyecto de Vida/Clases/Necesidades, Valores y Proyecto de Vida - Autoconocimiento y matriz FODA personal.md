@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Necesidades, Valores y Proyecto de Vida - Autoconocimiento y matriz FODA personal"
+tags:
+  - clase
+  - semestre-v
 materia: Necesidades, Valores y Proyecto de Vida
 ---
 # Necesidades, Valores y Proyecto de Vida - Autoconocimiento y matriz FODA personal

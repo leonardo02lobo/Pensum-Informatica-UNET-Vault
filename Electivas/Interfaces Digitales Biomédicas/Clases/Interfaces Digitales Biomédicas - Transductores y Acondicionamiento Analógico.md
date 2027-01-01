@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "Interfaces Digitales Biomédicas - Transductores y Acondicionamiento Analógico"
+tags:
+  - clase
+  - electiva
 materia: Interfaces Digitales Biomédicas
 ---
 # Interfaces Digitales Biomédicas - Transductores y Acondicionamiento Analógico

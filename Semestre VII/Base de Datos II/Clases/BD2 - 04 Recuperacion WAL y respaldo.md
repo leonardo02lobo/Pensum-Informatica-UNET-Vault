@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "BD2 - 04 Recuperación ante fallos, WAL y respaldo"
+tags:
+  - clase
+  - semestre-vii
 materia: Base de Datos II
 fuente: conocimiento general
 ---

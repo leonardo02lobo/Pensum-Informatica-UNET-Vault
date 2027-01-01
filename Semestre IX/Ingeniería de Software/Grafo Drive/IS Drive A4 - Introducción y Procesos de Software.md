@@ -1,8 +1,14 @@
 ---
+title: "A4 — Introducción y Procesos de Software"
 titulo: "A4 — Introducción y Procesos de Software"
 tipo: nota-pdf
 bloque: A
-tags: [ingenieria-de-software, bloque-a, procesos, metodologias, pressman, scrum]
+tags:
+  - ingenieria-de-software
+  - bloque-a
+  - procesos
+  - metodologias
+  - pressman
 pdf_origen: "Material Complementario/Tema 1. Introducción a Ingeniería de Software.pdf"
 paginas: 27
 fecha: 2026-12-10

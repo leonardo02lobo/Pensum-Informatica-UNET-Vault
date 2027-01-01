@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Economía - Modelos Económicos, Variables y Flujo Circular"
+tags:
+  - clase
+  - semestre-vi
 materia: Economía
 ---
 # Economía - Modelos Económicos, Variables y Flujo Circular

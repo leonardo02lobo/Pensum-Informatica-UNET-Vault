@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "DAW 02 - HTML5, CSS3 y diseño responsivo"
+tags:
+  - clase
+  - electiva
 materia: Desarrollo de Aplicaciones Web
 fuente: "conocimiento general"
 ---

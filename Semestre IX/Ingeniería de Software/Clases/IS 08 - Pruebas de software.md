@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "IS 08 - Pruebas de software"
+tags:
+  - clase
+  - semestre-ix
 materia: Ingeniería de Software
 fuente: "conocimiento general"
 ---

@@ -1,3 +1,9 @@
+---
+title: "Ingeniería en Informática UNET · Obsidian Vault"
+tags:
+  - ingenieria-informatica-unet
+---
+
 # Ingeniería en Informática UNET · Obsidian Vault
 
 Vault de conocimiento en **Obsidian** estructurado alrededor del pensum completo de **Ingeniería en Informática de la UNET** (Universidad Nacional Experimental del Táchira), diseñado para explorar materias, prelaciones, temas de clase y conexiones entre asignaturas desde la vista de grafo.

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Ingeniería Económica - Parcial 1 resuelto"
+tags:
+  - clase
+  - semestre-vii
 materia: Ingeniería Económica
 fuente: Material/Tema 2- Factores y Amortización/Parcial 1/ (docx y pdf) y Tema 2- Factores y Amortización/Leonardo Lobo.pdf
 ---

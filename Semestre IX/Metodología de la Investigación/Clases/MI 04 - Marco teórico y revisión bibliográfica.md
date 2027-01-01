@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "MI 04 - Marco teórico y revisión bibliográfica"
+tags:
+  - clase
+  - semestre-ix
 materia: Metodología de la Investigación
 fuente: "conocimiento general"
 ---

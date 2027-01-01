@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java GUI C01 - AWT: contenedores, layouts y componentes"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/TemaIII-C01 GUI en Java - AWT contenedores y componentes.pdf; código en Material/Java/Practicas/Ejercicios/UV-C01 EjemplosAWT
 ---

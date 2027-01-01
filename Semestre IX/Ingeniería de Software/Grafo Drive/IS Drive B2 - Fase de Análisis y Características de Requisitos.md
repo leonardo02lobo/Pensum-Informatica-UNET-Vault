@@ -1,8 +1,14 @@
 ---
+title: "B2 — Fase de Análisis y Características de Requisitos"
 titulo: "B2 — Fase de Análisis y Características de Requisitos"
 tipo: nota-pdf
 bloque: B
-tags: [ingenieria-de-software, bloque-b, requisitos, elicitacion, analisis]
+tags:
+  - ingenieria-de-software
+  - bloque-b
+  - requisitos
+  - elicitacion
+  - analisis
 pdf_origen: "Fase de Análisis. Ing de Requísitos_compressed.pdf"
 duplicado_en: "Material Complementario/Fase de Análisis. Ing de Requísitos.pdf"
 paginas: 25

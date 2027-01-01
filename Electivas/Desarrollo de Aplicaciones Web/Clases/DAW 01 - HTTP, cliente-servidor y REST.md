@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "DAW 01 - HTTP, cliente-servidor y REST"
+tags:
+  - clase
+  - electiva
 materia: Desarrollo de Aplicaciones Web
 fuente: "conocimiento general"
 ---

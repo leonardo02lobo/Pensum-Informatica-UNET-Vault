@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "FE 05 - Plan financiero VAN TIR y punto de equilibrio"
+tags:
+  - clase
+  - electiva
 materia: Formación de Emprendedores
 fuente: "conocimiento general"
 ---

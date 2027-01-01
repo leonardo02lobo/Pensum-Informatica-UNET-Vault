@@ -1,8 +1,14 @@
 ---
+title: "C1 — Historias de Usuario y Mapas de Producto"
 titulo: "C1 — Historias de Usuario y Mapas de Producto"
 tipo: nota-pdf
 bloque: C
-tags: [ingenieria-de-software, bloque-c, historias-de-usuario, invest, agile-roadmaps, mvp]
+tags:
+  - ingenieria-de-software
+  - bloque-c
+  - historias-de-usuario
+  - invest
+  - agile-roadmaps
 pdf_origen: "Historias de Usuario.pdf"
 paginas: 46
 fecha: 2026-12-10

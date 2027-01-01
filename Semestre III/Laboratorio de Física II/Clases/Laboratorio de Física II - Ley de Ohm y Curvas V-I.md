@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Laboratorio de Física II - Ley de Ohm y Curvas V-I"
+tags:
+  - clase
+  - semestre-iii
 materia: Laboratorio de Física II
 ---
 # Laboratorio de Física II - Ley de Ohm y Curvas V-I

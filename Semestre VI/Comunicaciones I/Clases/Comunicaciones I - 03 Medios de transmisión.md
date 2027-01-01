@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Comunicaciones I - 03 Medios de transmisión"
+tags:
+  - clase
+  - semestre-vi
 materia: Comunicaciones I
 fuente: conocimiento general
 ---
@@ -7,7 +10,7 @@ fuente: conocimiento general
 
 Materia: [[Comunicaciones I]]
 Anterior: [[Comunicaciones I - 02 Señales y análisis de Fourier]]
-Siguiente: [[Comunicaciones I - 04 Límites del canal Nyquist y Shannon]]
+Siguiente: Comunicaciones I - 04 Límites del canal Nyquist y Shannon
 
 ## Contexto y objetivo
 El medio es el camino físico (o el espacio) por el que viaja la señal. Sus características (atenuación, ancho de banda, inmunidad al ruido, costo) determinan alcance y tasa. Se estudian medios guiados y no guiados.
@@ -61,7 +64,7 @@ Otro: enlace Wi-Fi 2.4 GHz a 100 m (0.1 km): $L = 20\log(0.1) + 20\log(2400) + 3
 3. Retardo ida de un satélite GEO a 36 000 km. *Resp.: ≈ 120 ms (≈ 240-270 ms por salto completo tierra-satélite-tierra).*
 
 ## Conexiones
-[[Comunicaciones I - 04 Límites del canal Nyquist y Shannon]]; [[Introducción a las Telecomunicaciones]]; [[Administración de Redes]] (cableado estructurado).
+Comunicaciones I - 04 Límites del canal Nyquist y Shannon; [[Introducción a las Telecomunicaciones]]; [[Administración de Redes]] (cableado estructurado).
 
 ## Fuente
 Conocimiento general (Stallings cap. 4; Tanenbaum cap. 2).

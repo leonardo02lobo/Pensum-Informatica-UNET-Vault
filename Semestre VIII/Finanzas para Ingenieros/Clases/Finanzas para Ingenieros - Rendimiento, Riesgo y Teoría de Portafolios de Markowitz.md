@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Finanzas para Ingenieros - Rendimiento, Riesgo y Teoría de Portafolios de Markowitz"
+tags:
+  - clase
+  - semestre-viii
 materia: Finanzas para Ingenieros
 ---
 # Finanzas para Ingenieros - Rendimiento, Riesgo y Teoría de Portafolios de Markowitz

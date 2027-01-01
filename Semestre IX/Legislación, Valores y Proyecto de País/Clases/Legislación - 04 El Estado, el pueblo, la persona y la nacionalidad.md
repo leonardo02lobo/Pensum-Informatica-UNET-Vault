@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "Legislación - 04 El Estado, el pueblo, la persona y la nacionalidad"
+tags:
+  - clase
+  - semestre-ix
 materia: Legislación, Valores y Proyecto de País
 fuente: Semestre IX/Legislación, Valores y Proyecto de País/Material/Tema 1/MATERIAL DE APOYO-UNIDAD I.pdf
 ---
@@ -72,7 +75,7 @@ El poder público se compone de **órganos** (sin personalidad ni patrimonio pro
 5. ¿Qué principio establece el art. 137? *Legalidad: los órganos solo actúan dentro de sus atribuciones legales.*
 
 ## Conexiones
-[[Legislación - 05 Fines y funciones del Estado y poderes públicos]]; [[Legislación - 17 Sociedades y constitución de la sociedad anónima]] (personas jurídicas privadas).
+[[Legislación - 05 Fines y funciones del Estado y poderes públicos]]; Legislación - 17 Sociedades y constitución de la sociedad anónima (personas jurídicas privadas).
 
 ## Fuente
 `Material/Tema 1/MATERIAL DE APOYO-UNIDAD I.pdf` (secciones "Estado", "Pueblo", "Población", "Las personas", "Nacionalidad", "Estado como institución jurídica", "Legitimidad y legalidad", "Competencia y capacidad" y tipos de Estado).

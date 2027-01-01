@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 4 - SQL DML: INSERT, UPDATE, DELETE, MERGE y transacciones"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaIV/materialDeApoyo/Curso de SQL Basico (DML) Parte IV.pdf
 ---
@@ -7,10 +10,10 @@ fuente: Material/baseDatosI/temaIV/materialDeApoyo/Curso de SQL Basico (DML) Par
 
 Materia: [[Base de Datos I]]
 Anterior: [[Base de Datos I - Tema 4 Curso de SQL Básico]]
-Siguiente: [[Base de Datos I - Tema 4 Introducción a Oracle9i SQL]]
+Siguiente: Base de Datos I - Tema 4 Introducción a Oracle9i SQL
 
 ## Contexto y objetivo
-Reconstrucción de las 22 diapositivas "Lenguaje de Manipulación de Datos (DML)" (Parte IV del curso de SQL básico). Explica cómo se modifican los datos y cómo el motor garantiza consistencia mediante **transacciones**, **commit/rollback/savepoint**, **consistencia de lectura** y **bloqueos**. Es la base de las pruebas de restricciones del caso del Tema 4 ([[Base de Datos I - Tema 4 Caso de Estudio Diseño e Implementación]]).
+Reconstrucción de las 22 diapositivas "Lenguaje de Manipulación de Datos (DML)" (Parte IV del curso de SQL básico). Explica cómo se modifican los datos y cómo el motor garantiza consistencia mediante **transacciones**, **commit/rollback/savepoint**, **consistencia de lectura** y **bloqueos**. Es la base de las pruebas de restricciones del caso del Tema 4 (Base de Datos I - Tema 4 Caso de Estudio Diseño e Implementación).
 
 ## 1. Qué es una instrucción DML de actualización
 Se ejecuta al insertar, actualizar o eliminar filas. Una **transacción** es una colección de instrucciones DML que forman una **unidad lógica de trabajo** (todo o nada; propiedad de atomicidad de ACID).

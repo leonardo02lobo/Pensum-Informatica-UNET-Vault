@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-V]
+title: "Contraste de hipótesis y pruebas Ji cuadrada"
+tags:
+  - tema
+  - semestre-v
 ---
 # Contraste de hipótesis y pruebas Ji cuadrada
 

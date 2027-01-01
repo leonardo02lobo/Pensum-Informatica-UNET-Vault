@@ -1,7 +1,12 @@
 ---
+title: "01 — Planificación y Tareas Acotadas"
 titulo: "Planificación y Tareas Acotadas del Drive"
 tipo: planificacion
-tags: [ingenieria-de-software, planificacion, tareas, roadmap]
+tags:
+  - ingenieria-de-software
+  - planificacion
+  - tareas
+  - roadmap
 fecha: 2026-12-10
 ---
 

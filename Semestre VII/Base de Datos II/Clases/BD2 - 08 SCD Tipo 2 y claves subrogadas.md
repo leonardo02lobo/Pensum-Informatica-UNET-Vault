@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "BD2 - 08 SCD Tipo 2 y claves subrogadas"
+tags:
+  - clase
+  - semestre-vii
 materia: Base de Datos II
 fuente: ~/Documentos/UNET/Base de datos 2 (sql/02_funciones_scd2.sql, sql/06_migracion_claves_subrogadas.sql, etl/resolver.py)
 ---

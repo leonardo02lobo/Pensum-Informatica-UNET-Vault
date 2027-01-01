@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADR 04 - Servicios DNS y DHCP"
+tags:
+  - clase
+  - electiva
 materia: Administración de Redes
 fuente: "conocimiento general"
 ---

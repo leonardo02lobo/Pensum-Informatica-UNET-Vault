@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-1]
+title: "Matemática I - Regla de L'Hôpital"
+tags:
+  - clase
+  - semestre-1
 materia: Matemática I
 fuente: Material/GUIAS/Guía de APLICACIONES DE DERIVADAS.pdf (sección IV, ejercicios 36-67)
 ---

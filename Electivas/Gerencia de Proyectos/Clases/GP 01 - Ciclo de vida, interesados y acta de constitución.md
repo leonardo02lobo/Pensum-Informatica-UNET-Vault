@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "GP 01 - Ciclo de vida, interesados y acta de constitución"
+tags:
+  - clase
+  - electiva
 materia: Gerencia de Proyectos
 fuente: "conocimiento general"
 ---
@@ -26,7 +29,7 @@ Fases genéricas: **inicio, organización y preparación, ejecución, cierre**. 
 Tipos de ciclo de vida:
 - **Predictivo (cascada)**: alcance definido al inicio.
 - **Iterativo/incremental**: se refina por entregas.
-- **Ágil**: iteraciones cortas con alcance adaptable (ver [[GP 07 - Enfoques ágiles y gestión híbrida]]).
+- **Ágil**: iteraciones cortas con alcance adaptable (ver GP 07 - Enfoques ágiles y gestión híbrida).
 - **Híbrido**.
 Ciclo de vida de software: ver [[Ingeniería de Software]] y [[IS 01 - Ciclo de vida y modelos de proceso]].
 

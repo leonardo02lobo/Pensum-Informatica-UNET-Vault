@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java GUI C04 - Swing: contenedores y componentes"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/TemaIII-C04 GUI en Java - Swing contenedores y componentes.pdf; código en Material/Java/Practicas/Ejercicios/UV-C03 EjemplosSwing
 ---
@@ -141,7 +144,7 @@ Muestra GUI + eventos + excepciones ([[Programación I - Java C09 Gestión de er
 4. Reescriba `ComboBoxDemo` para que además muestre el nombre del color en un `JLabel`.
 
 ## Conexiones
-Anterior: [[Programación I - Java GUI C02 Manejo de eventos]]. Siguiente: [[Programación I - Java GUI C05 Generalidades de GUI]]. Resumen previo: [[Programación I - Java GUI C02 Manejo de eventos]]. Aplicaciones completas: [[Programación I - Java Juegos Sokoban y Arkanoid]].
+Anterior: [[Programación I - Java GUI C02 Manejo de eventos]]. Siguiente: [[Programación I - Java GUI C05 Generalidades de GUI]]. Resumen previo: [[Programación I - Java GUI C02 Manejo de eventos]]. Aplicaciones completas: Programación I - Java Juegos Sokoban y Arkanoid.
 
 ## Fuente
 `Material/Java/Teoria/TemaIII-C04 GUI en Java - Swing contenedores y componentes.pdf`; `Material/Java/Practicas/Ejercicios/UV-C03 EjemplosSwing/`.

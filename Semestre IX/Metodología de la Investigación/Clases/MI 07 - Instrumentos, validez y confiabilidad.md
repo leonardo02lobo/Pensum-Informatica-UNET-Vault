@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "MI 07 - Instrumentos, validez y confiabilidad"
+tags:
+  - clase
+  - semestre-ix
 materia: Metodología de la Investigación
 fuente: "conocimiento general"
 ---

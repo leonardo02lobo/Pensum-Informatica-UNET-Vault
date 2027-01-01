@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "Legislación - 08 Responsabilidad del profesional de la ingeniería"
+tags:
+  - clase
+  - semestre-ix
 materia: Legislación, Valores y Proyecto de País
 fuente: Semestre IX/Legislación, Valores y Proyecto de País/Material/Tema 2/MATERIAL DE APOYO INGENIERIA.pdf
 ---
@@ -19,7 +22,7 @@ Capítulos I a V y IX-X de la ley con un artículo por lámina, y una **nota imp
 La ley distingue sanciones **penales** (arts. 29-31), **disciplinarias** (32-34) y reserva las acciones **civiles** y penales (art. 35). Desde la teoría general, esquema de estudio (conocimiento general; verificar con la legislación vigente):
 1. **Responsabilidad administrativa/disciplinaria:** ante el CIV por violaciones a la ley, su reglamento o la ética: advertencia, amonestación privada, censura pública, suspensión (un mes a un año).
 2. **Responsabilidad civil:** obligación de reparar el daño causado por culpa, negligencia o incumplimiento del contrato; se concreta en indemnización. El art. 16 de la ley exige delimitar la participación de cada profesional precisamente para determinar quién responde.
-3. **Responsabilidad penal:** por delitos o faltas: ejercicio ilegal, usurpación de título, y conductas tipificadas en el Código Penal o leyes especiales (por ejemplo, [[Legislación - 19 Delitos informáticos]]).
+3. **Responsabilidad penal:** por delitos o faltas: ejercicio ilegal, usurpación de título, y conductas tipificadas en el Código Penal o leyes especiales (por ejemplo, Legislación - 19 Delitos informáticos).
 4. **Responsabilidad ética/deontológica:** normas de ética profesional (art. 1).
 5. **Responsabilidad social y ambiental:** seguridad pública (art. 14: corrección, eficacia y seguridad de las obras).
 

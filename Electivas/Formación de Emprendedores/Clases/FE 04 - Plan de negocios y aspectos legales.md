@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "FE 04 - Plan de negocios y aspectos legales"
+tags:
+  - clase
+  - electiva
 materia: Formación de Emprendedores
 fuente: "conocimiento general"
 ---

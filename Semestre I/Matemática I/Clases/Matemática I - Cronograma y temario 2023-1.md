@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-1]
+title: "Matemática I - Cronograma y temario 2023-1"
+tags:
+  - clase
+  - semestre-1
 materia: Matemática I
 fuente: Material/GUIAS/Cronograma - Matematica - 2023-1.docx; Material/GUIAS/Temas - contenidos y ejercicios.docx
 ---

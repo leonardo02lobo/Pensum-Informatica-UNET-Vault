@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "RNLD 07 - Sistemas neuro-difusos y algoritmos genéticos"
+tags:
+  - clase
+  - electiva
 materia: Redes Neuronales y Lógica Difusa
 fuente: "conocimiento general"
 ---

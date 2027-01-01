@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Automatización - Arquitectura con IA agéntica en n8n y ciberseguridad (Proyecto HIDRA)"
+tags:
+  - clase
+  - semestre-v
 materia: Automatización
 ---
 # Automatización - Arquitectura con IA agéntica en n8n y ciberseguridad (Proyecto HIDRA)

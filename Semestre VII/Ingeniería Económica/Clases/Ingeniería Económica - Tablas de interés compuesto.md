@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Ingeniería Económica - Tablas de interés compuesto"
+tags:
+  - clase
+  - semestre-vii
 materia: Ingeniería Económica
 fuente: Material/Tema 2- Factores y Amortización/Tablas_de_Interes_Compuesto.pdf
 ---
@@ -19,7 +22,7 @@ Siguiente: [[Ingeniería Económica - Guía de ejercicios Tema 2 resuelta]]
   - Uniform Payment Series: Sinking Fund A/F, Capital Recovery A/P, Compound Amount F/A, Present Worth P/A.
   - Arithmetic Gradient: Gradient Uniform Series A/G y Gradient Present Worth P/G.
 - **Filas:** $n=1,2,\dots$ hasta valores grandes.
-- **Caso $n\to\infty$** (primera página): $(F/P)=\infty$, $(P/F)=0$, $(A/F)=0$, $(A/P)=i$, $(F/A)=\infty$, $(P/A)=1/i$, $(A/G)=1/i$, $(P/G)=1/i^2$. Es la base del **equivalente capitalizado** $EC=A/i$ ([[Ingeniería Económica - Tema 3 Comparación de alternativas, costos y proyectos públicos]]).
+- **Caso $n\to\infty$** (primera página): $(F/P)=\infty$, $(P/F)=0$, $(A/F)=0$, $(A/P)=i$, $(F/A)=\infty$, $(P/A)=1/i$, $(A/G)=1/i$, $(P/G)=1/i^2$. Es la base del **equivalente capitalizado** $EC=A/i$ (Ingeniería Económica - Tema 3 Comparación de alternativas, costos y proyectos públicos).
 
 ## Cómo usarlas (procedimiento)
 1. Identifique qué se da y qué se pide (P, F, A o G).

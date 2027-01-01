@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VII]
+title: "Compiladores e Intérpretes"
+tags:
+  - materia
+  - semestre-vii
 semestre: VII
 ---
 # Compiladores e Intérpretes

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Laboratorio de Física I - Teoría de errores y mediciones"
+tags:
+  - clase
+  - semestre-ii
 materia: Laboratorio de Física I
 fuente: conocimiento general
 ---

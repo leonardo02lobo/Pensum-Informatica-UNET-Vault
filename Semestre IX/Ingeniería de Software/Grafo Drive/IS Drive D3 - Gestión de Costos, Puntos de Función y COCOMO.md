@@ -1,8 +1,14 @@
 ---
+title: "D3 — Gestión de Costos, Puntos de Función y COCOMO"
 titulo: "D3 — Gestión de Costos, Puntos de Función y COCOMO"
 tipo: nota-pdf
 bloque: D
-tags: [ingenieria-de-software, bloque-d, costos, puntos-de-funcion, cocomo, estimacion]
+tags:
+  - ingenieria-de-software
+  - bloque-d
+  - costos
+  - puntos-de-funcion
+  - cocomo
 pdf_origen: "Gestión de Costos.pdf"
 duplicado_en: "Material Complementario/Gestión de Costos.pdf"
 paginas: 36

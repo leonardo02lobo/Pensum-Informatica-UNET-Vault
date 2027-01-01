@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 4 - SQL: Lenguaje de Definición de Datos (DDL) en Oracle"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaIV/materialDeApoyo/SQL Lenguaje de Definicion de Datos v1.pdf
 ---
@@ -14,7 +17,7 @@ Con el diseño físico listo (Tema 3) se crea el esquema en el motor. Este apunt
 
 ## 1. Conceptos previos
 - **RDBMS**: datos organizados e integrados lógicamente más el software de definición y manipulación. Ventajas: control de redundancia y consistencia, datos integrados y compartidos, control de integridad, estándares, desarrollo de aplicaciones más fácil, seguridad uniforme, independencia datos-programas, menor costo de mantenimiento.
-- **SQL (Structured Query Language)**: adoptado por ANSI en octubre de 1986 y por ISO en 1987. Es **no procedimental**: se indica *qué* se quiere, no *dónde* ni *cómo*. **PL/SQL** es la extensión procedimental de Oracle (Tema 6, [[Base de Datos I - Tema 6 Curso de PL/SQL Básico]]). Las sentencias se guardan en el *SQL buffer* hasta la siguiente.
+- **SQL (Structured Query Language)**: adoptado por ANSI en octubre de 1986 y por ISO en 1987. Es **no procedimental**: se indica *qué* se quiere, no *dónde* ni *cómo*. **PL/SQL** es la extensión procedimental de Oracle (Tema 6, Base de Datos I - Tema 6 Curso de PL/SQL Básico). Las sentencias se guardan en el *SQL buffer* hasta la siguiente.
 
 ### Categorías de sentencias
 | Categoría | Sentencias | Función |
@@ -128,7 +131,7 @@ INSERT INTO depart (dept_no, dnombre, loc) VALUES (dep.NEXTVAL, '&nombre_dep', '
 ALTER SEQUENCE dep MAXVALUE 200;  DROP SEQUENCE dep;
 SELECT sequence_name, min_value, max_value, increment_by, last_number FROM user_sequences;
 ```
-Las secuencias **no garantizan ausencia de huecos** (un rollback no devuelve el número). En Oracle 12c+ existe la alternativa `GENERATED ALWAYS AS IDENTITY`, usada en el caso de estudio ([[Base de Datos I - Tema 4 Caso de Estudio Diseño e Implementación]]).
+Las secuencias **no garantizan ausencia de huecos** (un rollback no devuelve el número). En Oracle 12c+ existe la alternativa `GENERATED ALWAYS AS IDENTITY`, usada en el caso de estudio (Base de Datos I - Tema 4 Caso de Estudio Diseño e Implementación).
 
 ## 8. Índices
 Estructura que acelera el acceso. Se crean **automáticamente** (por PK y UNIQUE) o manualmente: `CREATE INDEX ind_nombre_emp ON empleado(nombre);` y `DROP INDEX ind_nombre_emp;`. Vistas: `USER_INDEXES`, `USER_IND_COLUMNS`.

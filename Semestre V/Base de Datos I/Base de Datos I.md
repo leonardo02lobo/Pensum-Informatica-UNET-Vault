@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-V]
+title: "Base de Datos I"
+tags:
+  - materia
+  - semestre-v
 semestre: V
 ---
 # Base de Datos I

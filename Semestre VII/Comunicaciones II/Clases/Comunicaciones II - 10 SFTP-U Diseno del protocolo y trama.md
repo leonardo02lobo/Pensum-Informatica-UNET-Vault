@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Comunicaciones II - 10 SFTP-U Diseno del protocolo y trama"
+tags:
+  - clase
+  - semestre-vii
 materia: Comunicaciones II
 fuente: ~/Documentos/UNET/Comunicaciones 2/parcial 3 (README.md, server/protocol.py, frame.py, payloads.py, filestore.py, server_v2.py)
 ---
@@ -97,7 +100,7 @@ Un bloque DATA de 3 bytes (`61 62 63`), session_id=0x00000001, seq=0, ack=0xFFFF
 4. ¿Qué detecta el CRC32 que el SHA-256 final no detecta a tiempo? *Resp.: la corrupción de cada trama individual, permitiendo retransmitir en el acto.*
 
 ## Conexiones
-[[Comunicaciones II - 02 Capa de transporte y UDP]], [[Comunicaciones II - 04 Confiabilidad ARQ y ventana deslizante]], [[Comunicaciones II - 08 Seguridad en redes criptografía y TLS]], [[Comunicaciones I - 09 Detección y corrección de errores]] (teoría del CRC).
+[[Comunicaciones II - 02 Capa de transporte y UDP]], [[Comunicaciones II - 04 Confiabilidad ARQ y ventana deslizante]], [[Comunicaciones II - 08 Seguridad en redes criptografía y TLS]], Comunicaciones I - 09 Detección y corrección de errores (teoría del CRC).
 
 ## Fuente
 `~/Documentos/UNET/Comunicaciones 2/parcial 3/`: README.md, server/protocol.py, frame.py, payloads.py, filestore.py, server_v2.py (parcial). No se leyeron `client/*.js`, `adversary/*`, `docs/*` ni `shared/protocol.md`.

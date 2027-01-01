@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "Legislación - 12 Historia del derecho laboral venezolano"
+tags:
+  - clase
+  - semestre-ix
 materia: Legislación, Valores y Proyecto de País
 fuente: Semestre IX/Legislación, Valores y Proyecto de País/Material/Tema 3/INTRODUCCIÓN DERECHO LABORAL.pdf
 ---
@@ -7,7 +10,7 @@ fuente: Semestre IX/Legislación, Valores y Proyecto de País/Material/Tema 3/IN
 
 Materia: [[Legislación, Valores y Proyecto de País]]
 Anterior: [[Legislación - 11 Flexibilidad laboral y principios de aplicación]]
-Siguiente: [[Legislación - 13 LOTTT 2012 - estructura y artículos clave]]
+Siguiente: Legislación - 13 LOTTT 2012 - estructura y artículos clave
 
 ## Contexto y objetivo
 "Introducción Derecho Laboral" (Abg. Arelys Pérez) recorre los antecedentes de la legislación del trabajo en Venezuela. Entender la evolución explica por qué la LOTTT de 2012 es protectora y qué problemas históricos busca corregir. El texto abre con una valoración crítica: el área laboral es de las más controvertidas, con bases deterioradas por falta de garantías.
@@ -29,7 +32,7 @@ Tras separarse de la Gran Colombia (1830), provincias, estados y municipios dict
 - **Ley del Trabajo de 1936:** tras la muerte de Gómez y la creación de la Oficina Nacional del Trabajo (29 de febrero de 1936), con cooperación de la OIT e inspiración en la ley federal mexicana y el código chileno; jornada de ocho horas; reconoce por primera vez **asociación sindical, contratación colectiva y huelga**. Reformas en 1945, 1947, 1966, 1974, 1975 y 1983; vigente hasta el 1 de mayo de 1991. Reglamento de 1938 (derogado en 1973). Proyectos de reforma de 1937-1938 (leyes de tribunales y procedimiento del trabajo).
 
 ## Complemento: etapas posteriores
-El texto del Material llega hasta mediados del siglo XX; el ensayo del estudiante añade (verificar con fuentes) la Ley Orgánica del Trabajo de 1991, su reforma de 1997 (cambios en el régimen de prestaciones sociales y cesantía) y la LOTTT de 2012 ([[Legislación - 18 Ensayo Tema 3 - aplicabilidad del régimen laboral]]).
+El texto del Material llega hasta mediados del siglo XX; el ensayo del estudiante añade (verificar con fuentes) la Ley Orgánica del Trabajo de 1991, su reforma de 1997 (cambios en el régimen de prestaciones sociales y cesantía) y la LOTTT de 2012 (Legislación - 18 Ensayo Tema 3 - aplicabilidad del régimen laboral).
 
 ## Línea de tiempo resumida
 1680 Leyes de Indias > 1830 República > 1917 Ley de Talleres > 1928 Ley del Trabajo > 1936 Ley del Trabajo moderna > 1991 LOT > 1997 reforma > 2012 LOTTT.

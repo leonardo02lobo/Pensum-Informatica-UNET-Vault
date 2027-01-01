@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Administración de Base de Datos"
+tags:
+  - electiva
 ---
 # Administración de Base de Datos
 

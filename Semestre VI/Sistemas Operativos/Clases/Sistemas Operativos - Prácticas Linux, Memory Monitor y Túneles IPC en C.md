@@ -1,5 +1,11 @@
 ---
-tags: [clase, semestre-VI, linux, c, ipc]
+title: "Sistemas Operativos - Prácticas Linux, Memory Monitor y Túneles IPC en C"
+tags:
+  - clase
+  - semestre-vi
+  - linux
+  - c
+  - ipc
 materia: Sistemas Operativos
 ---
 # Sistemas Operativos - Prácticas Linux, Memory Monitor y Túneles IPC en C

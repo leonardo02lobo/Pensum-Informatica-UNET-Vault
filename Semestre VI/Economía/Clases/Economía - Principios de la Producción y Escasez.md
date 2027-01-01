@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Economía - Principios de la Producción y Escasez"
+tags:
+  - clase
+  - semestre-vi
 materia: Economía
 ---
 # Economía - Principios de la Producción y Escasez
