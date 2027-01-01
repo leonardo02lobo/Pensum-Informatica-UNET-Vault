@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADBD 02 - Tablespaces y almacenamiento"
+tags:
+  - clase
+  - electiva
 materia: Administración de Base de Datos
 fuente: "~/Documentos/UNET/administracion DB (punto4_tablespaces.md, tablespaces_oracle.sql, COMANDOS_DBA_REFERENCIA.md) y conocimiento general"
 ---

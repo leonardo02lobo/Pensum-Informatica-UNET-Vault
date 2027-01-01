@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 1 - Fundamentos de Base de Datos"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaI/materialApoyo/Curso Base de Datos I 2021.pdf
 ---
@@ -96,7 +99,7 @@ from cuenta_cliente, cuenta
 where cuenta_cliente.id_cliente = '19-283-746'
   and cuenta_cliente.numero_cuenta = cuenta.numero_cuenta;
 ```
-La segunda consulta navega desde el cliente hasta sus cuentas con una condición de unión (join), idea que se profundiza en [[Base de Datos I - Tema 5 Consultas avanzadas SQL]].
+La segunda consulta navega desde el cliente hasta sus cuentas con una condición de unión (join), idea que se profundiza en Base de Datos I - Tema 5 Consultas avanzadas SQL.
 
 ## 10. Estructura de un DBMS
 Dos grandes componentes:

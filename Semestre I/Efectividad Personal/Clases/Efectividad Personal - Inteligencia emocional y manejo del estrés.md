@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Efectividad Personal - Inteligencia emocional y manejo del estrés"
+tags:
+  - clase
+  - semestre-i
 materia: Efectividad Personal
 ---
 # Efectividad Personal - Inteligencia emocional y manejo del estrés

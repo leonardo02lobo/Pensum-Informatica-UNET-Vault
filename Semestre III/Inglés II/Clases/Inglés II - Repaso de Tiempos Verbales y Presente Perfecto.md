@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Inglés II - Repaso de Tiempos Verbales y Presente Perfecto"
+tags:
+  - clase
+  - semestre-iii
 materia: Inglés II
 ---
 # Inglés II - Repaso de Tiempos Verbales y Presente Perfecto

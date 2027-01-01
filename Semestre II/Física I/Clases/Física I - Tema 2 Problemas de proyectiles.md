@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Física I - Tema 2 Problemas de proyectiles"
+tags:
+  - clase
+  - semestre-ii
 materia: Física I
 fuente: Material/Parcial 1/PR12-1_imprimir.pdf; PR12-1.pps; PP12-0.pdf
 ---

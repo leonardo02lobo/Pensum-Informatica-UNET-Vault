@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Servicio Comunitario - Transferencia Tecnológica y Sostenibilidad Comunitaria"
+tags:
+  - clase
+  - semestre-vi
 materia: Servicio Comunitario
 ---
 # Servicio Comunitario - Transferencia Tecnológica y Sostenibilidad Comunitaria

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java GUI C05 - Generalidades: animaciones, JavaDoc, rutas, imágenes, sonido y menús"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/UV-C05 GUI en Java - Generalidades.pdf; Material/Java/Practicas/Ejercicios/UV-C04 Generalidades; MenuEnJava (1); AnimacionesBasicas
 ---
@@ -116,7 +119,7 @@ public class Pelota extends JPanel {
     }
 }
 ```
-Cada 20 ms el Timer actualiza la posición, invierte la dirección en los bordes y llama `repaint()`, que provoca `paintComponent`. Es el bucle básico de cualquier juego: actualizar estado y redibujar ([[Programación I - Java Juegos Sokoban y Arkanoid]]).
+Cada 20 ms el Timer actualiza la posición, invierte la dirección en los bordes y llama `repaint()`, que provoca `paintComponent`. Es el bucle básico de cualquier juego: actualizar estado y redibujar (Programación I - Java Juegos Sokoban y Arkanoid).
 
 ## Errores comunes
 - `getResource` devuelve `null` si la ruta es incorrecta (luego `NullPointerException` en `new ImageIcon(url)`): revisar mayúsculas/minúsculas y la carpeta dentro de `src`.
@@ -132,7 +135,7 @@ Cada 20 ms el Timer actualiza la posición, invierte la dirección en los bordes
 4. Añadir un efecto de sonido al chocar la pelota con el borde.
 
 ## Conexiones
-Anterior: [[Programación I - Java GUI C04 Swing contenedores y componentes]]. Siguiente: [[Programación I - C++ C01 Programación orientada a objetos]]. Aplicaciones: [[Programación I - Java Juegos Sokoban y Arkanoid]], [[Programación I - Java Proyecto final 2024]]. Archivos: [[Programación I - Java C10 Archivos en Java]].
+Anterior: [[Programación I - Java GUI C04 Swing contenedores y componentes]]. Siguiente: Programación I - C++ C01 Programación orientada a objetos. Aplicaciones: Programación I - Java Juegos Sokoban y Arkanoid, Programación I - Java Proyecto final 2024. Archivos: [[Programación I - Java C10 Archivos en Java]].
 
 ## Fuente
 `Material/Java/Teoria/UV-C05 GUI en Java - Generalidades.pdf`; `Material/Java/Practicas/Ejercicios/UV-C04 Generalidades/`; `AnimacionesBasicas/`; `MenuEnJava (1)/CURSO JAVA - Menús.htm`.

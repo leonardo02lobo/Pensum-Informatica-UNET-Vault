@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Multimedia - Introducción a los Sistemas Multimedia, Texto e Hipertexto"
+tags:
+  - clase
+  - semestre-vi
 materia: Multimedia
 ---
 # Multimedia - Introducción a los Sistemas Multimedia, Texto e Hipertexto

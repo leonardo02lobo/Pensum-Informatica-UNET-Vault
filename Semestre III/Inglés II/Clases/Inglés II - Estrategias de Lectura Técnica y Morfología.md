@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Inglés II - Estrategias de Lectura Técnica y Morfología"
+tags:
+  - clase
+  - semestre-iii
 materia: Inglés II
 ---
 # Inglés II - Estrategias de Lectura Técnica y Morfología

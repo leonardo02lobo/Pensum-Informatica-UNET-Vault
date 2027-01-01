@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADR 01 - Modelos OSI, TCP-IP y direccionamiento IP"
+tags:
+  - clase
+  - electiva
 materia: Administración de Redes
 fuente: "conocimiento general"
 ---

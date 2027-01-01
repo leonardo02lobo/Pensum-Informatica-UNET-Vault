@@ -1,5 +1,8 @@
 ---
-tags: [semestre, semestre-IX]
+title: "Semestre IX"
+tags:
+  - semestre
+  - semestre-ix
 ---
 # Semestre IX
 

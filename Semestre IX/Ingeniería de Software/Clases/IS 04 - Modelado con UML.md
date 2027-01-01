@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "IS 04 - Modelado con UML"
+tags:
+  - clase
+  - semestre-ix
 materia: Ingeniería de Software
 fuente: "conocimiento general"
 ---

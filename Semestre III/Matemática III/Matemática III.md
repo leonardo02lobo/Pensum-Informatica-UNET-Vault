@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-III]
+title: "Matemática III"
+tags:
+  - materia
+  - semestre-iii
 semestre: III
 ---
 # Matemática III

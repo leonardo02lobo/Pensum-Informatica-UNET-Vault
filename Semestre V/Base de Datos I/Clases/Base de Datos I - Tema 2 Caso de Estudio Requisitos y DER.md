@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 2 - Caso de estudio: requisitos de datos y diseño conceptual (DER)"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaII/CasoEstudioII/ (Caso de Estudio Tema 2 2025-1.pdf, Formato de Requisito de Datos Tema 2 2024-3.docx, ZAMBRANO9008.docx, Equipo 9 - Tema 2 - 2025-1.zip y carpeta homónima con DiagramaLogicoTeorico.pdf/.sql)
 ---
@@ -66,7 +69,7 @@ ALTER TABLE "CategoriaProducto" ADD FOREIGN KEY ("CategoriaPadreID")
 ```
 - `Subtotal` es un dato derivado (cantidad x precio): choca con la meta del DER de no modelar información derivable; se justifica solo si se congela el valor.
 - Este volcado usa sintaxis genérica (`int`, `datetime`, `json`), propia de una herramienta de diagramas tipo dbdiagram, y no de Oracle (`NUMBER`, `DATE`, `VARCHAR2`); sirve como diagrama lógico teórico, no como DDL ejecutable en Oracle.
-- Las tablas del enunciado "oficial" (fabricante, subcategoría, ítem de factura) no coinciden uno a uno con este modelo ampliado del equipo; el modelo que sí sigue el enunciado se implementa en el Tema 4 ([[Base de Datos I - Tema 4 Caso de Estudio Diseño e Implementación]]).
+- Las tablas del enunciado "oficial" (fabricante, subcategoría, ítem de factura) no coinciden uno a uno con este modelo ampliado del equipo; el modelo que sí sigue el enunciado se implementa en el Tema 4 (Base de Datos I - Tema 4 Caso de Estudio Diseño e Implementación).
 
 ### Paso 4: documentar cada entidad
 Para cada entidad: nombre, descripción, atributos con tipo/obligatoriedad/descripción, identificador, relaciones (en ambos sentidos con opcionalidad y cardinalidad), reglas de negocio asociadas y volumen estimado. Con 500.000 facturas/año y ~N ítems por factura se justifica estimar el tamaño de la tabla de ítems (por ejemplo, 3 ítems por factura = 1,5 millones de filas al año; supuesto de ejemplo).

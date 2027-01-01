@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-IX]
+title: "Metodología de la Investigación"
+tags:
+  - materia
+  - semestre-ix
 semestre: IX
 prelacion_uc: "110 UC"
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Laboratorio de Física II - Campo Magnético e Inducción Electromagnética"
+tags:
+  - clase
+  - semestre-iii
 materia: Laboratorio de Física II
 ---
 # Laboratorio de Física II - Campo Magnético e Inducción Electromagnética

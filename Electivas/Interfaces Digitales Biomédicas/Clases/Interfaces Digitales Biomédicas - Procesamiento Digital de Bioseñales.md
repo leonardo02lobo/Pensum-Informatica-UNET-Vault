@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "Interfaces Digitales Biomédicas - Procesamiento Digital de Bioseñales"
+tags:
+  - clase
+  - electiva
 materia: Interfaces Digitales Biomédicas
 ---
 # Interfaces Digitales Biomédicas - Procesamiento Digital de Bioseñales

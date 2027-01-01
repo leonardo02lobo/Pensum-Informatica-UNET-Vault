@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Multimedia - Video Digital, Animación, Códecs y Contenedores"
+tags:
+  - clase
+  - semestre-vi
 materia: Multimedia
 ---
 # Multimedia - Video Digital, Animación, Códecs y Contenedores

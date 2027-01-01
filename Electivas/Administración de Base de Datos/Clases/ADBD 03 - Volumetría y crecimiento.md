@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADBD 03 - Volumetría y crecimiento"
+tags:
+  - clase
+  - electiva
 materia: Administración de Base de Datos
 fuente: "~/Documentos/UNET/administracion DB (estimacion_volumetria.py, punto3_crecimiento_dml.md, reglas_de_negocio.md) y conocimiento general"
 ---

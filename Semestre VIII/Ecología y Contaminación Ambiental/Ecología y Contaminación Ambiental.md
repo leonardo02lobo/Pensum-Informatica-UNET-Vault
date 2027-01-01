@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VIII]
+title: "Ecología y Contaminación Ambiental"
+tags:
+  - materia
+  - semestre-viii
 semestre: VIII
 prelacion_uc: "100 UC"
 ---

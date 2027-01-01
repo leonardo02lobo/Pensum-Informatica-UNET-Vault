@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Lenguaje y Comunicación - Tipología textual y géneros académicos"
+tags:
+  - clase
+  - semestre-i
 materia: Lenguaje y Comunicación
 ---
 # Lenguaje y Comunicación - Tipología textual y géneros académicos

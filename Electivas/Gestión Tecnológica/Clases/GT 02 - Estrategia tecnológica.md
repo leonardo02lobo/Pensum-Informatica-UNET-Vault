@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "GT 02 - Estrategia tecnológica"
+tags:
+  - clase
+  - electiva
 materia: Gestión Tecnológica
 fuente: "conocimiento general"
 ---

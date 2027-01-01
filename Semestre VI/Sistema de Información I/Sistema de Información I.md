@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VI]
+title: "Sistema de Información I"
+tags:
+  - materia
+  - semestre-vi
 semestre: VI
 ---
 # Sistema de Información I

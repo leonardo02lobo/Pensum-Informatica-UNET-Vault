@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IV]
+title: "Ciencia y Sociedad I - Edad Media y transición hacia la modernidad"
+tags:
+  - clase
+  - semestre-iv
 materia: Ciencia y Sociedad I
 ---
 # Ciencia y Sociedad I - Edad Media y transición hacia la modernidad
@@ -50,7 +53,7 @@ A partir del siglo XII, las escuelas de traductores (como la de **Toledo**) trad
 
 ## Conexiones
 
-- El concepto de algoritmo y resolución de problemas se desarrolla en [[Algoritmos I]] y [[Estructuras Discretas]].
+- El concepto de algoritmo y resolución de problemas se desarrolla en Algoritmos I y Estructuras Discretas.
 - Anterior: [[Ciencia y Sociedad I - Prehistoria y Antigüedad: del mito al logos]].
 - Siguiente: [[Ciencia y Sociedad I - Revolución científica y Edad Moderna]].
 

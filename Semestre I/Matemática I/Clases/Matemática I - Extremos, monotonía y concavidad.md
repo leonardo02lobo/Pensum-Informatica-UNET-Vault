@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-1]
+title: "Matemática I - Extremos, monotonía y concavidad"
+tags:
+  - clase
+  - semestre-1
 materia: Matemática I
 fuente: Material/GUIAS/Guía de APLICACIONES DE DERIVADAS.pdf (secciones VI, VII y IX)
 ---

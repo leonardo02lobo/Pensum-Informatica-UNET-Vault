@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Computación I - Funciones y modularización en C"
+tags:
+  - clase
+  - semestre-i
 materia: Computación I
 ---
 # Computación I - Funciones y modularización en C

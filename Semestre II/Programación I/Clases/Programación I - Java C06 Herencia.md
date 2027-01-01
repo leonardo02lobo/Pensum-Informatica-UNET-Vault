@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java C06 - Herencia"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/TemaI-C06 Herencia.pdf
 ---
@@ -52,7 +55,7 @@ Java solo permite **herencia simple** de clases: `class Rectangulo extends Forma
 - **Red social**: la clase padre `Publicacion` (usuario, fechaHora, meGustan, comentarios; métodos `meGusta`, `noMeGusta`, `addComentario`, `mostrar`) agrupa lo común; `PublicacionMensaje` (mensaje) y `PublicacionFoto` (archivo, titulo) heredan de ella. Los objetos de las hijas **también son** objetos de tipo `Publicacion`. Resuelve la duplicación de código.
 - **Vehículos**: `Vehiculo` (nroPuestos, placa) con hijas `Particular` (nroPuertas, dueño) y `Carga` (tara, capacidadCarga, `cargar(kilos)`); cada hija redefine `caracteristicas()`.
 - **Figuras**: `Figura` (colorLinea, tipoLinea, x, y; `mover`, `rotar`, `pintar`) con hijas `SinDimensiones` (`Punto`), `UnaDimension` (`Linea`, `Arco`) y `DosDimensiones` (`Circulo`, `Poligono`). Una clase hija puede ser a su vez padre de otras: esto forma una **jerarquía de herencia**.
-Estos diagramas se dibujan con UML (flecha con triángulo vacío hacia la superclase); ver [[Programación I - C++ C10 Introducción a diagramas de clases]].
+Estos diagramas se dibujan con UML (flecha con triángulo vacío hacia la superclase); ver Programación I - C++ C10 Introducción a diagramas de clases.
 
 ## 4. Composición ("tiene un")
 No toda relación es herencia. Cuando un objeto **contiene** instancias de otras clases se habla de composición (relación "tiene un"):
@@ -142,13 +145,13 @@ Se ve la cadena: `new Carga` -> `Vehiculo(placa)` -> `Carga(tara)`, y la llamada
 - Cambiar el tipo de retorno o los parámetros creyendo que se sobrescribe (en realidad se sobrecarga o no compila).
 
 ## Ejercicios propuestos
-1. Diseñe `Cuenta` -> `CuentaAhorro` y `CuentaCorriente` (ver [[Programación I - Java Proyecto Banco]]).
+1. Diseñe `Cuenta` -> `CuentaAhorro` y `CuentaCorriente` (ver Programación I - Java Proyecto Banco).
 2. ¿Compila `class A { A(int x){} } class B extends A { }`? *(No: falta `super(int)` explícito, no existe `A()`.)*
 3. Dibuje el diagrama de clases de `Persona`, `Estudiante`, `Profesor`.
 4. Explique por qué `Auto` no debería extender `Rueda`. *(Un auto no "es una" rueda; la tiene: composición.)*
 
 ## Conexiones
-Anterior: [[Programación I - Java C05 Sobrecarga, paso de objetos y modificadores]]. Siguiente: [[Programación I - Java C07 Polimorfismo y clases abstractas]]. En C++: [[Programación I - C++ C04 Herencia]]. Resumen anterior: [[Programación I - Java C04 Clases, objetos y métodos]]. Práctica con herencia: [[Programación I - Java Ejercicios C01 C02 C03 y su resolución]].
+Anterior: [[Programación I - Java C05 Sobrecarga, paso de objetos y modificadores]]. Siguiente: [[Programación I - Java C07 Polimorfismo y clases abstractas]]. En C++: Programación I - C++ C04 Herencia. Resumen anterior: [[Programación I - Java C04 Clases, objetos y métodos]]. Práctica con herencia: Programación I - Java Ejercicios C01 C02 C03 y su resolución.
 
 ## Fuente
 `Material/Java/Teoria/TemaI-C06 Herencia.pdf`.

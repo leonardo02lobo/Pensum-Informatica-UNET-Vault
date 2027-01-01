@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Lenguaje y Comunicación - Comunicación oral y exposición académica"
+tags:
+  - clase
+  - semestre-i
 materia: Lenguaje y Comunicación
 ---
 # Lenguaje y Comunicación - Comunicación oral y exposición académica

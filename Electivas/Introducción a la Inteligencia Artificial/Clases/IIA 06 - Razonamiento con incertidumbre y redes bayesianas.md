@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "IIA 06 - Razonamiento con incertidumbre y redes bayesianas"
+tags:
+  - clase
+  - electiva
 materia: Introducción a la Inteligencia Artificial
 fuente: "conocimiento general"
 ---

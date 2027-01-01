@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Laboratorio de Física I - Proyecto Molino de Agua"
+tags:
+  - clase
+  - semestre-ii
 materia: Laboratorio de Física I
 fuente: Material/Proyecto Molino de Agua.pptx
 ---

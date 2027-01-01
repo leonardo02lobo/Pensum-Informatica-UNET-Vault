@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "IS 05 - Principios de diseño y SOLID"
+tags:
+  - clase
+  - semestre-ix
 materia: Ingeniería de Software
 fuente: "conocimiento general"
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 4 - Curso de SQL básico: SELECT, joins y funciones"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaIV/materialDeApoyo/Curso de SQL Basico.pdf
 ---
@@ -10,7 +13,7 @@ Anterior: [[Base de Datos I - Tema 4 SQL Lenguaje de Definición de Datos]]
 Siguiente: [[Base de Datos I - Tema 4 SQL DML y transacciones]]
 
 ## Contexto y objetivo
-Resumen ampliado de las 71 diapositivas "Introducción a SQL" (Oracle). Cubre la consulta de datos con `SELECT`: proyección, selección, operadores, ordenamiento, combinaciones (joins) y la biblioteca de funciones de una fila y de grupo. Es la base del Tema 5 ([[Base de Datos I - Tema 5 Consultas avanzadas SQL]]). Complementa: [[Base de Datos I - Tema 3 Curso de Modelo Relacional]] (SELECT implementa selección, proyección y combinación).
+Resumen ampliado de las 71 diapositivas "Introducción a SQL" (Oracle). Cubre la consulta de datos con `SELECT`: proyección, selección, operadores, ordenamiento, combinaciones (joins) y la biblioteca de funciones de una fila y de grupo. Es la base del Tema 5 (Base de Datos I - Tema 5 Consultas avanzadas SQL). Complementa: [[Base de Datos I - Tema 3 Curso de Modelo Relacional]] (SELECT implementa selección, proyección y combinación).
 
 ## 1. Contexto técnico
 SQL no es sensible a mayúsculas/minúsculas (los **datos** sí); las sentencias pueden ocupar varias líneas; las palabras clave no se abrevian; se recomienda indentar. Se ejecuta desde **SQL\*Plus** (herramienta de Oracle que envía SQL y PL/SQL al servidor y tiene sus propios comandos) o SQL Developer. `DESCRIBE tabla;` muestra nombre, nulabilidad y tipo de cada columna.
@@ -133,7 +136,7 @@ Pasos: (1) tablas y condición de join (N-1 = 1); (2) alias para claridad; (3) `
 4. Clasifique salarios en 'BAJO' (<10000), 'MEDIO', 'ALTO' (>30000) con DECODE/CASE.
 
 ## Conexiones
-[[Base de Datos I - Tema 4 SQL DML y transacciones]], [[Base de Datos I - Tema 5 Curso Consultas Avanzadas SQL]], [[Administración de Base de Datos]].
+[[Base de Datos I - Tema 4 SQL DML y transacciones]], Base de Datos I - Tema 5 Curso Consultas Avanzadas SQL, [[Administración de Base de Datos]].
 
 ## Fuente
 `Material/baseDatosI/temaIV/materialDeApoyo/Curso de SQL Basico.pdf`. La tabla de verdad, el orden de evaluación y las advertencias sobre NOT IN/NULL son complemento.

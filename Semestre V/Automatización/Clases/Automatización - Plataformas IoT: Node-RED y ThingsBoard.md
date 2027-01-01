@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Automatización - Plataformas IoT: Node-RED y ThingsBoard"
+tags:
+  - clase
+  - semestre-v
 materia: Automatización
 ---
 # Automatización - Plataformas IoT: Node-RED y ThingsBoard

@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "FE 02 - Ideas, oportunidades y análisis de mercado"
+tags:
+  - clase
+  - electiva
 materia: Formación de Emprendedores
 fuente: "conocimiento general"
 ---

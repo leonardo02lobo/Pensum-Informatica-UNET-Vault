@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "Legislación - 10 Derecho laboral venezolano - concepto, fuentes y principios"
+tags:
+  - clase
+  - semestre-ix
 materia: Legislación, Valores y Proyecto de País
 fuente: Semestre IX/Legislación, Valores y Proyecto de País/Material/Tema 3/TEMA IV-CONTENIDO.pdf
 ---
@@ -60,7 +63,7 @@ Hecho social protegido; función tuitiva; derecho mixto; imperatividad; jerarqu�
 4. ¿Quiénes están excluidos de la ley laboral general? *Cuerpos armados y funcionarios públicos (con régimen propio).*
 
 ## Conexiones
-[[Legislación - 11 Flexibilidad laboral y principios de aplicación]]; [[Legislación - 13 LOTTT 2012 - estructura y artículos clave]].
+[[Legislación - 11 Flexibilidad laboral y principios de aplicación]]; Legislación - 13 LOTTT 2012 - estructura y artículos clave.
 
 ## Fuente
 `Material/Tema 3/TEMA IV-CONTENIDO.pdf` (primera parte).

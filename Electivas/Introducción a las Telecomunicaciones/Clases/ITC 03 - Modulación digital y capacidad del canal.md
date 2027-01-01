@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ITC 03 - Modulación digital y capacidad del canal"
+tags:
+  - clase
+  - electiva
 materia: Introducción a las Telecomunicaciones
 fuente: "conocimiento general"
 ---

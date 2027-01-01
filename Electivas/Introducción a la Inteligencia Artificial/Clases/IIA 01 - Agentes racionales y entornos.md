@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "IIA 01 - Agentes racionales y entornos"
+tags:
+  - clase
+  - electiva
 materia: Introducción a la Inteligencia Artificial
 fuente: "conocimiento general"
 ---

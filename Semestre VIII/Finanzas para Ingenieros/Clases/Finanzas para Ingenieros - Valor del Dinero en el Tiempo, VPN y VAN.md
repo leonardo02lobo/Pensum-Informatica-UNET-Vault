@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Finanzas para Ingenieros - Valor del Dinero en el Tiempo, VPN y VAN"
+tags:
+  - clase
+  - semestre-viii
 materia: Finanzas para Ingenieros
 ---
 # Finanzas para Ingenieros - Valor del Dinero en el Tiempo, VPN y VAN

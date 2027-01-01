@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-II]
+title: "Programación I"
+tags:
+  - materia
+  - semestre-ii
 semestre: II
 ---
 # Programación I

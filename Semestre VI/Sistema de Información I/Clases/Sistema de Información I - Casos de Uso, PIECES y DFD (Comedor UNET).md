@@ -1,5 +1,11 @@
 ---
-tags: [clase, semestre-VI, analisis, dfd, casos-de-uso]
+title: "Sistema de Información I - Casos de Uso, PIECES y DFD (Comedor UNET)"
+tags:
+  - clase
+  - semestre-vi
+  - analisis
+  - dfd
+  - casos-de-uso
 materia: Sistema de Información I
 ---
 # Sistema de Información I - Casos de Uso, PIECES y DFD (Comedor UNET)

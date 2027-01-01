@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Automatización - Lógica secuencial con temporizadores y contadores"
+tags:
+  - clase
+  - semestre-v
 materia: Automatización
 ---
 # Automatización - Lógica secuencial con temporizadores y contadores

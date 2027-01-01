@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Laboratorio de Física I - Informe de inercia"
+tags:
+  - clase
+  - semestre-ii
 materia: Laboratorio de Física I
 fuente: Material/informe de inercia.docx
 ---

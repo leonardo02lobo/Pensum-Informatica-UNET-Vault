@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ORG 03 - Procesos y BPM"
+tags:
+  - clase
+  - electiva
 materia: Organización
 fuente: "conocimiento general"
 ---

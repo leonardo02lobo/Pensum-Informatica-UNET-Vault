@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Proyecto Servicio Comunitario - Formulación de Objetivos, Alcance y Justificación"
+tags:
+  - clase
+  - semestre-v
 materia: Proyecto Servicio Comunitario
 ---
 # Proyecto Servicio Comunitario - Formulación de Objetivos, Alcance y Justificación

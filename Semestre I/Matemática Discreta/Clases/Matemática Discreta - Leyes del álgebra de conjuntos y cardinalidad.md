@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Matemática Discreta - Leyes del álgebra de conjuntos y cardinalidad"
+tags:
+  - clase
+  - semestre-i
 materia: Matemática Discreta
 ---
 # Matemática Discreta - Leyes del álgebra de conjuntos y cardinalidad

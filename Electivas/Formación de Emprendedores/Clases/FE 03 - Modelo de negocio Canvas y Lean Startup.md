@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "FE 03 - Modelo de negocio Canvas y Lean Startup"
+tags:
+  - clase
+  - electiva
 materia: Formación de Emprendedores
 fuente: "conocimiento general"
 ---

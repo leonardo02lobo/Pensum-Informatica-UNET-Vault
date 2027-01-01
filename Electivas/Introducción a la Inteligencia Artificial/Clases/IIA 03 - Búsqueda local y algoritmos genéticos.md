@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "IIA 03 - Búsqueda local y algoritmos genéticos"
+tags:
+  - clase
+  - electiva
 materia: Introducción a la Inteligencia Artificial
 fuente: "conocimiento general"
 ---

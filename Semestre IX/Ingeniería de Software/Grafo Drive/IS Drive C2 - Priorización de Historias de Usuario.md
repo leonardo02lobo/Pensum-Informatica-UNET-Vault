@@ -1,8 +1,14 @@
 ---
+title: "C2 — Priorización de Historias de Usuario"
 titulo: "C2 — Priorización de Historias de Usuario"
 tipo: nota-pdf
 bloque: C
-tags: [ingenieria-de-software, bloque-c, priorizacion, valor, coste, riesgo]
+tags:
+  - ingenieria-de-software
+  - bloque-c
+  - priorizacion
+  - valor
+  - coste
 pdf_origen: "Material Complementario/Priorización de Historias de Usuario.pdf"
 paginas: 32
 fecha: 2026-12-10

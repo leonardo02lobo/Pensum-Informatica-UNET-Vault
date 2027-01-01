@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-1]
+title: "Matemática I - Funciones y sus gráficas"
+tags:
+  - clase
+  - semestre-1
 materia: Matemática I
 fuente: Material/GUIAS/GRÁFICAS.pdf
 ---

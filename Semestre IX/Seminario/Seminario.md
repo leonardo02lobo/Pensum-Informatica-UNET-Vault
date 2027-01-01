@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-IX]
+title: "Seminario"
+tags:
+  - materia
+  - semestre-ix
 semestre: IX
 prelacion_uc: "126 UC"
 ---

@@ -1,5 +1,9 @@
 ---
-tags: [clase, semestre-III, laboratorio]
+title: "Laboratorio de Física II - Campo Eléctrico y Superficies Equipotenciales"
+tags:
+  - clase
+  - semestre-iii
+  - laboratorio
 materia: Laboratorio de Física II
 ---
 # Laboratorio de Física II - Campo Eléctrico y Superficies Equipotenciales

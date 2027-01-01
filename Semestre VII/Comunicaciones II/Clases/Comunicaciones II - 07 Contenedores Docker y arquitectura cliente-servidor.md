@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Comunicaciones II - 07 Contenedores Docker y arquitectura cliente-servidor"
+tags:
+  - clase
+  - semestre-vii
 materia: Comunicaciones II
 fuente: ~/Documentos/UNET/Comunicaciones 2/parcial 1 (README.md, docker-compose.yml)
 ---

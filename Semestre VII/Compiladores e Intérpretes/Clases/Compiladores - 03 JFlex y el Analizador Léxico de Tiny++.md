@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Compiladores - 03 JFlex y el Analizador Léxico de Tiny++"
+tags:
+  - clase
+  - semestre-vii
 materia: Compiladores e Intérpretes
 fuente: ~/Documentos/UNET/Compiladores/Compilador/src/main/jflex/lexico.flex y Parcial 1/31489733.txt
 ---
@@ -93,7 +96,7 @@ Tokens: `T_INT, ID(x), SEMI, ID(x), ASSIGN, NUM(3)`, el comentario no genera tok
 3. ¿Qué token produce `<>=`? *Resp.: `NE` y luego `EQ` (máximo lexema de dos caracteres `<>`).*
 
 ## Conexiones
-Los tokens alimentan al parser CUP ([[Compiladores - 06 Análisis Sintáctico Ascendente LR y CUP]]); los diagnósticos se explican en [[Compiladores - 11 Optimización y Manejo de Errores]] y en [[Tiny++ Compilador e IDE]].
+Los tokens alimentan al parser CUP ([[Compiladores - 06 Análisis Sintáctico Ascendente LR y CUP]]); los diagnósticos se explican en Compiladores - 11 Optimización y Manejo de Errores y en [[Tiny++ Compilador e IDE]].
 
 ## Fuente
 `~/Documentos/UNET/Compiladores/Compilador/src/main/jflex/lexico.flex`; programa 3 de `Parcial 1/31489733.txt`.

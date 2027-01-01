@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Inglés II - Voz Pasiva y Descripción de Procesos"
+tags:
+  - clase
+  - semestre-iii
 materia: Inglés II
 ---
 # Inglés II - Voz Pasiva y Descripción de Procesos

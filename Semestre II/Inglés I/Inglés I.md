@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-II]
+title: "Inglés I"
+tags:
+  - materia
+  - semestre-ii
 semestre: II
 prelacion_uc: "12 UC"
 ---

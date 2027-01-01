@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Multimedia - Audio Digital, Muestreo, Cuantificación y MIDI"
+tags:
+  - clase
+  - semestre-vi
 materia: Multimedia
 ---
 # Multimedia - Audio Digital, Muestreo, Cuantificación y MIDI

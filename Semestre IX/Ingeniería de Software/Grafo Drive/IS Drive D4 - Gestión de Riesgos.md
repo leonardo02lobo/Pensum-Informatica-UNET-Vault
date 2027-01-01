@@ -1,8 +1,14 @@
 ---
+title: "D4 — Gestión de Riesgos"
 titulo: "D4 — Gestión de Riesgos"
 tipo: nota-pdf
 bloque: D
-tags: [ingenieria-de-software, bloque-d, riesgos, wbs, rbs, rbm]
+tags:
+  - ingenieria-de-software
+  - bloque-d
+  - riesgos
+  - wbs
+  - rbs
 pdf_origen: "Gestión de Riesgos I.pdf"
 duplicado_en: "Material Complementario/Gestión de Riesgos I.pdf"
 paginas: 15

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Economía - Elasticidad de la Demanda y la Oferta"
+tags:
+  - clase
+  - semestre-vi
 materia: Economía
 ---
 # Economía - Elasticidad de la Demanda y la Oferta

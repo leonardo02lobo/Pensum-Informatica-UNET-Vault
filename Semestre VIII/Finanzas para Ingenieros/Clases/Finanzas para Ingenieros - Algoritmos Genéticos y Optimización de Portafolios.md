@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Finanzas para Ingenieros - Algoritmos Genéticos y Optimización de Portafolios"
+tags:
+  - clase
+  - semestre-viii
 materia: Finanzas para Ingenieros
 ---
 # Finanzas para Ingenieros - Algoritmos Genéticos y Optimización de Portafolios

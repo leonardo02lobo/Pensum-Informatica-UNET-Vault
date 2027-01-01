@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "BD2 - 05 Índices y optimización de consultas"
+tags:
+  - clase
+  - semestre-vii
 materia: Base de Datos II
 fuente: conocimiento general + sql/01_ddl.sql (índices del proyecto)
 ---

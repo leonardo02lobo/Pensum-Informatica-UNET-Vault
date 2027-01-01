@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-IV]
+title: "Matemática IV"
+tags:
+  - materia
+  - semestre-iv
 semestre: IV
 ---
 # Matemática IV

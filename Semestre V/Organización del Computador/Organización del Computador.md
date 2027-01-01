@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-V]
+title: "Organización del Computador"
+tags:
+  - materia
+  - semestre-v
 semestre: V
 ---
 # Organización del Computador

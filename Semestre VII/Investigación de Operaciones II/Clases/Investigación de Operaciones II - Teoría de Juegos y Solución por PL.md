@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Investigación de Operaciones II - Teoría de Juegos y Solución por PL"
+tags:
+  - clase
+  - semestre-vii
 materia: Investigación de Operaciones II
 ---
 # Investigación de Operaciones II - Teoría de Juegos y Solución por PL

@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VI]
+title: "Comunicaciones I"
+tags:
+  - materia
+  - semestre-vi
 semestre: VI
 ---
 # Comunicaciones I

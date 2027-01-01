@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Física I - Conceptos previos y magnitudes físicas"
+tags:
+  - clase
+  - semestre-ii
 materia: Física I
 fuente: Material/Parcial 1/Conceptos_Basicos-1 imprimir.pdf
 ---

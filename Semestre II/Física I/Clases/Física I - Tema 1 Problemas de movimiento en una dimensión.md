@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Física I - Tema 1 Problemas de movimiento en una dimensión"
+tags:
+  - clase
+  - semestre-ii
 materia: Física I
 fuente: Material/Parcial 1/PR11-1_imprimir.pdf; PR11-0.pps; PP11-1.pdf
 ---
@@ -57,7 +60,7 @@ Automovilista: 30 min (0,5 h) a 80 km/h al norte, parada de 0,5 h y regreso a ca
 4. Una moto frena de 30 a 0 m/s en 6 s: ¿distancia? *Resp.: 90 m.*
 
 ## Conexiones
-Teoría en [[Física I - Tema 1 Movimiento en una dimensión]]; el [[Física I - Examen diferido I parcial]] repite este tipo de ejercicio (autos A y B con cambio de movimiento).
+Teoría en [[Física I - Tema 1 Movimiento en una dimensión]]; el Física I - Examen diferido I parcial repite este tipo de ejercicio (autos A y B con cambio de movimiento).
 
 ## Fuente
 Material/Parcial 1/PR11-1_imprimir.pdf y PR11-0.pps (problema resuelto), PP11-1.pdf (propuestos). Los valores de la gráfica se leyeron de la figura y del texto de la guía; donde hay incoherencias se indica.

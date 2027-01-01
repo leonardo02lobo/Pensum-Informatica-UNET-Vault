@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VII]
+title: "Base de Datos II"
+tags:
+  - materia
+  - semestre-vii
 semestre: VII
 ---
 # Base de Datos II

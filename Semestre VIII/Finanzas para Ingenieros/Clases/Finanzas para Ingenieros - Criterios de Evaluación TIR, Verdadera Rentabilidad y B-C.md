@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Finanzas para Ingenieros - Criterios de Evaluación TIR, Verdadera Rentabilidad y B-C"
+tags:
+  - clase
+  - semestre-viii
 materia: Finanzas para Ingenieros
 ---
 # Finanzas para Ingenieros - Criterios de Evaluación TIR, Verdadera Rentabilidad y B-C

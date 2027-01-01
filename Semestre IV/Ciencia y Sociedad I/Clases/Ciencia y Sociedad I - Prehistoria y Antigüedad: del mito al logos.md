@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IV]
+title: "Ciencia y Sociedad I - Prehistoria y Antigüedad: del mito al logos"
+tags:
+  - clase
+  - semestre-iv
 materia: Ciencia y Sociedad I
 ---
 # Ciencia y Sociedad I - Prehistoria y Antigüedad: del mito al logos
@@ -66,7 +69,7 @@ Desde la perspectiva del estudiante de informática:
 
 ## Conexiones
 
-- La lógica y la geometría euclidiana se conectan con [[Estructuras Discretas]] y [[Introducción a la Ingeniería Informática]].
+- La lógica y la geometría euclidiana se conectan con Estructuras Discretas y [[Introducción a la Ingeniería Informática]].
 - Anterior: [[Ciencia y Sociedad I - Conocimiento, ciencia y método científico]].
 - Siguiente: [[Ciencia y Sociedad I - Edad Media y transición hacia la modernidad]].
 

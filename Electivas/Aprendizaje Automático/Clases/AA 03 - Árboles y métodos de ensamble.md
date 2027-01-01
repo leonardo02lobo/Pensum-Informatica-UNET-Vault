@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "AA 03 - Árboles y métodos de ensamble"
+tags:
+  - clase
+  - electiva
 materia: Aprendizaje Automático
 fuente: "conocimiento general; ruta leída: /home/leonardo/Documentos/Obsidian Vault/Aprendizaje automatico/07 - AutoGluon.md"
 ---

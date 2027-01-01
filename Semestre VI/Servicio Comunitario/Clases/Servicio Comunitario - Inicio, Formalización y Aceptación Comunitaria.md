@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Servicio Comunitario - Inicio, Formalización y Aceptación Comunitaria"
+tags:
+  - clase
+  - semestre-vi
 materia: Servicio Comunitario
 ---
 # Servicio Comunitario - Inicio, Formalización y Aceptación Comunitaria

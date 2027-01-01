@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 1 - Caso de estudio: fase de planificación (Gestión de Ventas de Productos de Entretenimiento)"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaI/casoEstudio/ (Caso Estudio Tema 1 2025-1.pdf, casoEstudio1.docx.pdf, Formato Aprobación Proyecto Tema 1 2024-3 .doc.pdf, Formato Trazabilidad Tema 1 2024-3.docx.pdf)
 ---

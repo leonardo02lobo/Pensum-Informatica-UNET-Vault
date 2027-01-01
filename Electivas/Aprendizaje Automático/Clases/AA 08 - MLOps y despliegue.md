@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "AA 08 - MLOps y despliegue"
+tags:
+  - clase
+  - electiva
 materia: Aprendizaje Automático
 fuente: "conocimiento general; rutas leídas: /home/leonardo/Documentos/Obsidian Vault/Aprendizaje automatico/10 - MLflow.md, 11 - Despliegue Docker y FastAPI.md, 07 - AutoGluon.md; /home/leonardo/Documentos/UNET/Aprendizaje/autogluon_mlflow/tabular_intro.py"
 ---
@@ -116,7 +119,7 @@ CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
 ## Conexiones
 - Bases de datos para almacenar predicciones y experimentos: [[Base de Datos I]] y [[Base de Datos II]].
 - Programación de servicios: [[Programación II]].
-- Cierre del ciclo de datos: [[APD 06 - ETL, procesamiento a gran escala y almacenes de datos]].
+- Cierre del ciclo de datos: APD 06 - ETL, procesamiento a gran escala y almacenes de datos.
 
 ## Fuente
 Rutas leídas: `/home/leonardo/Documentos/Obsidian Vault/Aprendizaje automatico/10 - MLflow.md`, `.../11 - Despliegue Docker y FastAPI.md`, `.../07 - AutoGluon.md` y el script `/home/leonardo/Documentos/UNET/Aprendizaje/autogluon_mlflow/tabular_intro.py` (solo lectura). Complemento: conocimiento general. No se leyeron los demás proyectos de `~/Documentos/UNET/Aprendizaje` en profundidad. Verificar el temario con el programa oficial.

@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-I]
+title: "Efectividad Personal"
+tags:
+  - materia
+  - semestre-i
 semestre: I
 ---
 # Efectividad Personal

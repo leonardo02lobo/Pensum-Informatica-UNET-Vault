@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Estructura de Datos - Grafos, Recorridos y Ruta Mínima"
+tags:
+  - clase
+  - semestre-iii
 materia: Estructura de Datos
 ---
 # Estructura de Datos - Grafos, Recorridos y Ruta Mínima

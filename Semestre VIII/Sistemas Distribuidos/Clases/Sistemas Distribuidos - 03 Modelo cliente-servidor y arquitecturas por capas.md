@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Sistemas Distribuidos - 03 Modelo cliente-servidor y arquitecturas por capas"
+tags:
+  - clase
+  - semestre-viii
 materia: Sistemas Distribuidos
 fuente: ~/Documentos/UNET/Sistema Distribuidos/P1/Clase 2/Clase 2.pdf y CS.pdf (E. Marini, linuxito.com, 2012)
 ---

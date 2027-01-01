@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Teoría General de Sistemas - Aplicación de la TGS a sistemas de información y proyecto Scrum"
+tags:
+  - clase
+  - semestre-iii
 materia: Teoría General de Sistemas
 ---
 # Teoría General de Sistemas - Aplicación de la TGS a sistemas de información y proyecto Scrum

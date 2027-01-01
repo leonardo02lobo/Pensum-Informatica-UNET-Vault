@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Comunicaciones II - 08 Seguridad en redes criptografía y TLS"
+tags:
+  - clase
+  - semestre-vii
 materia: Comunicaciones II
 fuente: conocimiento general
 ---

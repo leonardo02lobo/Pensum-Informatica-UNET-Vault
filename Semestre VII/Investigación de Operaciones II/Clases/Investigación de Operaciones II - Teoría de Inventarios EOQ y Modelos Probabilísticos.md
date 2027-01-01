@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Investigación de Operaciones II - Teoría de Inventarios EOQ y Modelos Probabilísticos"
+tags:
+  - clase
+  - semestre-vii
 materia: Investigación de Operaciones II
 ---
 # Investigación de Operaciones II - Teoría de Inventarios EOQ y Modelos Probabilísticos

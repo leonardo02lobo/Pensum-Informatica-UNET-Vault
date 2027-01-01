@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VII]
+title: "Ingeniería Económica"
+tags:
+  - materia
+  - semestre-vii
 semestre: VII
 ---
 # Ingeniería Económica

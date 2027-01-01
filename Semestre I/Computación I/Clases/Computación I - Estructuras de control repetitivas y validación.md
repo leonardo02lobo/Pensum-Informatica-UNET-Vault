@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Computación I - Estructuras de control repetitivas y validación"
+tags:
+  - clase
+  - semestre-i
 materia: Computación I
 ---
 # Computación I - Estructuras de control repetitivas y validación

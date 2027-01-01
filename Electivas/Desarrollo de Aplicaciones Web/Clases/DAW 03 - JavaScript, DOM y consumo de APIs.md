@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "DAW 03 - JavaScript, DOM y consumo de APIs"
+tags:
+  - clase
+  - electiva
 materia: Desarrollo de Aplicaciones Web
 fuente: "conocimiento general"
 ---

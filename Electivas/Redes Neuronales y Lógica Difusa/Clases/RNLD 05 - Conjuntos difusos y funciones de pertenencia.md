@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "RNLD 05 - Conjuntos difusos y funciones de pertenencia"
+tags:
+  - clase
+  - electiva
 materia: Redes Neuronales y Lógica Difusa
 fuente: "conocimiento general"
 ---

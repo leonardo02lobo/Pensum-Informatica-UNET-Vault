@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-2]
+title: "Matemática II - Sustitución e integración por partes"
+tags:
+  - clase
+  - semestre-2
 materia: Matemática II
 fuente: conocimiento general
 ---
@@ -50,7 +53,7 @@ $\int x^3e^{x^2}dx$: sustitución $w=x^2$ ($x^2\cdot xdx=w\,dw/2$) y luego parte
 4. $\int x\ln x\,dx$. (R: $\frac{x^2}2\ln x-\frac{x^2}4+C$.)
 
 ## Conexiones
-Preparan las integrales trigonométricas y fracciones parciales; se usan en [[Matemática II - Series de potencias, Taylor y Maclaurin]] y en transformadas de [[Matemática IV]].
+Preparan las integrales trigonométricas y fracciones parciales; se usan en Matemática II - Series de potencias, Taylor y Maclaurin y en transformadas de [[Matemática IV]].
 
 ## Fuente
 Conocimiento general (sin Material).

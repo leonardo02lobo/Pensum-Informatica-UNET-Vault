@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Sistema de Información II - Inteligencia de Negocios, Data Warehouse y OLAP"
+tags:
+  - clase
+  - semestre-viii
 materia: Sistema de Información II
 ---
 # Sistema de Información II - Inteligencia de Negocios, Data Warehouse y OLAP

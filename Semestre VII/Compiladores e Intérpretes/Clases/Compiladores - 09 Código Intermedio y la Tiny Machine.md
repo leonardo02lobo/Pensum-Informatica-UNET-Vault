@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Compiladores - 09 Código Intermedio y la Tiny Machine"
+tags:
+  - clase
+  - semestre-vii
 materia: Compiladores e Intérpretes
 fuente: conocimiento general + Compilador/UtGen.java + Proyecto/TM.C (simulador, no leído completo)
 ---
@@ -7,7 +10,7 @@ fuente: conocimiento general + Compilador/UtGen.java + Proyecto/TM.C (simulador,
 
 Materia: [[Compiladores e Intérpretes]]
 Anterior: [[Compiladores - 08 Análisis Semántico y Tabla de Símbolos]]
-Siguiente: [[Compiladores - 10 Generación de Código Tiny++ y Marcos de Activación]]
+Siguiente: Compiladores - 10 Generación de Código Tiny++ y Marcos de Activación
 
 ## Contexto y objetivo
 Antes de emitir código de máquina, los compiladores suelen usar una **representación intermedia (IR)**. Tiny++ usa directamente el AST y genera código para la **Tiny Machine (TM)**, una máquina de registros didáctica de Kenneth Louden. Esta nota explica la IR (con foco en el **código de tres direcciones**) y el juego de instrucciones de la TM, imprescindible para leer cualquier archivo `.tm`.
@@ -117,7 +120,7 @@ Para saltos hacia adelante (`if`, `repeat`, return) se **reserva** el hueco con 
 3. Dé el TAC de `x := a - b / c`. *Resp.: t1 = b / c; t2 = a - t1; x = t2.*
 
 ## Conexiones
-La generación de código completa: [[Compiladores - 10 Generación de Código Tiny++ y Marcos de Activación]]. Arquitectura y ensamblador: [[Organización del Computador]]. El simulador depurable: [[Compiladores - 12 Proyecto Tiny++ Arquitectura, Contrato con el IDE y Defensa]].
+La generación de código completa: Compiladores - 10 Generación de Código Tiny++ y Marcos de Activación. Arquitectura y ensamblador: [[Organización del Computador]]. El simulador depurable: Compiladores - 12 Proyecto Tiny++ Arquitectura, Contrato con el IDE y Defensa.
 
 ## Fuente
 `~/Documentos/UNET/Compiladores/Compilador/src/main/java/ve/edu/unet/UtGen.java` (comentarios sobre RO/RM/registros) y `Compilador/README.md`; el simulador `Proyecto/TM.C` y `tmsimv1.html` no se leyeron en detalle (la semántica de instrucciones sigue la TM estándar de Louden).

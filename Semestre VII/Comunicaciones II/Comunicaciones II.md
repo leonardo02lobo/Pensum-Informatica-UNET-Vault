@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VII]
+title: "Comunicaciones II"
+tags:
+  - materia
+  - semestre-vii
 semestre: VII
 ---
 # Comunicaciones II

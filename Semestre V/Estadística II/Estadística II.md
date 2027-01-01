@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-V]
+title: "Estadística II"
+tags:
+  - materia
+  - semestre-v
 semestre: V
 ---
 # Estadística II

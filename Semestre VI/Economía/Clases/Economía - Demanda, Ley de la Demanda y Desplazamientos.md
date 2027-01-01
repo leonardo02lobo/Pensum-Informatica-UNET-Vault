@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Economía - Demanda, Ley de la Demanda y Desplazamientos"
+tags:
+  - clase
+  - semestre-vi
 materia: Economía
 ---
 # Economía - Demanda, Ley de la Demanda y Desplazamientos

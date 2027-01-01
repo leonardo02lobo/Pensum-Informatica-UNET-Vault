@@ -1,5 +1,10 @@
 ---
-tags: [clase, electiva, oracle, dba]
+title: "Administración de Base de Datos - Prácticas Oracle 18c XE (DBCA, Arranque, Redo Logs y Seguridad)"
+tags:
+  - clase
+  - electiva
+  - oracle
+  - dba
 materia: Administración de Base de Datos
 ---
 # Administración de Base de Datos - Prácticas Oracle 18c XE (DBCA, Arranque, Redo Logs y Seguridad)

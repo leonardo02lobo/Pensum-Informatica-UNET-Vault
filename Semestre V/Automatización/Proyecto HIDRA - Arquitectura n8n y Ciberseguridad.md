@@ -1,5 +1,11 @@
 ---
-tags: [proyecto, semestre-V, automatizacion, n8n, ciberseguridad]
+title: "Proyecto HIDRA · Arquitectura n8n y Ciberseguridad"
+tags:
+  - proyecto
+  - semestre-v
+  - automatizacion
+  - n8n
+  - ciberseguridad
 materia: Automatización
 ---
 # Proyecto HIDRA · Arquitectura n8n y Ciberseguridad

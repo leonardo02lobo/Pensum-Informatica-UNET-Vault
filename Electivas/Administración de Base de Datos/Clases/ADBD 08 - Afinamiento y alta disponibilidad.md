@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADBD 08 - Afinamiento y alta disponibilidad"
+tags:
+  - clase
+  - electiva
 materia: Administración de Base de Datos
 fuente: "conocimiento general; consultas de diagnóstico de ~/Documentos/UNET/administracion DB/COMANDOS_DBA_REFERENCIA.md"
 ---

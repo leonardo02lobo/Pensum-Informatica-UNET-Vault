@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Laboratorio de Física I - Presentación del Molino de Agua"
+tags:
+  - clase
+  - semestre-ii
 materia: Laboratorio de Física I
 fuente: Material/Presentacion Molino de Agua.pptx
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Finanzas para Ingenieros - Estados Financieros y Razones Financieras"
+tags:
+  - clase
+  - semestre-viii
 materia: Finanzas para Ingenieros
 ---
 # Finanzas para Ingenieros - Estados Financieros y Razones Financieras

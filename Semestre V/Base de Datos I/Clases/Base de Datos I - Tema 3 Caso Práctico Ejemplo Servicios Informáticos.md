@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Tema 3 - Caso práctico ejemplo: modelo relacional de 'Servicios Informáticos'"
+tags:
+  - clase
+  - semestre-v
 materia: Base de Datos I
 fuente: Material/baseDatosI/temaIII/materialApoyo/Caso Practico Ejemplo Tema 3 v1.pdf
 ---
@@ -66,7 +69,7 @@ WHERE  p.fecha > DATE '2023-01-01';
 3. Clientes sin presupuestos: $\pi_{Rif}(Clientes) - \pi_{Rif}(Presupuestos)$.
 
 ## Conexiones
-[[Base de Datos I - Tema 3 Caso de Estudio Diseño Físico]], [[Base de Datos I - Tema 5 Consultas avanzadas SQL]].
+[[Base de Datos I - Tema 3 Caso de Estudio Diseño Físico]], Base de Datos I - Tema 5 Consultas avanzadas SQL.
 
 ## Fuente
 `Material/baseDatosI/temaIII/materialApoyo/Caso Practico Ejemplo Tema 3 v1.pdf`. Traducción a SQL y ejercicios son complemento.

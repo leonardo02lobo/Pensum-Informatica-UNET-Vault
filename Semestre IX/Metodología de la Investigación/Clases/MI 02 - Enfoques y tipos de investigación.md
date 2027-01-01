@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "MI 02 - Enfoques y tipos de investigación"
+tags:
+  - clase
+  - semestre-ix
 materia: Metodología de la Investigación
 fuente: "conocimiento general"
 ---

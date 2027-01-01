@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "AA 07 - Preprocesamiento e hiperparámetros"
+tags:
+  - clase
+  - electiva
 materia: Aprendizaje Automático
 fuente: "conocimiento general; rutas leídas: /home/leonardo/Documentos/Obsidian Vault/Aprendizaje automatico/02 - Variables categoricas y preprocesamiento.md y 03 - Hiperparametros y HPO.md"
 ---
@@ -102,7 +105,7 @@ print("prueba:", busqueda.score(Xte, yte).round(3))
 3. ¿Hace falta escalar para un bosque aleatorio? *Respuesta: no.*
 
 ## Conexiones
-- Limpieza y calidad previas: [[APD 02 - Limpieza y transformación de datos]].
+- Limpieza y calidad previas: APD 02 - Limpieza y transformación de datos.
 - Estadísticos de imputación y escalado: [[Estadística I]].
 - Optimización de funciones costosas: [[Investigación de Operaciones II]].
 - AutoML que automatiza estos pasos: [[04 - AutoML - conceptos clave]] y [[09 - Comparativa frameworks AutoML]].

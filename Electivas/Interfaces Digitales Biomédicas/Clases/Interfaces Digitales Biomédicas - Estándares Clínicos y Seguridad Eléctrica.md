@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "Interfaces Digitales Biomédicas - Estándares Clínicos y Seguridad Eléctrica"
+tags:
+  - clase
+  - electiva
 materia: Interfaces Digitales Biomédicas
 ---
 # Interfaces Digitales Biomédicas - Estándares Clínicos y Seguridad Eléctrica

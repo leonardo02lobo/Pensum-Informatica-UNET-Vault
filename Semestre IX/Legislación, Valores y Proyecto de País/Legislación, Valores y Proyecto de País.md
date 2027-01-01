@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-IX]
+title: "Legislación, Valores y Proyecto de País"
+tags:
+  - materia
+  - semestre-ix
 semestre: IX
 ---
 # Legislación, Valores y Proyecto de País

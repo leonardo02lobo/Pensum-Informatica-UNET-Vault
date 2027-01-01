@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Química General I - Coloides, suspensiones y mezclas groseras"
+tags:
+  - clase
+  - semestre-ii
 materia: Química General I
 fuente: Material/quimica.docx
 ---

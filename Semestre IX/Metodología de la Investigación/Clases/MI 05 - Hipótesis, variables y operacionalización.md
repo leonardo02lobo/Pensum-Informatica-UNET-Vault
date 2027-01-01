@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "MI 05 - Hipótesis, variables y operacionalización"
+tags:
+  - clase
+  - semestre-ix
 materia: Metodología de la Investigación
 fuente: "conocimiento general"
 ---

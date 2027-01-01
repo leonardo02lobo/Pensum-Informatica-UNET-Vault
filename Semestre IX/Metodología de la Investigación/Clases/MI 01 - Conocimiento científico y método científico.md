@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "MI 01 - Conocimiento científico y método científico"
+tags:
+  - clase
+  - semestre-ix
 materia: Metodología de la Investigación
 fuente: "conocimiento general"
 ---

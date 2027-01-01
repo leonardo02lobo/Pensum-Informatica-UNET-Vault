@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ORG 06 - Organización del área de TI, ITIL y COBIT"
+tags:
+  - clase
+  - electiva
 materia: Organización
 fuente: "conocimiento general"
 ---

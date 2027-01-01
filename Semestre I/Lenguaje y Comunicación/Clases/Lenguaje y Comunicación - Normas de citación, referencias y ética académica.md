@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Lenguaje y Comunicación - Normas de citación, referencias y ética académica"
+tags:
+  - clase
+  - semestre-i
 materia: Lenguaje y Comunicación
 ---
 # Lenguaje y Comunicación - Normas de citación, referencias y ética académica

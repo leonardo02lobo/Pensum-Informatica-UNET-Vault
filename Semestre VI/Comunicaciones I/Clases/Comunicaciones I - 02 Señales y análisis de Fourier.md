@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Comunicaciones I - 02 Señales y análisis de Fourier"
+tags:
+  - clase
+  - semestre-vi
 materia: Comunicaciones I
 fuente: conocimiento general
 ---
@@ -51,7 +54,7 @@ Un sistema transmite 2 Mbps con NRZ. La frecuencia fundamental de la alternancia
 3. Señal baja de 20 mW a 2 mW: dB. *Resp.: -10 dB.*
 
 ## Conexiones
-[[Comunicaciones I - 03 Medios de transmisión]], [[Comunicaciones I - 04 Límites del canal Nyquist y Shannon]]; muestreo en [[Comunicaciones I - 07 Digitalización PCM y muestreo]]; señales de audio/imagen en [[Multimedia]].
+[[Comunicaciones I - 03 Medios de transmisión]], Comunicaciones I - 04 Límites del canal Nyquist y Shannon; muestreo en Comunicaciones I - 07 Digitalización PCM y muestreo; señales de audio/imagen en [[Multimedia]].
 
 ## Fuente
 Conocimiento general (Stallings cap. 3; Forouzan cap. 3).

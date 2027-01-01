@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Teoría General de Sistemas - Enfoque de sistemas, información y entropía"
+tags:
+  - clase
+  - semestre-iii
 materia: Teoría General de Sistemas
 ---
 # Teoría General de Sistemas - Enfoque de sistemas, información y entropía

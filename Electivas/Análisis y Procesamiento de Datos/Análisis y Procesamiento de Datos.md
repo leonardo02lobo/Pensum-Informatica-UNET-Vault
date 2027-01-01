@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Análisis y Procesamiento de Datos"
+tags:
+  - electiva
 ---
 # Análisis y Procesamiento de Datos
 

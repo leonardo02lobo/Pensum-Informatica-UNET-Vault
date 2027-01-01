@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Matemática Discreta - Lógica proposicional y cuantificadores"
+tags:
+  - clase
+  - semestre-i
 materia: Matemática Discreta
 ---
 # Matemática Discreta - Lógica proposicional y cuantificadores

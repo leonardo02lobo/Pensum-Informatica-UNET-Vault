@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-VIII]
+title: "Modelo de Markowitz y Algoritmo Genético"
+tags:
+  - tema
+  - semestre-viii
 semestre: VIII
 ---
 # Modelo de Markowitz y Algoritmo Genético

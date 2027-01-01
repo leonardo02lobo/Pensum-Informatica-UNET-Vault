@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Teoría General de Sistemas - Clasificación de sistemas y jerarquía de Boulding"
+tags:
+  - clase
+  - semestre-iii
 materia: Teoría General de Sistemas
 ---
 # Teoría General de Sistemas - Clasificación de sistemas y jerarquía de Boulding
@@ -70,7 +73,7 @@ Suprasistema (Universidad)
 ## Conexiones
 
 - La distinción entre sistemas discretos, continuos, determinísticos y probabilísticos es central en [[Simulación de Sistemas]] y [[Investigación de Operaciones I]].
-- Los sistemas abstractos y formales se apoyan en [[Estructuras Discretas]] y [[Fundamentos de Lógica Digital]].
+- Los sistemas abstractos y formales se apoyan en Estructuras Discretas y [[Fundamentos de Lógica Digital]].
 - Anterior: [[Teoría General de Sistemas - Carácter dinámico, homeostasis y sinergia]].
 - Siguiente: [[Teoría General de Sistemas - Origen, evolución y enfoques de la TGS]].
 

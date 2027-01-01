@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Servicio Comunitario - Cierre, Informe Final, Evaluación y Acta de Culminación"
+tags:
+  - clase
+  - semestre-vi
 materia: Servicio Comunitario
 ---
 # Servicio Comunitario - Cierre, Informe Final, Evaluación y Acta de Culminación

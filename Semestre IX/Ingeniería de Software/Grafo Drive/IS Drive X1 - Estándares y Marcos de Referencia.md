@@ -1,7 +1,13 @@
 ---
+title: "X1 — Estándares y Marcos de Referencia"
 titulo: "X1 — Estándares y Marcos de Referencia"
 tipo: puente-conceptual
-tags: [ingenieria-de-software, estandares, ieee, pmbok, scrum, mda]
+tags:
+  - ingenieria-de-software
+  - estandares
+  - ieee
+  - pmbok
+  - scrum
 fecha: 2026-12-10
 ---
 

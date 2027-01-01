@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java C04 - Clases, objetos y métodos"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/TemaI-C04 Clases, Objetos y Métodos en Java.pdf
 ---
@@ -95,7 +98,7 @@ public void setPrecio(int valor) { precio = valor; } // mutador
 ```
 
 ## 8. Destructor y recolector de basura
-Java no tiene destructores como C++ (ver [[Programación I - C++ C03 POO en C++]]): cuando un objeto pierde todas sus referencias, el *garbage collector* libera su memoria en un momento no determinado. Existía `finalize()`, hoy desaconsejado.
+Java no tiene destructores como C++ (ver Programación I - C++ C03 POO en C++): cuando un objeto pierde todas sus referencias, el *garbage collector* libera su memoria en un momento no determinado. Existía `finalize()`, hoy desaconsejado.
 
 ## 9. La referencia `this`
 Dentro de un método de instancia o constructor, `this` es la referencia al objeto actual. Se usa sobre todo cuando un parámetro **sombrea** un atributo:
@@ -147,7 +150,7 @@ public class Complejo {
 ```
 (Fragmento ilustrativo del tipo de método esperado; el enunciado solo pide completar la clase.)
 
-**Práctica 05 - Banco.** Clase `Cuenta` (cliente, cuenta, saldo; getters/setters; constructor parametrizado; `depositar`/`retirar` con validación; `mostrarEstadoCuenta`) y clase `Banco` con un vector (o `ArrayList`) de `Cuenta`, nombre de la entidad y un menú: 1 Abrir cuenta, 2 Consultar, 3 Depósito, 4 Retiro, 5 Salir, con método `iniciar()` que controla el ciclo. Diagrama de clases: `Banco` 1 --- 0..* `Cuenta` (asociación de composición/agregación). Se desarrolla con detalle en [[Programación I - Java Proyecto Banco]] y [[Programación I - Java Ejercicios C04 y práctica C06]].
+**Práctica 05 - Banco.** Clase `Cuenta` (cliente, cuenta, saldo; getters/setters; constructor parametrizado; `depositar`/`retirar` con validación; `mostrarEstadoCuenta`) y clase `Banco` con un vector (o `ArrayList`) de `Cuenta`, nombre de la entidad y un menú: 1 Abrir cuenta, 2 Consultar, 3 Depósito, 4 Retiro, 5 Salir, con método `iniciar()` que controla el ciclo. Diagrama de clases: `Banco` 1 --- 0..* `Cuenta` (asociación de composición/agregación). Se desarrolla con detalle en Programación I - Java Proyecto Banco y Programación I - Java Ejercicios C04 y práctica C06.
 
 ## Ejemplo resuelto: clase Cuenta mínima
 ```java
@@ -181,7 +184,7 @@ Traza: `Cuenta c = new Cuenta("Ana","001",100); c.depositar(50); c.retirar(200);
 4. Explique por qué `Math.abs(-3)` no requiere objeto. *(Es `static`.)*
 
 ## Conexiones
-Anterior: [[Programación I - Java C02 Entrada salida y control de flujo]]. Siguiente: [[Programación I - Java C05 Sobrecarga, paso de objetos y modificadores]]. Diagramas de clases: [[Programación I - C++ C10 Introducción a diagramas de clases]], [[IS 04 - Modelado con UML]].
+Anterior: [[Programación I - Java C02 Entrada salida y control de flujo]]. Siguiente: [[Programación I - Java C05 Sobrecarga, paso de objetos y modificadores]]. Diagramas de clases: Programación I - C++ C10 Introducción a diagramas de clases, [[IS 04 - Modelado con UML]].
 
 ## Fuente
 `Material/Java/Teoria/TemaI-C04 Clases, Objetos y Métodos en Java.pdf`.

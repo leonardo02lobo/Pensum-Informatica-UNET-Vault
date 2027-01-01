@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-VII]
+title: "Data Warehouse Atenciones Estudiantiles"
+tags:
+  - tema
+  - semestre-vii
 semestre: VII
 ---
 # Data Warehouse Atenciones Estudiantiles

@@ -1,8 +1,14 @@
 ---
+title: "B1 — Ingeniería de Requisitos y Elicitación"
 titulo: "B1 — Ingeniería de Requisitos y Elicitación"
 tipo: nota-pdf
 bloque: B
-tags: [ingenieria-de-software, bloque-b, requisitos, elicitacion, factibilidad, jad]
+tags:
+  - ingenieria-de-software
+  - bloque-b
+  - requisitos
+  - elicitacion
+  - factibilidad
 pdf_origen: "Material Complementario/INGENIERIA DE REQUISITOS DE SOFTWARE.pdf"
 paginas: 35
 fecha: 2026-12-10

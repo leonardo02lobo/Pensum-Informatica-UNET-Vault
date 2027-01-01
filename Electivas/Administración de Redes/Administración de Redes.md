@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Administración de Redes"
+tags:
+  - electiva
 ---
 # Administración de Redes
 

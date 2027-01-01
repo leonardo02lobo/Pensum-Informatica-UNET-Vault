@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Física I - Vectores"
+tags:
+  - clase
+  - semestre-ii
 materia: Física I
 fuente: Material/Parcial 1/CT1(00)1-2021-2 Vectores.pdf
 ---
@@ -53,7 +56,7 @@ Módulo $|\vec A\times\vec B|=AB\sin\theta$ (área del paralelogramo). Direcció
 **Ejemplo**: $\vec r=9\hat i+10\hat j$, $\vec p=-10\hat i+8\hat j$:
 $\vec r\times\vec p=9\cdot8\,\hat k+10\cdot(-10)(\hat j\times\hat i)=72\hat k+100\hat k=172\hat k$. Es perpendicular al plano $XY$, como debe ser.
 
-Propiedades: **anticonmutativo** $\vec A\times\vec B=-\vec B\times\vec A$; $\vec A\times\vec A=0$; distributivo. Usos: torque $\vec\tau=\vec r\times\vec F$, momento angular $\vec L=\vec r\times\vec p$ (ver [[Física I - Tema 10 Dinámica rotacional]]).
+Propiedades: **anticonmutativo** $\vec A\times\vec B=-\vec B\times\vec A$; $\vec A\times\vec A=0$; distributivo. Usos: torque $\vec\tau=\vec r\times\vec F$, momento angular $\vec L=\vec r\times\vec p$ (ver Física I - Tema 10 Dinámica rotacional).
 
 ## Errores comunes
 - Aplicar $\vec A\cdot\vec B$ y esperar un vector (es un escalar) o $\vec A\times\vec B$ y esperar un número.

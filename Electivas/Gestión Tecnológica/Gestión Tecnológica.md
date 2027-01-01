@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Gestión Tecnológica"
+tags:
+  - electiva
 ---
 # Gestión Tecnológica
 

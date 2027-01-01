@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Compiladores - 07 Traducción Dirigida por la Sintaxis y AST"
+tags:
+  - clase
+  - semestre-vii
 materia: Compiladores e Intérpretes
 fuente: conocimiento general + ~/Documentos/UNET/Compiladores/Parcial 1/31489733.txt (pregunta 7) + nodosAST del Compilador
 ---
@@ -70,7 +73,7 @@ Entrada `3 + 2 * 4`: el parser reduce `F→3`, `T→3`, `E→3`; luego `F→2`, 
 3. Dibuje el AST de `x := y + 1`. *Resp.: asignación con hijo identificador x y operación + con hijos y y 1.*
 
 ## Conexiones
-Fundamento del análisis semántico ([[Compiladores - 08 Análisis Semántico y Tabla de Símbolos]]) y del generador ([[Compiladores - 10 Generación de Código Tiny++ y Marcos de Activación]]). El parser: [[Compiladores - 06 Análisis Sintáctico Ascendente LR y CUP]].
+Fundamento del análisis semántico ([[Compiladores - 08 Análisis Semántico y Tabla de Símbolos]]) y del generador (Compiladores - 10 Generación de Código Tiny++ y Marcos de Activación). El parser: [[Compiladores - 06 Análisis Sintáctico Ascendente LR y CUP]].
 
 ## Fuente
 Pregunta 7 de `~/Documentos/UNET/Compiladores/Parcial 1/31489733.txt`; `Compilador/src/main/cup/sintactico.cup`; lista de clases de `Compilador/src/main/java/ve/edu/unet/nodosAST/`.

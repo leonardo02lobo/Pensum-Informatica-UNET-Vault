@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java GUI C02-C03 - Manejo de eventos (modelo de delegación)"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/TemaIII-C02 GUI en Java - Manejo de eventos.pdf; TemaIII-C03 GUI en Java - Manejo de eventos(cont.).pdf; código en Material/Java/Practicas/Ejercicios/UV-C02 ManejoEventos
 ---

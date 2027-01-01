@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "SI1 - 01 Conceptos y tipos de sistemas de información"
+tags:
+  - clase
+  - semestre-vi
 materia: Sistema de Información I
 fuente: conocimiento general
 ---
@@ -33,7 +36,7 @@ Actividades: **entrada → procesamiento → almacenamiento → salida → contr
 | Táctico | **MIS** (información gerencial) | informes periódicos de resumen | ventas por mes |
 | Táctico | **DSS** (apoyo a decisiones) | análisis "qué pasa si" | simulación de precios |
 | Estratégico | **EIS/ESS** | tableros ejecutivos | indicadores globales |
-Los sistemas integrales: **ERP**, **CRM**, **SCM** (ver [[SI2 - 01 ERP CRM SCM y sistemas de apoyo a decisiones]]).
+Los sistemas integrales: **ERP**, **CRM**, **SCM** (ver SI2 - 01 ERP CRM SCM y sistemas de apoyo a decisiones).
 
 ## Clasificación por la relación con las decisiones
 Estructuradas (reglas claras, TPS), semiestructuradas (DSS), no estructuradas (EIS).

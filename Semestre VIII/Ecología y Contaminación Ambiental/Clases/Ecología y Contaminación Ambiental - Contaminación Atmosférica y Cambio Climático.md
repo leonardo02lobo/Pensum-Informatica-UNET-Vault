@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Ecología y Contaminación Ambiental - Contaminación Atmosférica y Cambio Climático"
+tags:
+  - clase
+  - semestre-viii
 materia: Ecología y Contaminación Ambiental
 ---
 # Ecología y Contaminación Ambiental - Contaminación Atmosférica y Cambio Climático

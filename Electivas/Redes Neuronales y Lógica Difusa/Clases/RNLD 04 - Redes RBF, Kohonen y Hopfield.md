@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "RNLD 04 - Redes RBF, Kohonen y Hopfield"
+tags:
+  - clase
+  - electiva
 materia: Redes Neuronales y Lógica Difusa
 fuente: "conocimiento general"
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Compiladores - 06 Análisis Sintáctico Ascendente LR y CUP"
+tags:
+  - clase
+  - semestre-vii
 materia: Compiladores e Intérpretes
 fuente: conocimiento general + ~/Documentos/UNET/Compiladores/Compilador/src/main/cup/sintactico.cup
 ---

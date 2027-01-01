@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Multimedia - Imagen Digital, Modelos de Color y Formatos Gráficos"
+tags:
+  - clase
+  - semestre-vi
 materia: Multimedia
 ---
 # Multimedia - Imagen Digital, Modelos de Color y Formatos Gráficos

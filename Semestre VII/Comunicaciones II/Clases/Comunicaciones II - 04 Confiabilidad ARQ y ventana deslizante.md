@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Comunicaciones II - 04 Confiabilidad ARQ y ventana deslizante"
+tags:
+  - clase
+  - semestre-vii
 materia: Comunicaciones II
 fuente: conocimiento general; parcial 3 (server/gbn.py)
 ---
@@ -13,7 +16,7 @@ Siguiente: [[Comunicaciones II - 05 Capa de red IP y enrutamiento]]
 Un canal real pierde, duplica, reordena y corrompe datagramas. Un **protocolo de transferencia fiable** debe ocultar esto con **ARQ** (*Automatic Repeat reQuest*): detección de errores + confirmaciones + temporizadores + retransmisión. Esta nota formaliza los tres esquemas clásicos y sus eficiencias; es la teoría que se implementa en SFTP-U v2.
 
 ## Ingredientes del ARQ
-1. **Detección de errores**: checksum, CRC (ver [[Comunicaciones I - 09 Detección y corrección de errores]]).
+1. **Detección de errores**: checksum, CRC (ver Comunicaciones I - 09 Detección y corrección de errores).
 2. **Retroalimentación**: ACK (positivo), NACK (negativo), ACK acumulativo.
 3. **Números de secuencia**: distinguen datos nuevos de duplicados y detectan huecos.
 4. **Temporizador y retransmisión**: la ausencia de ACK se interpreta como pérdida.
@@ -88,7 +91,7 @@ Observación de diseño: el reloj entra como parámetro `now_ms`, lo que permite
 3. GBN con N = 5; se pierde una trama aislada. ¿Cuántas retransmisiones? *Resp.: hasta 5 (la perdida y las siguientes en ventana).*
 
 ## Conexiones
-[[Comunicaciones II - 03 TCP conexión flujo y congestión]], [[Comunicaciones II - 11 SFTP-U Go-Back-N adversario y resultados]], [[Comunicaciones I - 10 Control de enlace flujo y ARQ]], [[Sistemas Distribuidos]] (fallos y reintentos).
+[[Comunicaciones II - 03 TCP conexión flujo y congestión]], [[Comunicaciones II - 11 SFTP-U Go-Back-N adversario y resultados]], Comunicaciones I - 10 Control de enlace flujo y ARQ, [[Sistemas Distribuidos]] (fallos y reintentos).
 
 ## Fuente
 Conocimiento general (Kurose-Ross cap. 3) y `~/Documentos/UNET/Comunicaciones 2/parcial 3/server/gbn.py` (parámetros: ventana 4, RTO 300-2400 ms, 8 reintentos).

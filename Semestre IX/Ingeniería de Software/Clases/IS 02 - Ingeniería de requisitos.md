@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "IS 02 - Ingeniería de requisitos"
+tags:
+  - clase
+  - semestre-ix
 materia: Ingeniería de Software
 fuente: "conocimiento general"
 ---

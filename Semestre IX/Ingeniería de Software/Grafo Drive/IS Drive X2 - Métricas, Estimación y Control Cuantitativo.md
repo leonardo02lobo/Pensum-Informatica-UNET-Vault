@@ -1,7 +1,13 @@
 ---
+title: "X2 — Métricas, Estimación y Control Cuantitativo"
 titulo: "X2 — Métricas, Estimación y Control Cuantitativo"
 tipo: puente-conceptual
-tags: [ingenieria-de-software, metricas, estimacion, pert, cpm, cocomo, evm, story-points]
+tags:
+  - ingenieria-de-software
+  - metricas
+  - estimacion
+  - pert
+  - cpm
 fecha: 2026-12-10
 ---
 

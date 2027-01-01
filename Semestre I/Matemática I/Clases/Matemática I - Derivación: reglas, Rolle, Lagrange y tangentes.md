@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-1]
+title: "Matemática I - Derivación: reglas, Rolle, Lagrange y tangentes"
+tags:
+  - clase
+  - semestre-1
 materia: Matemática I
 fuente: Material/GUIAS/Guía de APLICACIONES DE DERIVADAS.pdf (secciones I-III)
 ---

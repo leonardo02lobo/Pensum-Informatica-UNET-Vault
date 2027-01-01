@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-X]
+title: "TAP Tesis"
+tags:
+  - materia
+  - semestre-x
 semestre: X
 prelacion_uc: "80% de la carrera"
 ---

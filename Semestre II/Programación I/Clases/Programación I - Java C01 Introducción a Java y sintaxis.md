@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Java C01 - Introducción a Java, JVM y sintaxis básica"
+tags:
+  - clase
+  - semestre-ii
 materia: Programación I
 fuente: Material/Java/Teoria/TemaI-C01 Programación Orientada a Objetos (POO).pdf
 ---
@@ -28,7 +31,7 @@ La promesa original de sus creadores fue **"Write Once, Run Anywhere"** (escríb
 | Recolector de basura | Libera automáticamente la memoria de objetos que ya no se usan. |
 
 ### Por qué no hay herencia múltiple ni sobrecarga de operadores
-Los diseñadores las consideraron de "menor utilidad" frente a su complejidad (el problema del rombo, operadores ambiguos). La herencia múltiple se sustituye por **interfaces** (ver [[Programación I - Java C08 Interfaces]]). En C++ sí existen ambas (ver [[Programación I - C++ C04 Herencia]]).
+Los diseñadores las consideraron de "menor utilidad" frente a su complejidad (el problema del rombo, operadores ambiguos). La herencia múltiple se sustituye por **interfaces** (ver [[Programación I - Java C08 Interfaces]]). En C++ sí existen ambas (ver Programación I - C++ C04 Herencia).
 
 ## 3. La máquina virtual (JVM) y el ciclo de compilación
 La **JVM** es un programa escrito en código nativo de la plataforma destino que interpreta y ejecuta el código producido por el compilador de Java. Al compilar no se crea código máquina sino un pseudocódigo (**bytecode**) almacenado en archivos `.class`.

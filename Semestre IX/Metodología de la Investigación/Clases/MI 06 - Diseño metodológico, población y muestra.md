@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "MI 06 - Diseño metodológico, población y muestra"
+tags:
+  - clase
+  - semestre-ix
 materia: Metodología de la Investigación
 fuente: "conocimiento general"
 ---

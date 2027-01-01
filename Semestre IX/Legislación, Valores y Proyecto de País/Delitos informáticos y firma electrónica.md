@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-IX]
+title: "Delitos informáticos y firma electrónica"
+tags:
+  - tema
+  - semestre-ix
 ---
 # Delitos informáticos y firma electrónica
 

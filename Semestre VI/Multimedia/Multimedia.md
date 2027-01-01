@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VI]
+title: "Multimedia"
+tags:
+  - materia
+  - semestre-vi
 semestre: VI
 ---
 # Multimedia

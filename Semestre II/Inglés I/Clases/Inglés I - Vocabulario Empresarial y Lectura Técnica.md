@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Inglés I - Vocabulario Empresarial y Lectura Técnica"
+tags:
+  - clase
+  - semestre-ii
 materia: Inglés I
 ---
 # Inglés I - Vocabulario Empresarial y Lectura Técnica

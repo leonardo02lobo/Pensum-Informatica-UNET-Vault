@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Ingeniería Económica - Tema 1: Enfoque sistémico de la empresa y flujos monetarios"
+tags:
+  - clase
+  - semestre-vii
 materia: Ingeniería Económica
 fuente: Material/Tema 1-Introducción a la Matemática Financiera/Ingeniería Económica.pdf y Tema 1-Tarea.docx
 ---
@@ -66,7 +69,7 @@ Componentes de un proyecto de inversión:
 | ISR | Impuesto sobre la renta | $ISR = T\cdot ING$, con $ING$ = ingresos gravables |
 | P, R | Préstamo y cuotas | Financiamiento con capital de deuda |
 
-Las estimaciones se hacen **a precios de hoy** (precio presente) para conservar el mismo poder de compra: si la mano de obra cuesta hoy 50.000.000 Bs/año, se estima igual para los años siguientes (la inflación se trata aparte, ver [[Ingeniería Económica - Tema 6 Inflación y rentabilidad]]).
+Las estimaciones se hacen **a precios de hoy** (precio presente) para conservar el mismo poder de compra: si la mano de obra cuesta hoy 50.000.000 Bs/año, se estima igual para los años siguientes (la inflación se trata aparte, ver Ingeniería Económica - Tema 6 Inflación y rentabilidad).
 
 ### Ejemplo resuelto: clasificar partidas (inspirado en la evaluación del Tema 2)
 Partidas: instalación de máquinas y equipos 1.200; seguro de transporte 340; entrenamiento 800; compra de terreno 25.000; inventario de materia prima 345; productos en proceso 270; efectivo en caja 525; materia prima 800; combustible 200; seguros 150; alquileres 300; ingresos brutos 3.200; valor residual 4.000.

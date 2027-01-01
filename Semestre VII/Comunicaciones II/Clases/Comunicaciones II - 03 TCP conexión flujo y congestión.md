@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Comunicaciones II - 03 TCP conexión flujo y congestión"
+tags:
+  - clase
+  - semestre-vii
 materia: Comunicaciones II
 fuente: conocimiento general
 ---

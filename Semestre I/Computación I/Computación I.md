@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-I]
+title: "Computación I"
+tags:
+  - materia
+  - semestre-i
 semestre: I
 ---
 # Computación I

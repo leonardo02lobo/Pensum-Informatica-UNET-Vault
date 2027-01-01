@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "GP 02 - Alcance y WBS"
+tags:
+  - clase
+  - electiva
 materia: Gerencia de Proyectos
 fuente: "conocimiento general"
 ---

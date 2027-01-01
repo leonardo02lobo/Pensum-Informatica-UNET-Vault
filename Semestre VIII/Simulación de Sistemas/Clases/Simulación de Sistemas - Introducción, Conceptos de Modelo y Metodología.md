@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Simulación de Sistemas - Introducción, Conceptos de Modelo y Metodología"
+tags:
+  - clase
+  - semestre-viii
 materia: Simulación de Sistemas
 ---
 # Simulación de Sistemas - Introducción, Conceptos de Modelo y Metodología

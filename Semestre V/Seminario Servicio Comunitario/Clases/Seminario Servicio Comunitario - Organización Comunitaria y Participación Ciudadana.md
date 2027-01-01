@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Seminario Servicio Comunitario - Organización Comunitaria y Participación Ciudadana"
+tags:
+  - clase
+  - semestre-v
 materia: Seminario Servicio Comunitario
 ---
 # Seminario Servicio Comunitario - Organización Comunitaria y Participación Ciudadana

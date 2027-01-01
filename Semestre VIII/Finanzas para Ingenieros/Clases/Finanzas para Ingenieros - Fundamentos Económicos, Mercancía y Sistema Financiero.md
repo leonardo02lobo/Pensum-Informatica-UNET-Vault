@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Finanzas para Ingenieros - Fundamentos Económicos, Mercancía y Sistema Financiero"
+tags:
+  - clase
+  - semestre-viii
 materia: Finanzas para Ingenieros
 ---
 # Finanzas para Ingenieros - Fundamentos Económicos, Mercancía y Sistema Financiero

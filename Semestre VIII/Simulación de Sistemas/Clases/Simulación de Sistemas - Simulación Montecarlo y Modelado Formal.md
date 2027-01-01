@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Simulación de Sistemas - Simulación Montecarlo y Modelado Formal"
+tags:
+  - clase
+  - semestre-viii
 materia: Simulación de Sistemas
 ---
 # Simulación de Sistemas - Simulación Montecarlo y Modelado Formal
@@ -62,7 +65,7 @@ Para un imperio $i$ en el turno $t$:
 
 ## Conexiones
 - Detalle completo del modelo formal en [[Age of Conquest Simulación de Eventos Discretos]].
-- Métodos numéricos e integración en [[Cálculo Numérico]].
+- Métodos numéricos e integración en Cálculo Numérico.
 - Validación estadística de las salidas en [[Simulación de Sistemas - Verificación, Validación y Análisis de Salida]].
 
 ## Fuente

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "Legislación - 11 Flexibilidad laboral y principios de aplicación"
+tags:
+  - clase
+  - semestre-ix
 materia: Legislación, Valores y Proyecto de País
 fuente: Semestre IX/Legislación, Valores y Proyecto de País/Material/Tema 3/TEMA IV-CONTENIDO.pdf
 ---
@@ -32,7 +35,7 @@ El material cierra citando la distinción entre trabajadores de dirección, insp
 ## Casos
 - *Condición más beneficiosa:* una empresa de software pagaba bono de transporte desde 2018; si una nueva política interna lo elimina para todos, quienes lo disfrutaban individualmente conservan el derecho (si es más favorable).
 - *Primacía de la realidad:* un programador "contratado como independiente" que cumple horario, usa equipos de la empresa y recibe órdenes: se presume relación de trabajo (art. 53 LOTTT) y el contrato civil se anula en lo simulado.
-- *Flexibilidad:* contrato por proyecto a tiempo determinado, siempre que se respeten las condiciones del art. 62 (ver [[Legislación - 14 LOTTT - presentación de normas y principios constitucionales]]).
+- *Flexibilidad:* contrato por proyecto a tiempo determinado, siempre que se respeten las condiciones del art. 62 (ver Legislación - 14 LOTTT - presentación de normas y principios constitucionales).
 
 ## Ideas clave
 Flexibilidad = adaptación con dos lecturas (optimizar vs. precarizar); principios: pro operario, norma más favorable, condición más beneficiosa, irrenunciabilidad, primacía de la realidad.

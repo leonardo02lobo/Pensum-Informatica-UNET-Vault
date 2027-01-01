@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "IS 10 - Gestión de proyectos y estimación"
+tags:
+  - clase
+  - semestre-ix
 materia: Ingeniería de Software
 fuente: "conocimiento general"
 ---

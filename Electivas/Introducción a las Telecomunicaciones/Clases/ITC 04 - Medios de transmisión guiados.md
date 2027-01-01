@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ITC 04 - Medios de transmisión guiados"
+tags:
+  - clase
+  - electiva
 materia: Introducción a las Telecomunicaciones
 fuente: "conocimiento general"
 ---
@@ -7,7 +10,7 @@ fuente: "conocimiento general"
 
 Materia: [[Introducción a las Telecomunicaciones]]
 Anterior: [[ITC 03 - Modulación digital y capacidad del canal]]
-Siguiente: [[ITC 05 - Radioenlaces y balance de enlace]]
+Siguiente: ITC 05 - Radioenlaces y balance de enlace
 
 ## Contexto y objetivo
 El medio de transmisión limita la distancia, el ancho de banda y el costo de un enlace. Objetivo: comparar par trenzado, cable coaxial y fibra óptica, y calcular atenuación y presupuesto de potencia de un enlace guiado.

@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VI]
+title: "Economía"
+tags:
+  - materia
+  - semestre-vi
 semestre: VI
 ---
 # Economía

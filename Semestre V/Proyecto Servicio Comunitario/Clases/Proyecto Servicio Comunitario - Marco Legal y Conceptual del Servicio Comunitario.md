@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Proyecto Servicio Comunitario - Marco Legal y Conceptual del Servicio Comunitario"
+tags:
+  - clase
+  - semestre-v
 materia: Proyecto Servicio Comunitario
 ---
 # Proyecto Servicio Comunitario - Marco Legal y Conceptual del Servicio Comunitario

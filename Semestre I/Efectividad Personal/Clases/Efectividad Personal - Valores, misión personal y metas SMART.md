@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Efectividad Personal - Valores, misión personal y metas SMART"
+tags:
+  - clase
+  - semestre-i
 materia: Efectividad Personal
 ---
 # Efectividad Personal - Valores, misión personal y metas SMART

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Efectividad Personal - Adaptación universitaria, autonomía y ética"
+tags:
+  - clase
+  - semestre-i
 materia: Efectividad Personal
 ---
 # Efectividad Personal - Adaptación universitaria, autonomía y ética

@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VI]
+title: "Servicio Comunitario"
+tags:
+  - materia
+  - semestre-vi
 semestre: VI
 ---
 # Servicio Comunitario

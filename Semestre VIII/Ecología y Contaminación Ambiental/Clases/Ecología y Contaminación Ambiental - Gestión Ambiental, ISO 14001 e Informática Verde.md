@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Ecología y Contaminación Ambiental - Gestión Ambiental, ISO 14001 e Informática Verde"
+tags:
+  - clase
+  - semestre-viii
 materia: Ecología y Contaminación Ambiental
 ---
 # Ecología y Contaminación Ambiental - Gestión Ambiental, ISO 14001 e Informática Verde
@@ -52,7 +55,7 @@ Si mediante confinamiento de pasillos se reduce el consumo auxiliar a $250\text{
 ## Conexiones
 - Marco legal y responsabilidad profesional en [[Legislación, Valores y Proyecto de País]] y [[Ciencia y Sociedad I]].
 - Evaluación de proyectos y análisis de viabilidad en [[Gerencia de Proyectos]] y [[Gestión Tecnológica]].
-- Eficiencia algorítmica y arquitectura de sistemas en [[Estructuras Discretas]] y [[Sistemas Operativos]].
+- Eficiencia algorítmica y arquitectura de sistemas en Estructuras Discretas y [[Sistemas Operativos]].
 
 ## Fuente
 Basado en el programa orientativo de [[Ecología y Contaminación Ambiental]] (norma ISO 14001; legislación ambiental venezolana de referencia; principios de Green IT).

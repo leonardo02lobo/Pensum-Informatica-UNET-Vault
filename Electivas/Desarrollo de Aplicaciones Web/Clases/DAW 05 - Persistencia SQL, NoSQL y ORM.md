@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "DAW 05 - Persistencia SQL, NoSQL y ORM"
+tags:
+  - clase
+  - electiva
 materia: Desarrollo de Aplicaciones Web
 fuente: "conocimiento general"
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IV]
+title: "Ciencia y Sociedad I - Revolución científica y Edad Moderna"
+tags:
+  - clase
+  - semestre-iv
 materia: Ciencia y Sociedad I
 ---
 # Ciencia y Sociedad I - Revolución científica y Edad Moderna

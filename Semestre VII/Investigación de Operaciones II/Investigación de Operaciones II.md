@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VII]
+title: "Investigación de Operaciones II"
+tags:
+  - materia
+  - semestre-vii
 semestre: VII
 ---
 # Investigación de Operaciones II
@@ -14,7 +17,7 @@ semestre: VII
 - [[Simulación de Sistemas]]
 
 ## Notas en el vault
-- [[MVP Colas]]
+- [[Investigación de Operaciones II - MVP Colas]]
 
 ## Material pesado (fuera del vault)
 - `~/Documentos/UNET/Investigacion de Operacion 2`
@@ -25,7 +28,7 @@ semestre: VII
 ### Descripción general y objetivos
 Según el programa sinóptico incluido en el Material (código 0425701T, vigencia septiembre 2007, núcleo Tecnología Aplicada, 3 UC; carga semanal: teoría 3, práctica 2, autoestudio 3), la materia enseña a formular, desarrollar y resolver problemas con **modelos simbólico-matemáticos probabilísticos**, aquellos donde los datos no se conocen con certeza. **Objetivo general**: analizar, interpretar y representar situaciones formulando modelos probabilísticos que den descripciones, políticas y alternativas de acción. **Contenidos**: Cadenas de Markov, Teoría de colas, Teoría de inventarios y Teoría de juegos. Continúa [[Investigación de Operaciones I]] y usa [[Estadística II]].
 
-Resúmenes hijos: [[Investigación de Operaciones II - Cadenas de Markov y Matriz de Transición]] · [[Investigación de Operaciones II - Teoría de Colas y Modelos MM1 y MMc]]. Nota relacionada del vault: [[MVP Colas]].
+Resúmenes hijos: [[Investigación de Operaciones II - Cadenas de Markov y Matriz de Transición]] · [[Investigación de Operaciones II - Teoría de Colas y Modelos MM1 y MMc]]. Nota relacionada del vault: [[Investigación de Operaciones II - MVP Colas]].
 
 ### Contenido programático
 **Unidad I – Cadenas de Markov** (según programa): proceso estocástico y propiedad markoviana; matriz de transición y vector inicial; clasificación topológica (ergódicas, semiergódicas, no ergódicas, cíclicas; periodicidad); comportamiento estacionario vs transitorio; cadenas absorbentes (matriz fundamental, probabilidades y tiempos de absorción); probabilidades y tiempos de primera pasada; procesos markovianos de decisión con costos/beneficios; cadenas de orden superior.
@@ -67,7 +70,7 @@ Ejemplo (juego): matriz de pagos ((3,1),(2,4)) para el jugador de filas. Maximin
 [[Investigación de Operaciones I]] (programación lineal para juegos), [[Estadística II]] (distribuciones Poisson, exponencial), [[Matemática IV]]/[[Matemática III]] (álgebra matricial). Desbloquea [[Simulación de Sistemas]] (validación de simulaciones contra fórmulas analíticas). Aplica en [[Gerencia de Proyectos]] y [[Ingeniería Económica]] (costos de espera e inventario).
 
 ### Evaluación y consejos
-El programa indica: pruebas de desarrollo, pruebas cortas y **proyecto con defensa**; el material guardado incluye un caso de estudio de cadenas de Markov, de inventario y de teoría de juegos, y un MVP web de colas (ver [[MVP Colas]]). Consejos: domine el manejo matricial (inversa, potencias), identifique siempre λ y μ en las mismas unidades, y justifique la estabilidad (ρ<1).
+El programa indica: pruebas de desarrollo, pruebas cortas y **proyecto con defensa**; el material guardado incluye un caso de estudio de cadenas de Markov, de inventario y de teoría de juegos, y un MVP web de colas (ver [[Investigación de Operaciones II - MVP Colas]]). Consejos: domine el manejo matricial (inversa, potencias), identifique siempre λ y μ en las mismas unidades, y justifique la estabilidad (ρ<1).
 
 ### Bibliografía
 - Taha, H. *Investigación de Operaciones* (9.ª ed., PDF en Material).

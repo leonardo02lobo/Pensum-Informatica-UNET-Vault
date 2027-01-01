@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Simulación de Sistemas - Generación de Variables Aleatorias"
+tags:
+  - clase
+  - semestre-viii
 materia: Simulación de Sistemas
 ---
 # Simulación de Sistemas - Generación de Variables Aleatorias

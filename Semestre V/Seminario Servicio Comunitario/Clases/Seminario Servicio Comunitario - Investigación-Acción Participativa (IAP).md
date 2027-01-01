@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Seminario Servicio Comunitario - Investigación-Acción Participativa (IAP)"
+tags:
+  - clase
+  - semestre-v
 materia: Seminario Servicio Comunitario
 ---
 # Seminario Servicio Comunitario - Investigación-Acción Participativa (IAP)

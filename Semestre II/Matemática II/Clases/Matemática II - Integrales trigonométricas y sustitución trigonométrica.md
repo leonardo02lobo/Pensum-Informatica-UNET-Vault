@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-2]
+title: "Matemática II - Integrales trigonométricas y sustitución trigonométrica"
+tags:
+  - clase
+  - semestre-2
 materia: Matemática II
 fuente: conocimiento general
 ---
@@ -7,7 +10,7 @@ fuente: conocimiento general
 
 Materia: [[Matemática II]]
 Anterior: [[Matemática II - Sustitución e integración por partes]]
-Siguiente: [[Matemática II - Fracciones parciales]]
+Siguiente: Matemática II - Fracciones parciales
 
 ## Contexto y objetivo
 Integrar potencias de funciones trigonométricas y expresiones con $\sqrt{a^2\pm x^2}$, $\sqrt{x^2-a^2}$. Requiere las identidades: $\sin^2+\cos^2=1$, $1+\tan^2=\sec^2$, $\sin^2x=\frac{1-\cos2x}2$, $\cos^2x=\frac{1+\cos2x}2$, $\sin A\cos B=\frac12[\sin(A+B)+\sin(A-B)]$.
@@ -53,7 +56,7 @@ Usar un triángulo rectángulo de referencia para volver a $x$.
 4. $\int\frac{dx}{(x^2+1)^{3/2}}$. (R: $\frac{x}{\sqrt{x^2+1}}+C$.)
 
 ## Conexiones
-Se usan en longitud de arco ([[Matemática II - Aplicaciones de la integral: longitud, trabajo y valor medio]]) y coordenadas polares/esféricas de [[Matemática III]].
+Se usan en longitud de arco (Matemática II - Aplicaciones de la integral: longitud, trabajo y valor medio) y coordenadas polares/esféricas de [[Matemática III]].
 
 ## Fuente
 Conocimiento general (sin Material).

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "BD2 - 07 DWH Atenciones: modelo estrella y DDL"
+tags:
+  - clase
+  - semestre-vii
 materia: Base de Datos II
 fuente: ~/Documentos/UNET/Base de datos 2 (README.md, MANUAL.md, sql/01_ddl.sql, docker-compose.yml)
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "BD2 - 09 ETL: carga inicial, carga diaria y programación"
+tags:
+  - clase
+  - semestre-vii
 materia: Base de Datos II
 fuente: ~/Documentos/UNET/Base de datos 2 (etl/*.py, scheduler/*, MANUAL.md)
 ---

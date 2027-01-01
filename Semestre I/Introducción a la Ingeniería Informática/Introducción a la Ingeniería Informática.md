@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-I]
+title: "Introducción a la Ingeniería Informática"
+tags:
+  - materia
+  - semestre-i
 semestre: I
 ---
 # Introducción a la Ingeniería Informática

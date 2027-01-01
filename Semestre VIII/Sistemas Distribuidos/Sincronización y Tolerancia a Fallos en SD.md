@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-VIII]
+title: "Sincronización y Tolerancia a Fallos en SD"
+tags:
+  - tema
+  - semestre-viii
 semestre: VIII
 ---
 # Sincronización y Tolerancia a Fallos en SD

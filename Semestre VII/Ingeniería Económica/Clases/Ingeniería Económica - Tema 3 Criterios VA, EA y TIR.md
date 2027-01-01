@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Ingeniería Económica - Tema 3: Criterios VA, EA y TIR"
+tags:
+  - clase
+  - semestre-vii
 materia: Ingeniería Económica
 fuente: Material/Tema 3-.../Rentabilidad de Proyecto I.pdf
 ---
@@ -7,7 +10,7 @@ fuente: Material/Tema 3-.../Rentabilidad de Proyecto I.pdf
 
 Materia: [[Ingeniería Económica]]
 Anterior: [[Ingeniería Económica - Parcial 1 resuelto]]
-Siguiente: [[Ingeniería Económica - Tema 3 Comparación de alternativas, costos y proyectos públicos]]
+Siguiente: Ingeniería Económica - Tema 3 Comparación de alternativas, costos y proyectos públicos
 
 ## Contexto y objetivo
 "Criterios de decisión para la evaluación económica de alternativas de inversión". La **evaluación económica** es el análisis sistemático de costos y beneficios del proyecto técnico propuesto; aplica modelos de rentabilidad para conocer de forma anticipada el resultado global. Según su fin los proyectos son **privados** (maximizar el beneficio del inversionista; tasas altas) o **públicos** (bienestar social; tasas muy bajas).
@@ -41,7 +44,7 @@ Decisión: VA>0 supera el mínimo exigido; =0 lo iguala; <0 pérdida.
 - Una TIR única está asegurada si el flujo cambia de signo una vez (inversión seguida de ingresos); con varios cambios pueden existir varias raíces (regla de Descartes).
 - **No existe TIR en proyectos de solo costos.**
 - La TIR **no sirve para comparar** alternativas excluyentes (solo dice si es rentable); para ello se usa VA/EA o la TIR del flujo incremental.
-- Hay tres métodos de cálculo: tanteo e interpolación (con tablas), Newton/bisección, o funciones financieras (`TIR` en Excel; ver [[Finanzas para Ingenieros - Funciones financieras en Excel]]).
+- Hay tres métodos de cálculo: tanteo e interpolación (con tablas), Newton/bisección, o funciones financieras (`TIR` en Excel; ver Finanzas para Ingenieros - Funciones financieras en Excel).
 
 ## Errores comunes
 - Comparar un VA a distinta $i_{min}$ entre alternativas.
@@ -54,7 +57,7 @@ Decisión: VA>0 supera el mínimo exigido; =0 lo iguala; <0 pérdida.
 3. ¿Qué pasa con el VA si $i_{min}$ sube? (Resp.: disminuye.)
 
 ## Conexiones
-[[Ingeniería Económica - Guía de ejercicios Tema 3 resuelta]], [[Gerencia de Proyectos]], [[Finanzas para Ingenieros]] (VPN, TIR, TIRM).
+Ingeniería Económica - Guía de ejercicios Tema 3 resuelta, [[Gerencia de Proyectos]], [[Finanzas para Ingenieros]] (VPN, TIR, TIRM).
 
 ## Fuente
 `Material/Tema 3-Rentabilidad de un Proyecto y Toma de Decisiones entre Proyectos. Primera Parte/Rentabilidad de Proyecto I.pdf` y `Guía de Ejercicios Tema 3.pdf`; cálculos numéricos propios.

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Inglés I - Verbo To Be, Pronombres y Presentaciones"
+tags:
+  - clase
+  - semestre-ii
 materia: Inglés I
 ---
 # Inglés I - Verbo To Be, Pronombres y Presentaciones

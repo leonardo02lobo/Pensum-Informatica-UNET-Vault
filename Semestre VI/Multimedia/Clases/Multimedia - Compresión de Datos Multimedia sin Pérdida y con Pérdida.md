@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Multimedia - Compresión de Datos Multimedia sin Pérdida y con Pérdida"
+tags:
+  - clase
+  - semestre-vi
 materia: Multimedia
 ---
 # Multimedia - Compresión de Datos Multimedia sin Pérdida y con Pérdida

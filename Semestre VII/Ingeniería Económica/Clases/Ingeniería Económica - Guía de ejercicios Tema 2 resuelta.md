@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Ingeniería Económica - Guía de ejercicios Tema 2 resuelta"
+tags:
+  - clase
+  - semestre-vii
 materia: Ingeniería Económica
 fuente: Material/Tema 2- Factores y Amortización/guia ejercicios 1-1.pdf
 ---

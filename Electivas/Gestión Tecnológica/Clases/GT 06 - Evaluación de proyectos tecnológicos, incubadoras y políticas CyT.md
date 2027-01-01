@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "GT 06 - Evaluación de proyectos tecnológicos, incubadoras y políticas CyT"
+tags:
+  - clase
+  - electiva
 materia: Gestión Tecnológica
 fuente: "conocimiento general"
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "ADBD 06 - Roles, privilegios y auditoría"
+tags:
+  - clase
+  - electiva
 materia: Administración de Base de Datos
 fuente: "~/Documentos/UNET/administracion DB (COMANDOS_DBA_REFERENCIA.md, parcial 3/README.md, parcial 4/README.md, auditoria_perfiles_roles.sh) y conocimiento general"
 ---

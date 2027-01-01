@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "AA 01 - Fundamentos del aprendizaje automático"
+tags:
+  - clase
+  - electiva
 materia: Aprendizaje Automático
 fuente: "conocimiento general; ruta leída: /home/leonardo/Documentos/Obsidian Vault/Aprendizaje automatico/01 - scikit-learn.md"
 ---

@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Interfaces Digitales Biomédicas"
+tags:
+  - electiva
 ---
 # Interfaces Digitales Biomédicas
 

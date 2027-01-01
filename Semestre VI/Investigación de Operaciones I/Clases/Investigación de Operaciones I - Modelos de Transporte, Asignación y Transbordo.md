@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Investigación de Operaciones I - Modelos de Transporte, Asignación y Transbordo"
+tags:
+  - clase
+  - semestre-vi
 materia: Investigación de Operaciones I
 ---
 # Investigación de Operaciones I - Modelos de Transporte, Asignación y Transbordo
@@ -69,7 +72,7 @@ Se suma un *buffer* $B = 250$ (el flujo total) a los nodos de transbordo (que ac
 - Anterior: [[Investigación de Operaciones I - Dualidad y Análisis de Sensibilidad]]
 - Nota relacionada: [[Problema de transbordo - Investigación de Operaciones]]
 - Materia: [[Investigación de Operaciones I]]
-- Materias relacionadas: [[Estructuras Discretas]], [[Investigación de Operaciones II]], [[Simulación de Sistemas]]
+- Materias relacionadas: Estructuras Discretas, [[Investigación de Operaciones II]], [[Simulación de Sistemas]]
 
 ## Fuente
 

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Sistemas Distribuidos - 01 Introducción y definiciones"
+tags:
+  - clase
+  - semestre-viii
 materia: Sistemas Distribuidos
 fuente: ~/Documentos/UNET/Sistema Distribuidos/P1/Clase 1/Clase 1.pdf y Clase 1 Complemento.pdf (A. Lafuente, UPV/EHU, cap. 1)
 ---
@@ -47,7 +50,7 @@ Ejemplo canónico de las diapositivas: la **World Wide Web**, donde todo se ve c
 **Desventajas**: se requiere software especializado para coordinar los recursos; hay que establecer seguridad que garantice la integridad de la información; la red es ahora parte crítica (saturación, pérdidas); aparecen fallos parciales y problemas de consistencia que no existían en un sistema único.
 
 ## 5. Perspectivas: informática móvil y ubicua
-El complemento anticipa dos evoluciones: la **informática móvil** (equipos que salen de la red local, funcionan desconectados, forman redes ad-hoc, Mobile IP) y los **sistemas ubicuos** (*pervasive*): dispositivos con capacidad de cómputo y comunicación que "desaparecen" en el entorno (teléfonos, tarjetas inteligentes, domótica, automoción). Los recursos se descubren dinámicamente (Jini, UPnP). Es el germen de lo que hoy se llama IoT; ver la conexión con [[Automatización - 06 IoT, MQTT, Node-RED y ThingsBoard]].
+El complemento anticipa dos evoluciones: la **informática móvil** (equipos que salen de la red local, funcionan desconectados, forman redes ad-hoc, Mobile IP) y los **sistemas ubicuos** (*pervasive*): dispositivos con capacidad de cómputo y comunicación que "desaparecen" en el entorno (teléfonos, tarjetas inteligentes, domótica, automoción). Los recursos se descubren dinámicamente (Jini, UPnP). Es el germen de lo que hoy se llama IoT; ver la conexión con Automatización - 06 IoT, MQTT, Node-RED y ThingsBoard.
 
 ## 6. Ejemplo resuelto: ¿red o sistema distribuido?
 *Caso:* una oficina con cinco PC, una impresora compartida y un servidor de archivos al que cada usuario se conecta mapeando una unidad `Z:`.

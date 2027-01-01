@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "FE 06 - Financiamiento y presentación pitch"
+tags:
+  - clase
+  - electiva
 materia: Formación de Emprendedores
 fuente: "conocimiento general"
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [semestre, semestre-VII]
+title: "Semestre VII"
+tags:
+  - semestre
+  - semestre-vii
 ---
 # Semestre VII
 

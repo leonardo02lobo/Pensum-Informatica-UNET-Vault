@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Introducción a las Telecomunicaciones"
+tags:
+  - electiva
 ---
 # Introducción a las Telecomunicaciones
 

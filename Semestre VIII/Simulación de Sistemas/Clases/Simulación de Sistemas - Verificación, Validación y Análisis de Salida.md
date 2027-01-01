@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Simulación de Sistemas - Verificación, Validación y Análisis de Salida"
+tags:
+  - clase
+  - semestre-viii
 materia: Simulación de Sistemas
 ---
 # Simulación de Sistemas - Verificación, Validación y Análisis de Salida

@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-VI]
+title: "Problema de transbordo - Investigación de Operaciones"
+tags:
+  - tema
+  - semestre-vi
 ---
 # Problema de transbordo - Investigación de Operaciones
 

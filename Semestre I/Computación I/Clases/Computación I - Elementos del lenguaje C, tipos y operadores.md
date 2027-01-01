@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Computación I - Elementos del lenguaje C, tipos y operadores"
+tags:
+  - clase
+  - semestre-i
 materia: Computación I
 ---
 # Computación I - Elementos del lenguaje C, tipos y operadores

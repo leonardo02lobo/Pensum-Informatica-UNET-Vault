@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "RNLD 03 - Entrenamiento, sobreajuste y regularización"
+tags:
+  - clase
+  - electiva
 materia: Redes Neuronales y Lógica Difusa
 fuente: "conocimiento general"
 ---

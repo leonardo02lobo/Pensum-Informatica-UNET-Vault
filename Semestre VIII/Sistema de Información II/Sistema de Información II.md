@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VIII]
+title: "Sistema de Información II"
+tags:
+  - materia
+  - semestre-viii
 semestre: VIII
 ---
 # Sistema de Información II

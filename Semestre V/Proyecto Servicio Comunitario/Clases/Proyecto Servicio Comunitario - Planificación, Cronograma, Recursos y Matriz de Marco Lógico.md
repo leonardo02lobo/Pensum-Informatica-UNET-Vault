@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Proyecto Servicio Comunitario - Planificación, Cronograma, Recursos y Matriz de Marco Lógico"
+tags:
+  - clase
+  - semestre-v
 materia: Proyecto Servicio Comunitario
 ---
 # Proyecto Servicio Comunitario - Planificación, Cronograma, Recursos y Matriz de Marco Lógico

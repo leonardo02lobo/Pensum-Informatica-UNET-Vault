@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Matemática Discreta - Grafos, dígrafos y teoremas de Euler y Hamilton"
+tags:
+  - clase
+  - semestre-i
 materia: Matemática Discreta
 ---
 # Matemática Discreta - Grafos, dígrafos y teoremas de Euler y Hamilton

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Automatización - Protocolos industriales e IoT: Modbus, OPC-UA, MQTT y HTTP"
+tags:
+  - clase
+  - semestre-v
 materia: Automatización
 ---
 # Automatización - Protocolos industriales e IoT: Modbus, OPC-UA, MQTT y HTTP

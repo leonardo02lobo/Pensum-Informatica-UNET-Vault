@@ -1,5 +1,7 @@
 ---
-tags: [electiva]
+title: "Gerencia de Proyectos"
+tags:
+  - electiva
 ---
 # Gerencia de Proyectos
 

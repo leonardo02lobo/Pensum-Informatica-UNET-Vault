@@ -1,8 +1,14 @@
 ---
+title: "B3 — Validación, ERS IEEE 830 y Trazabilidad"
 titulo: "B3 — Validación, ERS IEEE 830 y Trazabilidad"
 tipo: nota-pdf
 bloque: B
-tags: [ingenieria-de-software, bloque-b, validacion, ieee-830, ieee-1028, trazabilidad, ers]
+tags:
+  - ingenieria-de-software
+  - bloque-b
+  - validacion
+  - ieee-830
+  - ieee-1028
 pdf_origen: "Material Complementario/Fase de Análisis. Validación de Requisitos de Software.pdf"
 paginas: 34
 fecha: 2026-12-10

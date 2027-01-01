@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-I]
+title: "Computación I - Introducción a la computación y algoritmos"
+tags:
+  - clase
+  - semestre-i
 materia: Computación I
 ---
 # Computación I - Introducción a la computación y algoritmos

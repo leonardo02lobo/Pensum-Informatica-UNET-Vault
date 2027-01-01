@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Sistemas Distribuidos - 02 Hardware, software y propiedades"
+tags:
+  - clase
+  - semestre-viii
 materia: Sistemas Distribuidos
 fuente: ~/Documentos/UNET/Sistema Distribuidos/P1/Clase 1/Clase 1.pdf, Clase 1 Complemento.pdf y Clase 2/Multiprocesador.pdf
 ---
@@ -59,7 +62,7 @@ Capacidad de crecer sin degradar. Problemas típicos: espacios de nombres (jerá
 
 ### 3.4 Fiabilidad y tolerancia a fallos
 - **Disponibilidad:** fracción de tiempo operativo: $A = \dfrac{MTTF}{MTTF + MTTR}$.
-- **Tolerancia a fallos:** aun con alta disponibilidad, un fallo en un instante crítico puede ser grave; se logra con **redundancia** (réplicas) y recuperación. Ver [[Sistemas Distribuidos - 12 Tolerancia a fallos, transacciones y consenso]].
+- **Tolerancia a fallos:** aun con alta disponibilidad, un fallo en un instante crítico puede ser grave; se logra con **redundancia** (réplicas) y recuperación. Ver Sistemas Distribuidos - 12 Tolerancia a fallos, transacciones y consenso.
 
 ### 3.5 Consistencia
 Qué ven los procesos cuando hay datos replicados o cachés. Cuanto más fuerte la consistencia, más coordinación y menor rendimiento: de nuevo un compromiso.

@@ -1,8 +1,14 @@
 ---
+title: "D1 — Fundamentos de Gestión de Proyectos PMBOK"
 titulo: "D1 — Fundamentos de Gestión de Proyectos PMBOK"
 tipo: nota-pdf
 bloque: D
-tags: [ingenieria-de-software, bloque-d, pmbok, pmi, gestion-de-proyectos, evm]
+tags:
+  - ingenieria-de-software
+  - bloque-d
+  - pmbok
+  - pmi
+  - gestion-de-proyectos
 pdf_origen: "Material Complementario/Fundamentos de Gestión de Proyectos.pdf"
 paginas: 27
 fecha: 2026-12-10

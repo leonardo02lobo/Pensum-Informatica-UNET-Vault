@@ -1,8 +1,14 @@
 ---
+title: "D5 — Control y Seguimiento EVM"
 titulo: "D5 — Control y Seguimiento EVM"
 tipo: nota-pdf
 bloque: D
-tags: [ingenieria-de-software, bloque-d, evm, valor-ganado, control, metricas]
+tags:
+  - ingenieria-de-software
+  - bloque-d
+  - evm
+  - valor-ganado
+  - control
 pdf_origen: "Material Complementario/Control y Seguimiento de Proyectos EVM.pdf"
 paginas: 17
 fecha: 2026-12-10

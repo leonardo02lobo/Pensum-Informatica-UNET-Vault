@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Investigación de Operaciones II - Cadenas Absorbentes y Tiempos de Primera Pasada"
+tags:
+  - clase
+  - semestre-vii
 materia: Investigación de Operaciones II
 ---
 # Investigación de Operaciones II - Cadenas Absorbentes y Tiempos de Primera Pasada

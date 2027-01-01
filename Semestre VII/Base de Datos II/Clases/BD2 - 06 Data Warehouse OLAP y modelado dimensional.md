@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "BD2 - 06 Data Warehouse, OLAP y modelado dimensional"
+tags:
+  - clase
+  - semestre-vii
 materia: Base de Datos II
 fuente: conocimiento general (Kimball) + README.md del proyecto
 ---

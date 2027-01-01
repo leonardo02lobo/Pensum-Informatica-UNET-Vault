@@ -1,8 +1,14 @@
 ---
+title: "D2 — Gestión del Tiempo, PERT y CPM"
 titulo: "D2 — Gestión del Tiempo, PERT y CPM"
 tipo: nota-pdf
 bloque: D
-tags: [ingenieria-de-software, bloque-d, tiempo, pert, cpm, gantt, cronograma, pmbok]
+tags:
+  - ingenieria-de-software
+  - bloque-d
+  - tiempo
+  - pert
+  - cpm
 pdf_origen: "gestionTiempo.pdf"
 paginas: 62
 fecha: 2026-12-10

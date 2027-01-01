@@ -1,8 +1,14 @@
 ---
+title: "C3 — Marco SCRUM y Estimación de Esfuerzo"
 titulo: "C3 — Marco SCRUM y Estimación de Esfuerzo"
 tipo: nota-pdf
 bloque: C
-tags: [ingenieria-de-software, bloque-c, scrum, story-points, fibonacci, estimacion]
+tags:
+  - ingenieria-de-software
+  - bloque-c
+  - scrum
+  - story-points
+  - fibonacci
 pdf_origen: "Requisitos, Esfuerzo, SCRUM.pdf"
 paginas: 31
 fecha: 2026-12-10

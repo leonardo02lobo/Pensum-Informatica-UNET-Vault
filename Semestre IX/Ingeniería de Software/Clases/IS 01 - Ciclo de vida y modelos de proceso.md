@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "IS 01 - Ciclo de vida y modelos de proceso"
+tags:
+  - clase
+  - semestre-ix
 materia: Ingeniería de Software
 fuente: "conocimiento general"
 ---

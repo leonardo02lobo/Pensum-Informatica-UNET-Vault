@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Sistema de Información II - Seguridad, Control de Acceso y Continuidad Operativa"
+tags:
+  - clase
+  - semestre-viii
 materia: Sistema de Información II
 ---
 # Sistema de Información II - Seguridad, Control de Acceso y Continuidad Operativa
@@ -45,7 +48,7 @@ Todo control de seguridad en un SI protege al menos una de tres propiedades:
    - *Respuesta*: (a) confidencialidad e integridad en tránsito; (b) disponibilidad; (c) integridad.
 
 ## Conexiones
-- Seguridad en redes y protocolos en [[Redes de Computadores]].
+- Seguridad en redes y protocolos en Redes de Computadores.
 - Roles, privilegios y recuperación en SGBD en [[Administración de Base de Datos]].
 - Marco de gobernanza y auditoría en [[Sistema de Información II - Implantación, Gestión del Cambio y Gobierno de TI]].
 

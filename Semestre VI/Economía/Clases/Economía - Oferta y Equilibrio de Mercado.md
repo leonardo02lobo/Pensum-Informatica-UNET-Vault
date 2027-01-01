@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Economía - Oferta y Equilibrio de Mercado"
+tags:
+  - clase
+  - semestre-vi
 materia: Economía
 ---
 # Economía - Oferta y Equilibrio de Mercado

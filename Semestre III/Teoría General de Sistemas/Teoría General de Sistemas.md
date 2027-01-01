@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-III]
+title: "Teoría General de Sistemas"
+tags:
+  - materia
+  - semestre-iii
 semestre: III
 ---
 # Teoría General de Sistemas

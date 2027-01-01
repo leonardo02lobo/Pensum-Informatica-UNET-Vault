@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IV]
+title: "Ciencia y Sociedad I - Edad Contemporánea, paradigmas y sociedad del conocimiento"
+tags:
+  - clase
+  - semestre-iv
 materia: Ciencia y Sociedad I
 ---
 # Ciencia y Sociedad I - Edad Contemporánea, paradigmas y sociedad del conocimiento

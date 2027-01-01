@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-VIII]
+title: "Finanzas para Ingenieros"
+tags:
+  - materia
+  - semestre-viii
 semestre: VIII
 ---
 # Finanzas para Ingenieros

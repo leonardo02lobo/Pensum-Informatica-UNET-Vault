@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "IS 06 - Patrones de diseño"
+tags:
+  - clase
+  - semestre-ix
 materia: Ingeniería de Software
 fuente: "conocimiento general"
 ---

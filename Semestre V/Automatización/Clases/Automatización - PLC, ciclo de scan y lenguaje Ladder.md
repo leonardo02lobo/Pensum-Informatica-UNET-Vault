@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Automatización - PLC, ciclo de scan y lenguaje Ladder"
+tags:
+  - clase
+  - semestre-v
 materia: Automatización
 ---
 # Automatización - PLC, ciclo de scan y lenguaje Ladder

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "IS 11 - Gestión de configuración y DevOps"
+tags:
+  - clase
+  - semestre-ix
 materia: Ingeniería de Software
 fuente: "conocimiento general"
 ---

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "SI1 - 02 Ciclo de vida de desarrollo (SDLC) y metodologías"
+tags:
+  - clase
+  - semestre-vi
 materia: Sistema de Información I
 fuente: conocimiento general
 ---
@@ -40,7 +43,7 @@ Cada fase de desarrollo tiene su fase de prueba paralela: requisitos↔aceptaci�
 Manifiesto Ágil: individuos e interacciones, software funcionando, colaboración con el cliente, respuesta al cambio. **Scrum**: sprints de 1–4 semanas, roles (Product Owner, Scrum Master, equipo), artefactos (backlog de producto, backlog de sprint, incremento), eventos (planificación, daily, revisión, retrospectiva). **Kanban**: tablero con límite de trabajo en curso. Ver [[Ingeniería de Software]].
 
 ## Desarrollo estructurado vs orientado a objetos
-Estructurado: DFD, diccionario de datos, ER, enfoque en procesos y datos ([[SI1 - 05 Diagramas de flujo de datos y diccionario de datos]]). Orientado a objetos: UML, casos de uso, clases ([[SI1 - 06 UML casos de uso y diagramas de actividad]]).
+Estructurado: DFD, diccionario de datos, ER, enfoque en procesos y datos (SI1 - 05 Diagramas de flujo de datos y diccionario de datos). Orientado a objetos: UML, casos de uso, clases (SI1 - 06 UML casos de uso y diagramas de actividad).
 
 ## Criterios de selección
 | Situación | Modelo recomendado |
@@ -65,7 +68,7 @@ Sistema de control de inventario para una ferretería (3 desarrolladores). Requi
 3. ¿Qué es un incremento? *Resp.: porción funcional entregable del sistema.*
 
 ## Conexiones
-[[Ingeniería de Software]], [[Gerencia de Proyectos]], [[SI2 - 07 Pruebas implantacion y gestion del cambio]].
+[[Ingeniería de Software]], [[Gerencia de Proyectos]], SI2 - 07 Pruebas implantacion y gestion del cambio.
 
 ## Fuente
 Conocimiento general (Kendall y Kendall; Pressman; Sommerville).

@@ -1,5 +1,10 @@
 ---
-tags: [clase, semestre-V, oracle, plsql]
+title: "Base de Datos I - Caso Transversal DB-GRV y PL/SQL"
+tags:
+  - clase
+  - semestre-v
+  - oracle
+  - plsql
 materia: Base de Datos I
 ---
 # Base de Datos I - Caso Transversal DB-GRV y PL/SQL

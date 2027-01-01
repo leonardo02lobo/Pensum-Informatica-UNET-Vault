@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "GT 05 - Propiedad intelectual"
+tags:
+  - clase
+  - electiva
 materia: Gestión Tecnológica
 fuente: "conocimiento general"
 ---

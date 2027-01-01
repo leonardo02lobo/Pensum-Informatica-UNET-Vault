@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-V]
+title: "SQL avanzado - ROLLUP CUBE y casos de estudio"
+tags:
+  - tema
+  - semestre-v
 ---
 # SQL avanzado - ROLLUP CUBE y casos de estudio
 

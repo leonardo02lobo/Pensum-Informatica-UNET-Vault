@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-IX]
+title: "MI 09 - Redacción académica, citas y referencias"
+tags:
+  - clase
+  - semestre-ix
 materia: Metodología de la Investigación
 fuente: "conocimiento general"
 ---

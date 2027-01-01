@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "DAW 06 - Autenticación y seguridad web"
+tags:
+  - clase
+  - electiva
 materia: Desarrollo de Aplicaciones Web
 fuente: "conocimiento general"
 ---

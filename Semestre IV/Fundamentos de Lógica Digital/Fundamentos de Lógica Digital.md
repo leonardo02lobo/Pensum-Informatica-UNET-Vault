@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-IV]
+title: "Fundamentos de Lógica Digital"
+tags:
+  - materia
+  - semestre-iv
 semestre: IV
 ---
 # Fundamentos de Lógica Digital

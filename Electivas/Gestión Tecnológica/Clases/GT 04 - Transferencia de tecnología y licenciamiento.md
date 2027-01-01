@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "GT 04 - Transferencia de tecnología y licenciamiento"
+tags:
+  - clase
+  - electiva
 materia: Gestión Tecnológica
 fuente: "conocimiento general"
 ---

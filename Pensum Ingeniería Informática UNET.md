@@ -1,11 +1,14 @@
 ---
-tags: [pensum, moc]
+title: "Pensum Ingeniería Informática UNET"
+tags:
+  - pensum
+  - moc
 ---
 # Pensum Ingeniería Informática UNET
 
 > **Índices y Guías:** [[Recursos Drive UNET]] · [[Fuentes Oficiales UNET]]
 
-![[Pensum de Ingeniería Informática UNET.png]]
+e![[Pensum de Ingeniería Informática UNET.png]]
 
 ## [[Semestre I]]
 - [[Introducción a la Ingeniería Informática]]

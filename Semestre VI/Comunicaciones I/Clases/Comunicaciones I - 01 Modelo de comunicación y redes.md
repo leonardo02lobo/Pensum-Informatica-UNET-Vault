@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Comunicaciones I - 01 Modelo de comunicación y redes"
+tags:
+  - clase
+  - semestre-vi
 materia: Comunicaciones I
 fuente: conocimiento general
 ---
@@ -56,7 +59,7 @@ ITU-T, IEEE (802.x), ISO, IETF (RFC), ANSI/TIA/EIA.
 3. UART 8N1 a 115200 baudios: bytes/s. *Resp.: 11 520.*
 
 ## Conexiones
-[[Comunicaciones I - 02 Señales y análisis de Fourier]]; capas: [[Comunicaciones I - 11 Modelos de capas y redes LAN]]; [[Introducción a las Telecomunicaciones]].
+[[Comunicaciones I - 02 Señales y análisis de Fourier]]; capas: Comunicaciones I - 11 Modelos de capas y redes LAN; [[Introducción a las Telecomunicaciones]].
 
 ## Fuente
 Conocimiento general (Stallings; Forouzan; Tanenbaum).

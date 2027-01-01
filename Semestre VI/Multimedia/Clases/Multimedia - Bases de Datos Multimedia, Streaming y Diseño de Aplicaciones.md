@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Multimedia - Bases de Datos Multimedia, Streaming y Diseño de Aplicaciones"
+tags:
+  - clase
+  - semestre-vi
 materia: Multimedia
 ---
 # Multimedia - Bases de Datos Multimedia, Streaming y Diseño de Aplicaciones

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VI]
+title: "Servicio Comunitario - Ejecución de Actividades y Gestión en Campo"
+tags:
+  - clase
+  - semestre-vi
 materia: Servicio Comunitario
 ---
 # Servicio Comunitario - Ejecución de Actividades y Gestión en Campo

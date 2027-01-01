@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-III]
+title: "Física II - Libro Sears-Zemansky y mapa del curso"
+tags:
+  - clase
+  - semestre-iii
 materia: Física II
 fuente: Material/Sears_Zemansky_LIBRO-signed.pdf
 ---
@@ -31,19 +34,19 @@ El archivo `Sears_Zemansky_LIBRO-signed.pdf` es el texto guía: *Física Univers
 2. Estudiar los **ejemplos** con la estrategia IDENTIFICAR - PLANTEAR - EJECUTAR - EVALUAR que usa el libro.
 3. Hacer primero los **Ejercicios** (aplicación directa) y luego los **Problemas**.
 4. Revisar el **Resumen/Términos clave** de cada capítulo antes de un parcial.
-El resumen de la lección 1 del Material ("tips del libro") recuerda: el estudio es con el libro; las notas son solo apoyo (ver [[Física II - Carga eléctrica y ley de Coulomb]]).
+El resumen de la lección 1 del Material ("tips del libro") recuerda: el estudio es con el libro; las notas son solo apoyo (ver Física II - Carga eléctrica y ley de Coulomb).
 
 ## Mapa del curso (esta carpeta)
-1. [[Física II - Carga eléctrica y ley de Coulomb]] (cap. 21.1-21.3)
-2. [[Física II - Campo eléctrico y dipolos]] (cap. 21.4-21.7)
-3. [[Física II - Ley de Gauss]] (cap. 22)
-4. [[Física II - Potencial eléctrico]] (cap. 23)
-5. [[Física II - Capacitancia y dieléctricos]] (cap. 24)
-6. [[Física II - Corriente, resistencia y fuerza electromotriz]] (cap. 25)
-7. [[Física II - Circuitos de corriente directa]] (cap. 26)
-8. [[Física II - Campo magnético y fuerzas magnéticas]] (cap. 27)
-9. [[Física II - Fuentes de campo magnético]] (cap. 28)
-10. [[Física II - Inducción electromagnética e inductancia]] (caps. 29-30)
+1. Física II - Carga eléctrica y ley de Coulomb (cap. 21.1-21.3)
+2. Física II - Campo eléctrico y dipolos (cap. 21.4-21.7)
+3. Física II - Ley de Gauss (cap. 22)
+4. Física II - Potencial eléctrico (cap. 23)
+5. Física II - Capacitancia y dieléctricos (cap. 24)
+6. Física II - Corriente, resistencia y fuerza electromotriz (cap. 25)
+7. Física II - Circuitos de corriente directa (cap. 26)
+8. Física II - Campo magnético y fuerzas magnéticas (cap. 27)
+9. Física II - Fuentes de campo magnético (cap. 28)
+10. Física II - Inducción electromagnética e inductancia (caps. 29-30)
 
 ## Errores comunes de estudio
 - Memorizar fórmulas sin dibujar el diagrama.

@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "DAW 07 - Despliegue, Git, Docker y CI-CD"
+tags:
+  - clase
+  - electiva
 materia: Desarrollo de Aplicaciones Web
 fuente: "conocimiento general"
 ---

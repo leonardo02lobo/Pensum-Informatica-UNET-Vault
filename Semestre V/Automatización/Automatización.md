@@ -1,5 +1,8 @@
 ---
-tags: [materia, semestre-V]
+title: "Automatización"
+tags:
+  - materia
+  - semestre-v
 semestre: V
 ---
 # Automatización

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-V]
+title: "Automatización - Fundamentos de control, sensores y actuadores"
+tags:
+  - clase
+  - semestre-v
 materia: Automatización
 ---
 # Automatización - Fundamentos de control, sensores y actuadores

@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-2]
+title: "Matemática II - Integral definida y Teorema Fundamental del Cálculo"
+tags:
+  - clase
+  - semestre-2
 materia: Matemática II
 fuente: conocimiento general
 ---
@@ -31,7 +34,7 @@ Idea de la demostración de la parte 2: por la parte 1, $g(x)=\int_a^xf$ es una 
 ## 4. Ejemplos resueltos
 **2.** $\int_1^3(x^2+1)dx=\left[\frac{x^3}3+x\right]_1^3=(9+3)-(\tfrac13+1)=\frac{32}{3}$.
 **3.** $\int_0^\pi\sin x\,dx=[-\cos x]_0^\pi=1+1=2$.
-**4.** $\int_{-1}^1x^3dx=0$ (impar). Pero $\int_{-1}^1\frac{dx}{x^2}$ **no** se calcula así: el integrando no es acotado en 0 (véase [[Matemática II - Integrales impropias]]).
+**4.** $\int_{-1}^1x^3dx=0$ (impar). Pero $\int_{-1}^1\frac{dx}{x^2}$ **no** se calcula así: el integrando no es acotado en 0 (véase Matemática II - Integrales impropias).
 **5.** $\frac{d}{dx}\int_1^{x^2}\sqrt{1+t^3}\,dt=\sqrt{1+x^6}\cdot2x$.
 **6.** Área neta vs área total: $\int_0^{2\pi}\sin x\,dx=0$, pero el área total es $\int_0^{2\pi}|\sin x|dx=4$.
 **7. Valor medio.** $f_{prom}=\frac1{b-a}\int_a^bf$. Para $f=x^2$ en $[0,3]$: $\frac13\cdot9=3$.
@@ -53,7 +56,7 @@ Si $u=g(x)$, $\int_a^bf(g(x))g'(x)dx=\int_{g(a)}^{g(b)}f(u)du$. Ejemplo: $\int_0
 4. $\int_0^2|x-1|dx$. (R: 1.)
 
 ## Conexiones
-El TFC une [[Matemática I]] (derivada) con la integral; se aplica en [[Matemática II - Aplicaciones de la integral: áreas y volúmenes]] y en [[Física I]] (trabajo, desplazamiento).
+El TFC une [[Matemática I]] (derivada) con la integral; se aplica en Matemática II - Aplicaciones de la integral: áreas y volúmenes y en [[Física I]] (trabajo, desplazamiento).
 
 ## Fuente
 Conocimiento general (sin Material).

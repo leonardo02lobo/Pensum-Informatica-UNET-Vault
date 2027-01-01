@@ -1,5 +1,8 @@
 ---
-tags: [tema, semestre-VIII]
+title: "Age of Conquest Simulación de Eventos Discretos"
+tags:
+  - tema
+  - semestre-viii
 semestre: VIII
 ---
 # Age of Conquest Simulación de Eventos Discretos

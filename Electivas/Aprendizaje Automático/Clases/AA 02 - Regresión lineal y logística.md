@@ -1,5 +1,8 @@
 ---
-tags: [clase, electiva]
+title: "AA 02 - Regresión lineal y logística"
+tags:
+  - clase
+  - electiva
 materia: Aprendizaje Automático
 fuente: "conocimiento general"
 ---

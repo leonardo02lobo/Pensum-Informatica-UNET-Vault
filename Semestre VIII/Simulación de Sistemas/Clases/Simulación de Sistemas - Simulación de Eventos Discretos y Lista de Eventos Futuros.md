@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VIII]
+title: "Simulación de Sistemas - Simulación de Eventos Discretos y Lista de Eventos Futuros"
+tags:
+  - clase
+  - semestre-viii
 materia: Simulación de Sistemas
 ---
 # Simulación de Sistemas - Simulación de Eventos Discretos y Lista de Eventos Futuros

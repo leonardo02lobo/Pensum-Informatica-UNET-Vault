@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-II]
+title: "Química General I - Problemas de concentración, densidad y gases"
+tags:
+  - clase
+  - semestre-ii
 materia: Química General I
 fuente: Material/DOC-20221123-WA0015.pdf
 ---

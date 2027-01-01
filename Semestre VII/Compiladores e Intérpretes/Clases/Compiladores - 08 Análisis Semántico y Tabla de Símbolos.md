@@ -1,5 +1,8 @@
 ---
-tags: [clase, semestre-VII]
+title: "Compiladores - 08 Análisis Semántico y Tabla de Símbolos"
+tags:
+  - clase
+  - semestre-vii
 materia: Compiladores e Intérpretes
 fuente: ~/Documentos/UNET/Compiladores/Compilador/src/main/java/ve/edu/unet/ (AnalizadorSemantico, TablaSimbolos, Ambito) + Presentacion/ejemplos
 ---
@@ -102,7 +105,7 @@ write x                                     { escribe 1 }
 4. ¿Por qué la comprobación de tipos se hace en una pasada aparte? *Resp.: separa responsabilidades, permite reportar todos los errores semánticos ordenados y deja el parser sin lógica de tipos.*
 
 ## Conexiones
-Los símbolos aportan direcciones al generador: [[Compiladores - 10 Generación de Código Tiny++ y Marcos de Activación]]. Estructuras de hash y pilas: [[Estructura de Datos]]. Reglas de diagnóstico: [[Compiladores - 11 Optimización y Manejo de Errores]].
+Los símbolos aportan direcciones al generador: Compiladores - 10 Generación de Código Tiny++ y Marcos de Activación. Estructuras de hash y pilas: [[Estructura de Datos]]. Reglas de diagnóstico: Compiladores - 11 Optimización y Manejo de Errores.
 
 ## Fuente
 `~/Documentos/UNET/Compiladores/Compilador/src/main/java/ve/edu/unet/{AnalizadorSemantico,TablaSimbolos,Ambito,RegistroSimbolo}.java`, `Compilador/README.md` y `Presentacion/ejemplos/11_error_semantico.tny`, `12_error_parametros.tny`.
